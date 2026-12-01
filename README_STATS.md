@@ -1,17 +1,17 @@
 # Full dev stats
 
-_Last updated: 2026-11-30T12:54:08.583280+00:00_
+_Last updated: 2026-12-01T20:22:38.013664+00:00_
 
 ← [Back to profile](https://github.com/Arpnik/git-tracker)
 
-**Totals:** 1,013 commits · +565,640 / -98,923 lines
+**Totals:** 1,014 commits · +565,643 / -98,926 lines
 
 ## By work area
 
 | Area | Industry | Personal | All |
 |---|--:|--:|--:|
 | AI / ML | 32,029 | 55,553 | 87,582 |
-| Backend | 37,123 | 29,552 | 66,675 |
+| Backend | 37,129 | 29,552 | 66,681 |
 | DevOps | 7,067 | 4,485 | 11,552 |
 | Frontend | 46,011 | 2,945 | 48,956 |
 | Docs & data | 25,550 | 14,222 | 39,772 |
@@ -23,7 +23,7 @@ _Last updated: 2026-11-30T12:54:08.583280+00:00_
 | Jupyter Notebook | 249,883 | 5,345 | 20 |
 | JSON | 109,573 | 22,650 | 201 |
 | Python | 56,172 | 12,563 | 922 |
-| JavaScript | 39,273 | 15,289 | 817 |
+| JavaScript | 39,276 | 15,292 | 818 |
 | Text | 30,529 | 61 | 4 |
 | Java | 26,002 | 7,100 | 572 |
 | Lock | 15,361 | 14,864 | 26 |
@@ -54,7 +54,7 @@ _Last updated: 2026-11-30T12:54:08.583280+00:00_
 | GetKnowbie/Operators | 💼 Industry | Frontend (web app) · Backend | 117 | 14,616 | 12,171 |
 | GetKnowbie/end-user | 💼 Industry | Frontend (mobile app) | 92 | 6,625 | 4,701 |
 | anubhavm101/SOEN-6441--TubeLytics | Personal | Backend | 64 | 6,173 | 6,973 |
-| GetKnowbie/knowbie-back | 💼 Industry | Backend | 50 | 10,200 | 5,244 |
+| GetKnowbie/knowbie-back | 💼 Industry | Backend | 51 | 10,203 | 5,247 |
 | altconvey/acy-ai | 💼 Industry | AI / ML | 50 | 4,555 | 1,278 |
 | Arpnik/neetcode-submissions | Personal | Backend | 48 | 3,783 | 0 |
 | altconvey/acy-ui | 💼 Industry | Frontend (web app) | 44 | 24,758 | 12,270 |
@@ -266,7 +266,7 @@ _Last updated: 2026-11-30T12:54:08.583280+00:00_
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
 | JSON | 8,486 | 3,040 | 8 |
-| JavaScript | 1,694 | 2,163 | 168 |
+| JavaScript | 1,697 | 2,166 | 169 |
 | Dotenv | 20 | 9 | 7 |
 | P12 | 0 | 0 | 2 |
 | Other | 0 | 0 | 5 |

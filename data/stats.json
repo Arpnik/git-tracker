@@ -1,8 +1,8 @@
 {
  "totals": {
-  "commits": 1013,
-  "additions": 565640,
-  "deletions": 98923
+  "commits": 1014,
+  "additions": 565643,
+  "deletions": 98926
  },
  "by_repo": {
   "GetKnowbie/Operators": {
@@ -16,9 +16,9 @@
    "deletions": 14518
   },
   "GetKnowbie/knowbie-back": {
-   "commits": 50,
-   "additions": 10200,
-   "deletions": 5244
+   "commits": 51,
+   "additions": 10203,
+   "deletions": 5247
   },
   "GetKnowbie/end-user": {
    "commits": 92,
@@ -178,9 +178,9 @@
  },
  "by_language": {
   "JavaScript": {
-   "additions": 39273,
-   "deletions": 15289,
-   "files": 817
+   "additions": 39276,
+   "deletions": 15292,
+   "files": 818
   },
   "JSON": {
    "additions": 109573,
@@ -480,9 +480,9 @@
  },
  "by_category": {
   "frontend": {
-   "additions": 52551,
-   "deletions": 26816,
-   "files": 904
+   "additions": 52554,
+   "deletions": 26819,
+   "files": 905
   },
   "other": {
    "additions": 159462,
@@ -970,6 +970,11 @@
    "commits": 5,
    "additions": 125,
    "deletions": 155
+  },
+  "2026-11-30": {
+   "commits": 1,
+   "additions": 3,
+   "deletions": 3
   }
  },
  "by_repo_language": {
@@ -1069,9 +1074,9 @@
   },
   "GetKnowbie/knowbie-back": {
    "JavaScript": {
-    "additions": 1694,
-    "deletions": 2163,
-    "files": 168
+    "additions": 1697,
+    "deletions": 2166,
+    "files": 169
    },
    "P12": {
     "additions": 0,
@@ -2089,9 +2094,9 @@
  },
  "by_area": {
   "backend": {
-   "additions": 49735,
-   "deletions": 16940,
-   "files": 1233
+   "additions": 49738,
+   "deletions": 16943,
+   "files": 1234
   },
   "frontend": {
    "additions": 34471,
@@ -2151,9 +2156,9 @@
   },
   "GetKnowbie/knowbie-back": {
    "backend": {
-    "additions": 1728,
-    "deletions": 2205,
-    "files": 188
+    "additions": 1731,
+    "deletions": 2208,
+    "files": 189
    },
    "other": {
     "additions": 682,
@@ -2677,7 +2682,8 @@
    "2025-05-26": 2,
    "2025-05-19": 7,
    "2026-11-23": 1,
-   "2026-11-09": 1
+   "2026-11-09": 1,
+   "2026-11-30": 1
   },
   "GetKnowbie/end-user": {
    "2026-10-19": 5,
@@ -3302,11 +3308,11 @@
   "GetKnowbie/knowbie-back": {
    "tests": {
     "test": 669,
-    "code": 3264
+    "code": 3270
    },
    "types": {
     "feature": 32,
-    "chore": 7,
+    "chore": 8,
     "fix": 9,
     "refactor": 1,
     "test": 1
@@ -3361,7 +3367,8 @@
     1,
     21,
     2,
-    49
+    49,
+    6
    ],
    "days": {
     "2026-10-23": 3,
@@ -3391,14 +3398,15 @@
     "2025-05-26": 1,
     "2025-05-20": 7,
     "2026-11-27": 1,
-    "2026-11-13": 1
+    "2026-11-13": 1,
+    "2026-11-30": 1
    },
    "slots": {
     "4-15": 1,
     "4-14": 3,
     "1-14": 1,
     "0-18": 1,
-    "0-14": 2,
+    "0-14": 3,
     "0-13": 2,
     "5-15": 1,
     "3-8": 2,
@@ -3439,7 +3447,7 @@
      "2025-07": 61,
      "2025-06": 7,
      "2025-05": 89,
-     "2026-11": 49
+     "2026-11": 55
     },
     "Dotenv": {
      "2026-02": 3,
@@ -6043,6 +6051,16 @@
  },
  "recent": [
   {
+   "repo": "GetKnowbie/knowbie-back",
+   "sha": "87dac4b",
+   "date": "2026-11-30T19:51:12Z",
+   "type": "chore",
+   "message": "",
+   "areas": {
+    "backend": 6
+   }
+  },
+  {
    "repo": "GetKnowbie/end-user",
    "sha": "c873b5a",
    "date": "2026-11-28T03:21:40Z",
@@ -8411,16 +8429,6 @@
    }
   },
   {
-   "repo": "GetKnowbie/knowbie-back",
-   "sha": "7edba96",
-   "date": "2026-01-12T18:44:02Z",
-   "type": "feature",
-   "message": "",
-   "areas": {
-    "backend": 239
-   }
-  },
-  {
    "repo": "Arpnik/EDU-Chunking-RAG",
    "sha": "d268b78",
    "date": "2025-12-25T22:18:47Z",
@@ -10410,15 +10418,15 @@
   }
  },
  "pull_requests": {
-  "since": "2023-12-01",
+  "since": "2023-12-02",
   "all": {
-   "opened": 244,
+   "opened": 247,
    "merged": 221,
    "reviewed": 9
   },
   "orgs": {
    "altconvey": {
-    "opened": 125,
+    "opened": 128,
     "merged": 113,
     "reviewed": 0
    },
@@ -10429,5 +10437,5 @@
    }
   }
  },
- "generated_at": "2026-11-30T12:54:08.583280+00:00"
+ "generated_at": "2026-12-01T20:22:38.013664+00:00"
 }
