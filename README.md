@@ -27,7 +27,7 @@
 | 🧪 Personal | 24 | 446 | +400,281 | −26,702 |
 | **Both** | 34 | 1,014 | +565,643 | −98,926 |
 
-<sub>🔄 All stats, charts and activity on this page update automatically every day from my commit history · last updated Dec 01, 2026</sub>
+<sub>🔄 All stats, charts and activity on this page update automatically every day from my commit history · last updated Dec 03, 2026</sub>
 
 ## 🧭 What I work on
 
@@ -102,7 +102,7 @@ Every changed file in my commits is classified as **AI / ML**, **Backend**, **De
 | ✂️ Small commits (≤ 200 lines) | 78% | 77% | 77% |
 | 🧩 Commit mix | Features 62% · Fixes 15% · Build/CI 11% | Features 57% · Docs 14% · Refactors 10% | Features 60% · Fixes 12% · Build/CI 8% |
 | ♻️ Lines deleted per 100 added | 32 | 21 | 27 |
-| 📅 Active days, last 12 months | 119 | 46 | 155 |
+| 📅 Active days, last 12 months | 119 | 45 | 154 |
 | 🔥 Longest streak | 6 days | 14 days | 14 days |
 | 🕒 Most active | Wednesdays, 10:00–13:00 | Fridays, 12:00–15:00 | Tuesdays, 10:00–13:00 |
 | 🗣️ Languages, last 90 days | JavaScript, Python, Java, Terraform | JavaScript, Python, HTML, Docker | JavaScript, Python, Java, Terraform |
@@ -153,4 +153,4 @@ React UI, Java REST API, Python AI services and Terraform-managed infrastructure
 <sub>+ 14 more in the [full stats](https://github.com/Arpnik/git-tracker/blob/main/README_STATS.md) and the [dashboard](https://arpnik.github.io/git-tracker/).</sub>
 
 ---
-<sub>🤖 This page regenerates daily from my commit history by [git-tracker](https://github.com/Arpnik/git-tracker) ([how it works](https://github.com/Arpnik/git-tracker/blob/main/docs/HOW_IT_WORKS.md)) · last updated Dec 01, 2026</sub>
+<sub>🤖 This page regenerates daily from my commit history by [git-tracker](https://github.com/Arpnik/git-tracker) ([how it works](https://github.com/Arpnik/git-tracker/blob/main/docs/HOW_IT_WORKS.md)) · last updated Dec 03, 2026</sub>
