@@ -1,7 +1,7 @@
 {
  "totals": {
-  "commits": 1014,
-  "additions": 565643,
+  "commits": 1015,
+  "additions": 565644,
   "deletions": 98926
  },
  "by_repo": {
@@ -151,8 +151,8 @@
    "deletions": 1349
   },
   "altconvey/acy-ui": {
-   "commits": 44,
-   "additions": 24758,
+   "commits": 45,
+   "additions": 24759,
    "deletions": 12270
   },
   "altconvey/acy-rest": {
@@ -178,9 +178,9 @@
  },
  "by_language": {
   "JavaScript": {
-   "additions": 39276,
+   "additions": 39277,
    "deletions": 15292,
-   "files": 818
+   "files": 819
   },
   "JSON": {
    "additions": 109573,
@@ -480,9 +480,9 @@
  },
  "by_category": {
   "frontend": {
-   "additions": 52554,
+   "additions": 52555,
    "deletions": 26819,
-   "files": 905
+   "files": 906
   },
   "other": {
    "additions": 159462,
@@ -972,8 +972,8 @@
    "deletions": 155
   },
   "2026-11-30": {
-   "commits": 1,
-   "additions": 3,
+   "commits": 2,
+   "additions": 4,
    "deletions": 3
   }
  },
@@ -1908,9 +1908,9 @@
   },
   "altconvey/acy-ui": {
    "JavaScript": {
-    "additions": 18942,
+    "additions": 18943,
     "deletions": 4611,
-    "files": 297
+    "files": 298
    },
    "Markdown": {
     "additions": 247,
@@ -2099,9 +2099,9 @@
    "files": 1234
   },
   "frontend": {
-   "additions": 34471,
+   "additions": 34472,
    "deletions": 14485,
-   "files": 811
+   "files": 812
   },
   "other": {
    "additions": 25595,
@@ -2530,9 +2530,9 @@
   },
   "altconvey/acy-ui": {
    "frontend": {
-    "additions": 19668,
+    "additions": 19669,
     "deletions": 4609,
-    "files": 311
+    "files": 312
    },
    "other": {
     "additions": 1602,
@@ -2854,7 +2854,8 @@
    "2026-02-23": 1,
    "2026-02-16": 4,
    "2026-02-02": 1,
-   "2026-01-26": 1
+   "2026-01-26": 1,
+   "2026-11-30": 1
   },
   "altconvey/acy-rest": {
    "2026-11-23": 1,
@@ -5273,11 +5274,11 @@
   "altconvey/acy-ui": {
    "tests": {
     "test": 486,
-    "code": 23791
+    "code": 23792
    },
    "types": {
     "chore": 2,
-    "feature": 31,
+    "feature": 32,
     "fix": 10,
     "refactor": 1
    },
@@ -5325,7 +5326,8 @@
     8,
     139,
     155,
-    146
+    146,
+    1
    ],
    "days": {
     "2026-11-26": 1,
@@ -5364,7 +5366,8 @@
     "2026-02-19": 2,
     "2026-02-17": 1,
     "2026-02-06": 1,
-    "2026-01-30": 1
+    "2026-01-30": 1,
+    "2026-12-03": 1
    },
    "slots": {
     "3-16": 1,
@@ -5372,7 +5375,7 @@
     "0-11": 3,
     "1-11": 3,
     "0-15": 2,
-    "3-14": 2,
+    "3-14": 3,
     "2-10": 2,
     "1-17": 1,
     "2-11": 2,
@@ -5411,7 +5414,8 @@
      "2026-04": 841,
      "2026-03": 374,
      "2026-02": 354,
-     "2026-01": 146
+     "2026-01": 146,
+     "2026-12": 1
     },
     "JSON": {
      "2026-11": 8,
@@ -6050,6 +6054,16 @@
   }
  },
  "recent": [
+  {
+   "repo": "altconvey/acy-ui",
+   "sha": "b2042e1",
+   "date": "2026-12-03T19:16:33Z",
+   "type": "feature",
+   "message": "",
+   "areas": {
+    "frontend": 1
+   }
+  },
   {
    "repo": "GetKnowbie/knowbie-back",
    "sha": "87dac4b",
@@ -7233,17 +7247,6 @@
    "message": "",
    "areas": {
     "frontend": 2
-   }
-  },
-  {
-   "repo": "altconvey/acy-ui",
-   "sha": "a333ec6",
-   "date": "2026-09-02T19:56:16Z",
-   "type": "feature",
-   "message": "",
-   "areas": {
-    "other": 800,
-    "frontend": 5166
    }
   },
   {
@@ -10418,24 +10421,24 @@
   }
  },
  "pull_requests": {
-  "since": "2023-12-04",
+  "since": "2023-12-05",
   "all": {
-   "opened": 247,
-   "merged": 221,
-   "reviewed": 9
+   "opened": 249,
+   "merged": 222,
+   "reviewed": 10
   },
   "orgs": {
    "altconvey": {
-    "opened": 128,
-    "merged": 113,
+    "opened": 130,
+    "merged": 114,
     "reviewed": 0
    },
    "GetKnowbie": {
     "opened": 59,
     "merged": 56,
-    "reviewed": 7
+    "reviewed": 8
    }
   }
  },
- "generated_at": "2026-12-03T01:33:02.686352+00:00"
+ "generated_at": "2026-12-04T03:52:24.482537+00:00"
 }
