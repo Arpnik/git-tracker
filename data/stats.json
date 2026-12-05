@@ -1,8 +1,8 @@
 {
  "totals": {
-  "commits": 1015,
-  "additions": 565644,
-  "deletions": 98926
+  "commits": 1019,
+  "additions": 568410,
+  "deletions": 99347
  },
  "by_repo": {
   "GetKnowbie/Operators": {
@@ -151,14 +151,14 @@
    "deletions": 1349
   },
   "altconvey/acy-ui": {
-   "commits": 45,
-   "additions": 24759,
-   "deletions": 12270
+   "commits": 46,
+   "additions": 24970,
+   "deletions": 12520
   },
   "altconvey/acy-rest": {
-   "commits": 37,
-   "additions": 16659,
-   "deletions": 4383
+   "commits": 39,
+   "additions": 19121,
+   "deletions": 4530
   },
   "altconvey/acy-ai": {
    "commits": 50,
@@ -166,9 +166,9 @@
    "deletions": 1278
   },
   "altconvey/acy-materials": {
-   "commits": 20,
-   "additions": 29658,
-   "deletions": 1038
+   "commits": 21,
+   "additions": 29751,
+   "deletions": 1062
   },
   "altconvey/acy-ai-contract": {
    "commits": 129,
@@ -178,14 +178,14 @@
  },
  "by_language": {
   "JavaScript": {
-   "additions": 39277,
-   "deletions": 15292,
-   "files": 819
+   "additions": 39333,
+   "deletions": 15307,
+   "files": 823
   },
   "JSON": {
-   "additions": 109573,
-   "deletions": 22650,
-   "files": 201
+   "additions": 109821,
+   "deletions": 22909,
+   "files": 213
   },
   "Production": {
    "additions": 1,
@@ -208,9 +208,9 @@
    "files": 8
   },
   "Markdown": {
-   "additions": 10815,
-   "deletions": 5638,
-   "files": 209
+   "additions": 10844,
+   "deletions": 5643,
+   "files": 210
   },
   "Lock": {
    "additions": 15361,
@@ -268,9 +268,9 @@
    "files": 1
   },
   "YAML": {
-   "additions": 1247,
+   "additions": 1249,
    "deletions": 297,
-   "files": 97
+   "files": 98
   },
   "Dart": {
    "additions": 5253,
@@ -343,9 +343,9 @@
    "files": 2
   },
   "Shell": {
-   "additions": 1255,
+   "additions": 1256,
    "deletions": 149,
-   "files": 14
+   "files": 15
   },
   "Ph14t": {
    "additions": 2,
@@ -353,9 +353,9 @@
    "files": 4
   },
   "Java": {
-   "additions": 26002,
-   "deletions": 7100,
-   "files": 572
+   "additions": 28432,
+   "deletions": 7242,
+   "files": 586
   },
   "Conf": {
    "additions": 11,
@@ -480,19 +480,19 @@
  },
  "by_category": {
   "frontend": {
-   "additions": 52555,
-   "deletions": 26819,
-   "files": 906
+   "additions": 52614,
+   "deletions": 26834,
+   "files": 911
   },
   "other": {
-   "additions": 159462,
-   "deletions": 39096,
-   "files": 843
+   "additions": 159711,
+   "deletions": 39355,
+   "files": 856
   },
   "docs": {
-   "additions": 10323,
-   "deletions": 5322,
-   "files": 201
+   "additions": 10352,
+   "deletions": 5327,
+   "files": 202
   },
   "ui_design": {
    "additions": 2649,
@@ -500,14 +500,14 @@
    "files": 105
   },
   "infra": {
-   "additions": 6261,
+   "additions": 6263,
    "deletions": 1475,
-   "files": 296
+   "files": 297
   },
   "backend": {
-   "additions": 82208,
-   "deletions": 19690,
-   "files": 1480
+   "additions": 84635,
+   "deletions": 19832,
+   "files": 1493
   },
   "data_ml": {
    "additions": 249894,
@@ -972,9 +972,9 @@
    "deletions": 155
   },
   "2026-11-30": {
-   "commits": 2,
-   "additions": 4,
-   "deletions": 3
+   "commits": 6,
+   "additions": 2770,
+   "deletions": 424
   }
  },
  "by_repo_language": {
@@ -1908,9 +1908,9 @@
   },
   "altconvey/acy-ui": {
    "JavaScript": {
-    "additions": 18943,
-    "deletions": 4611,
-    "files": 298
+    "additions": 18999,
+    "deletions": 4626,
+    "files": 302
    },
    "Markdown": {
     "additions": 247,
@@ -1918,9 +1918,9 @@
     "files": 1
    },
    "JSON": {
-    "additions": 4768,
-    "deletions": 7612,
-    "files": 6
+    "additions": 4923,
+    "deletions": 7847,
+    "files": 8
    },
    "SCSS": {
     "additions": 801,
@@ -1930,9 +1930,9 @@
   },
   "altconvey/acy-rest": {
    "Java": {
-    "additions": 16215,
-    "deletions": 4108,
-    "files": 239
+    "additions": 18645,
+    "deletions": 4250,
+    "files": 253
    },
    "Config": {
     "additions": 10,
@@ -1940,9 +1940,9 @@
     "files": 3
    },
    "YAML": {
-    "additions": 81,
+    "additions": 83,
     "deletions": 51,
-    "files": 7
+    "files": 8
    },
    "XML": {
     "additions": 45,
@@ -1955,14 +1955,14 @@
     "files": 2
    },
    "Markdown": {
-    "additions": 75,
-    "deletions": 7,
-    "files": 3
+    "additions": 104,
+    "deletions": 12,
+    "files": 4
    },
    "Shell": {
-    "additions": 191,
+    "additions": 192,
     "deletions": 146,
-    "files": 2
+    "files": 3
    },
    "Properties": {
     "additions": 4,
@@ -1979,9 +1979,9 @@
   },
   "altconvey/acy-materials": {
    "JSON": {
-    "additions": 29105,
-    "deletions": 980,
-    "files": 54
+    "additions": 29198,
+    "deletions": 1004,
+    "files": 64
    },
    "YAML": {
     "additions": 189,
@@ -2094,24 +2094,24 @@
  },
  "by_area": {
   "backend": {
-   "additions": 49738,
-   "deletions": 16943,
-   "files": 1234
+   "additions": 51828,
+   "deletions": 17079,
+   "files": 1259
   },
   "frontend": {
-   "additions": 34472,
-   "deletions": 14485,
-   "files": 812
+   "additions": 34535,
+   "deletions": 14507,
+   "files": 817
   },
   "other": {
-   "additions": 25595,
-   "deletions": 14177,
-   "files": 793
+   "additions": 25772,
+   "deletions": 14410,
+   "files": 795
   },
   "devops": {
-   "additions": 9531,
+   "additions": 9532,
    "deletions": 2021,
-   "files": 280
+   "files": 281
   },
   "ai": {
    "additions": 75123,
@@ -2530,31 +2530,31 @@
   },
   "altconvey/acy-ui": {
    "frontend": {
-    "additions": 19669,
-    "deletions": 4609,
-    "files": 312
+    "additions": 19732,
+    "deletions": 4631,
+    "files": 317
    },
    "other": {
-    "additions": 1602,
-    "deletions": 1045,
-    "files": 4
+    "additions": 1750,
+    "deletions": 1273,
+    "files": 5
    }
   },
   "altconvey/acy-rest": {
    "backend": {
-    "additions": 15380,
-    "deletions": 4106,
-    "files": 247
+    "additions": 17377,
+    "deletions": 4218,
+    "files": 262
    },
    "devops": {
-    "additions": 268,
+    "additions": 269,
     "deletions": 197,
-    "files": 5
+    "files": 6
    },
    "other": {
-    "additions": 105,
-    "deletions": 34,
-    "files": 4
+    "additions": 134,
+    "deletions": 39,
+    "files": 5
    },
    "ai": {
     "additions": 65,
@@ -2576,9 +2576,9 @@
   },
   "altconvey/acy-materials": {
    "backend": {
-    "additions": 8801,
-    "deletions": 979,
-    "files": 51
+    "additions": 8894,
+    "deletions": 1003,
+    "files": 61
    },
    "ai": {
     "additions": 2416,
@@ -2855,7 +2855,7 @@
    "2026-02-16": 4,
    "2026-02-02": 1,
    "2026-01-26": 1,
-   "2026-11-30": 1
+   "2026-11-30": 2
   },
   "altconvey/acy-rest": {
    "2026-11-23": 1,
@@ -2880,7 +2880,8 @@
    "2026-04-06": 1,
    "2026-02-16": 1,
    "2026-02-02": 1,
-   "2026-01-26": 1
+   "2026-01-26": 1,
+   "2026-11-30": 2
   },
   "altconvey/acy-ai": {
    "2026-07-27": 8,
@@ -2904,7 +2905,8 @@
    "2026-05-04": 2,
    "2026-03-02": 1,
    "2026-01-26": 1,
-   "2026-01-19": 1
+   "2026-01-19": 1,
+   "2026-11-30": 1
   },
   "altconvey/acy-ai-contract": {
    "2026-11-16": 9,
@@ -5273,13 +5275,13 @@
   },
   "altconvey/acy-ui": {
    "tests": {
-    "test": 486,
-    "code": 23792
+    "test": 518,
+    "code": 23845
    },
    "types": {
     "chore": 2,
     "feature": 32,
-    "fix": 10,
+    "fix": 11,
     "refactor": 1
    },
    "sizes": [
@@ -5327,7 +5329,8 @@
     139,
     155,
     146,
-    1
+    1,
+    85
    ],
    "days": {
     "2026-11-26": 1,
@@ -5367,7 +5370,8 @@
     "2026-02-17": 1,
     "2026-02-06": 1,
     "2026-01-30": 1,
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-04": 1
    },
    "slots": {
     "3-16": 1,
@@ -5400,7 +5404,7 @@
     "5-22": 1,
     "3-23": 1,
     "1-23": 1,
-    "4-14": 1,
+    "4-14": 2,
     "4-9": 1
    },
    "lang_months": {
@@ -5415,12 +5419,13 @@
      "2026-03": 374,
      "2026-02": 354,
      "2026-01": 146,
-     "2026-12": 1
+     "2026-12": 72
     },
     "JSON": {
      "2026-11": 8,
      "2026-10": 21,
-     "2026-09": 4
+     "2026-09": 4,
+     "2026-12": 14
     },
     "SCSS": {
      "2026-11": 162,
@@ -5432,13 +5437,13 @@
   },
   "altconvey/acy-rest": {
    "tests": {
-    "test": 7678,
-    "code": 12338
+    "test": 9720,
+    "code": 12406
    },
    "types": {
     "chore": 2,
-    "feature": 23,
-    "test": 7,
+    "feature": 24,
+    "test": 8,
     "fix": 3,
     "refactor": 2
    },
@@ -5479,7 +5484,9 @@
     74,
     156,
     86,
-    152
+    152,
+    2,
+    2108
    ],
    "days": {
     "2026-11-26": 1,
@@ -5513,7 +5520,8 @@
     "2026-04-06": 1,
     "2026-02-17": 1,
     "2026-02-06": 1,
-    "2026-01-30": 1
+    "2026-01-30": 1,
+    "2026-12-04": 2
    },
    "slots": {
     "3-16": 2,
@@ -5526,14 +5534,14 @@
     "4-10": 5,
     "1-17": 1,
     "4-15": 2,
-    "4-13": 1,
+    "4-13": 2,
     "2-10": 1,
     "2-16": 1,
     "2-15": 1,
     "2-9": 1,
     "3-17": 1,
     "4-9": 1,
-    "4-11": 2,
+    "4-11": 3,
     "3-15": 2,
     "1-14": 2
    },
@@ -5548,7 +5556,8 @@
      "2026-05": 1820,
      "2026-04": 71,
      "2026-02": 242,
-     "2026-01": 152
+     "2026-01": 152,
+     "2026-12": 2107
     },
     "Config": {
      "2026-11": 2,
@@ -5560,7 +5569,8 @@
      "2026-09": 1,
      "2026-07": 11,
      "2026-05": 113,
-     "2026-04": 3
+     "2026-04": 3,
+     "2026-12": 2
     },
     "XML": {
      "2026-10": 2,
@@ -5571,7 +5581,8 @@
     },
     "Shell": {
      "2026-07": 158,
-     "2026-05": 179
+     "2026-05": 179,
+     "2026-12": 1
     },
     "Properties": {
      "2026-07": 4
@@ -5686,12 +5697,12 @@
   "altconvey/acy-materials": {
    "tests": {
     "test": 0,
-    "code": 12538
+    "code": 12655
    },
    "types": {
     "test": 1,
     "chore": 3,
-    "feature": 12,
+    "feature": 13,
     "refactor": 2,
     "fix": 2
    },
@@ -5715,7 +5726,8 @@
     12,
     6,
     182,
-    74
+    74,
+    117
    ],
    "days": {
     "2026-11-27": 1,
@@ -5737,7 +5749,8 @@
     "2026-05-04": 1,
     "2026-03-03": 1,
     "2026-01-29": 1,
-    "2026-01-19": 1
+    "2026-01-19": 1,
+    "2026-12-04": 1
    },
    "slots": {
     "4-14": 2,
@@ -5749,7 +5762,7 @@
     "3-13": 1,
     "0-10": 2,
     "4-11": 1,
-    "4-10": 1,
+    "4-10": 2,
     "3-15": 1,
     "3-10": 1,
     "3-14": 1,
@@ -5764,7 +5777,8 @@
      "2026-07": 4356,
      "2026-06": 330,
      "2026-03": 6,
-     "2026-01": 256
+     "2026-01": 256,
+     "2026-12": 117
     },
     "YAML": {
      "2026-11": 68,
@@ -6054,6 +6068,49 @@
   }
  },
  "recent": [
+  {
+   "repo": "altconvey/acy-ui",
+   "sha": "a72386a",
+   "date": "2026-12-04T19:51:32Z",
+   "type": "fix",
+   "message": "",
+   "areas": {
+    "other": 376,
+    "frontend": 85
+   }
+  },
+  {
+   "repo": "altconvey/acy-rest",
+   "sha": "3356a37",
+   "date": "2026-12-04T18:10:52Z",
+   "type": "test",
+   "message": "",
+   "areas": {
+    "backend": 2
+   }
+  },
+  {
+   "repo": "altconvey/acy-rest",
+   "sha": "01d4c22",
+   "date": "2026-12-04T16:13:13Z",
+   "type": "feature",
+   "message": "",
+   "areas": {
+    "devops": 1,
+    "backend": 2107,
+    "other": 34
+   }
+  },
+  {
+   "repo": "altconvey/acy-materials",
+   "sha": "53b7e49",
+   "date": "2026-12-04T15:55:18Z",
+   "type": "feature",
+   "message": "",
+   "areas": {
+    "backend": 117
+   }
+  },
   {
    "repo": "altconvey/acy-ui",
    "sha": "b2042e1",
@@ -7135,17 +7192,6 @@
    }
   },
   {
-   "repo": "altconvey/acy-rest",
-   "sha": "aec2b70",
-   "date": "2026-09-30T14:57:54Z",
-   "type": "feature",
-   "message": "",
-   "areas": {
-    "backend": 1127,
-    "ai": 61
-   }
-  },
-  {
    "repo": "altconvey/acy-ui",
    "sha": "6e9a56d",
    "date": "2026-09-30T14:47:23Z",
@@ -7153,16 +7199,6 @@
    "message": "",
    "areas": {
     "frontend": 810
-   }
-  },
-  {
-   "repo": "altconvey/acy-rest",
-   "sha": "96ca03e",
-   "date": "2026-09-23T20:28:35Z",
-   "type": "test",
-   "message": "",
-   "areas": {
-    "backend": 23
    }
   },
   {
@@ -7237,16 +7273,6 @@
     "devops": 60,
     "backend": 774,
     "other": 2
-   }
-  },
-  {
-   "repo": "altconvey/acy-ui",
-   "sha": "29ec417",
-   "date": "2026-09-04T15:50:28Z",
-   "type": "fix",
-   "message": "",
-   "areas": {
-    "frontend": 2
    }
   },
   {
@@ -7545,16 +7571,6 @@
    "areas": {
     "devops": 18,
     "backend": 54
-   }
-  },
-  {
-   "repo": "altconvey/acy-materials",
-   "sha": "198a2b7",
-   "date": "2026-06-16T15:53:47Z",
-   "type": "feature",
-   "message": "",
-   "areas": {
-    "backend": 176
    }
   },
   {
@@ -10421,24 +10437,24 @@
   }
  },
  "pull_requests": {
-  "since": "2023-12-05",
+  "since": "2023-12-06",
   "all": {
    "opened": 249,
-   "merged": 222,
-   "reviewed": 10
+   "merged": 226,
+   "reviewed": 11
   },
   "orgs": {
    "altconvey": {
     "opened": 130,
-    "merged": 114,
+    "merged": 118,
     "reviewed": 0
    },
    "GetKnowbie": {
     "opened": 59,
     "merged": 56,
-    "reviewed": 8
+    "reviewed": 9
    }
   }
  },
- "generated_at": "2026-12-04T03:52:24.482537+00:00"
+ "generated_at": "2026-12-05T11:28:41.030344+00:00"
 }

@@ -19,37 +19,37 @@
 
 **Tech Stack:** Python · PyTorch · LangGraph · LlamaIndex · AWS · Terraform · Docker · Java · React · Node.js
 
-> **1,015 commits** across **34 repositories** (10 industry, 24 personal) · **+566k** lines added · **−99k** lines deleted · **60 commits in the last 4 weeks**
+> **1,019 commits** across **34 repositories** (10 industry, 24 personal) · **+568k** lines added · **−99k** lines deleted · **64 commits in the last 4 weeks**
 
 | | Repos | Commits | Lines added | Lines deleted |
 |---|--:|--:|--:|--:|
-| 💼 Industry | 10 | 569 | +165,363 | −72,224 |
+| 💼 Industry | 10 | 573 | +168,129 | −72,645 |
 | 🧪 Personal | 24 | 446 | +400,281 | −26,702 |
-| **Both** | 34 | 1,015 | +565,644 | −98,926 |
+| **Both** | 34 | 1,019 | +568,410 | −99,347 |
 
-<sub>🔄 All stats, charts and activity on this page update automatically every day from my commit history · last updated Dec 04, 2026</sub>
+<sub>🔄 All stats, charts and activity on this page update automatically every day from my commit history · last updated Dec 05, 2026</sub>
 
 ## 🧭 What I work on
 
 Every changed file in my commits is classified as **AI / ML**, **Backend**, **DevOps** or **Frontend**, then split into **industry** work (production code at companies) vs **personal** projects. Expand a view below, or [open the interactive dashboard](https://arpnik.github.io/git-tracker/) to toggle areas and click into repos. <sub>Area figures count at most 800 lines per file per commit, so generated files and notebook outputs don't dominate; the totals above are raw.</sub>
 
 <details open>
-<summary><b>🌐 Both</b> · 34 repos · 1,015 commits · AI / ML 41% · Backend 31% · Frontend 23%</summary>
+<summary><b>🌐 Both</b> · 34 repos · 1,019 commits · AI / ML 40% · Backend 32% · Frontend 23%</summary>
 <br>
 
 <img src="./assets/work-split-all.svg" alt="Both work split" width="460">
 
 | Area | Share | Added | Deleted | |
 |---|--:|--:|--:|---|
-| 🧠 AI / ML | 41% | +75,123 | −12,459 | [explore →](https://arpnik.github.io/git-tracker/#scope=all&area=ai) |
-| ⚙️ Backend | 31% | +49,738 | −16,943 | [explore →](https://arpnik.github.io/git-tracker/#scope=all&area=backend) |
-| 🚀 DevOps | 5% | +9,531 | −2,021 | [explore →](https://arpnik.github.io/git-tracker/#scope=all&area=devops) |
-| 🎨 Frontend | 23% | +34,472 | −14,485 | [explore →](https://arpnik.github.io/git-tracker/#scope=all&area=frontend) |
+| 🧠 AI / ML | 40% | +75,123 | −12,459 | [explore →](https://arpnik.github.io/git-tracker/#scope=all&area=ai) |
+| ⚙️ Backend | 32% | +51,828 | −17,079 | [explore →](https://arpnik.github.io/git-tracker/#scope=all&area=backend) |
+| 🚀 DevOps | 5% | +9,532 | −2,021 | [explore →](https://arpnik.github.io/git-tracker/#scope=all&area=devops) |
+| 🎨 Frontend | 23% | +34,535 | −14,507 | [explore →](https://arpnik.github.io/git-tracker/#scope=all&area=frontend) |
 
 </details>
 
 <details>
-<summary><b>💼 Industry</b> · 10 repos · 569 commits · Frontend 38% · Backend 30% · AI / ML 26%</summary>
+<summary><b>💼 Industry</b> · 10 repos · 573 commits · Frontend 37% · Backend 32% · AI / ML 26%</summary>
 <br>
 
 <img src="./assets/work-split-professional.svg" alt="Industry work split" width="460">
@@ -57,9 +57,9 @@ Every changed file in my commits is classified as **AI / ML**, **Backend**, **De
 | Area | Share | Added | Deleted | |
 |---|--:|--:|--:|---|
 | 🧠 AI / ML | 26% | +25,706 | −6,323 | [explore →](https://arpnik.github.io/git-tracker/#scope=professional&area=ai) |
-| ⚙️ Backend | 30% | +28,599 | −8,530 | [explore →](https://arpnik.github.io/git-tracker/#scope=professional&area=backend) |
-| 🚀 DevOps | 6% | +5,970 | −1,097 | [explore →](https://arpnik.github.io/git-tracker/#scope=professional&area=devops) |
-| 🎨 Frontend | 38% | +32,271 | −13,741 | [explore →](https://arpnik.github.io/git-tracker/#scope=professional&area=frontend) |
+| ⚙️ Backend | 32% | +30,689 | −8,666 | [explore →](https://arpnik.github.io/git-tracker/#scope=professional&area=backend) |
+| 🚀 DevOps | 6% | +5,971 | −1,097 | [explore →](https://arpnik.github.io/git-tracker/#scope=professional&area=devops) |
+| 🎨 Frontend | 37% | +32,334 | −13,763 | [explore →](https://arpnik.github.io/git-tracker/#scope=professional&area=frontend) |
 
 </details>
 
@@ -97,17 +97,17 @@ Every changed file in my commits is classified as **AI / ML**, **Backend**, **De
 
 | | 💼 Industry | 🧪 Personal | Both |
 |---|---|---|---|
-| 🧪 Test code share | 13% | 9% | 11% |
+| 🧪 Test code share | 14% | 9% | 12% |
 | 📏 Median commit size | 37 lines | 44 lines | 41 lines |
 | ✂️ Small commits (≤ 200 lines) | 78% | 77% | 77% |
-| 🧩 Commit mix | Features 62% · Fixes 15% · Build/CI 11% | Features 57% · Docs 14% · Refactors 10% | Features 60% · Fixes 12% · Build/CI 8% |
+| 🧩 Commit mix | Features 62% · Fixes 16% · Build/CI 10% | Features 57% · Docs 14% · Refactors 10% | Features 60% · Fixes 12% · Build/CI 8% |
 | ♻️ Lines deleted per 100 added | 32 | 21 | 27 |
-| 📅 Active days, last 12 months | 120 | 45 | 155 |
+| 📅 Active days, last 12 months | 121 | 45 | 156 |
 | 🔥 Longest streak | 6 days | 14 days | 14 days |
 | 🕒 Most active | Wednesdays, 10:00–13:00 | Fridays, 12:00–15:00 | Tuesdays, 10:00–13:00 |
 | 🗣️ Languages, last 90 days | JavaScript, Python, Java, Terraform | JavaScript, Python, HTML, Docker | JavaScript, Python, Java, Terraform |
 
-<sub>Pull requests since Dec 2023: 249 opened · 222 merged · 10 reviewed</sub>
+<sub>Pull requests since Dec 2023: 249 opened · 226 merged · 11 reviewed</sub>
 
 ## 💼 Industry experience
 
@@ -125,15 +125,15 @@ Operator & admin platforms (web app frontends + backend), Flutter mobile app, No
 
 ### AltConvey · Software Engineer
 React UI, Java REST API, Python AI services and Terraform-managed infrastructure.  
-<sub>5 repos · 281 commits · AI / ML 33% · Backend 32% · Frontend 27% · DevOps 8%</sub>
+<sub>5 repos · 285 commits · Backend 34% · AI / ML 33% · Frontend 26% · DevOps 8%</sub>
 
 | Repository | Discipline | Commits | Added | Deleted |
 |---|---|--:|--:|--:|
 | `acy-ai-contract` | 🧠 AI / ML | 129 | +37,985 | −16,192 |
 | `acy-ai` | 🧠 AI / ML | 50 | +4,555 | −1,278 |
-| `acy-ui` | 🎨 Frontend (web app) | 45 | +24,759 | −12,270 |
-| `acy-rest` | ⚙️ Backend | 37 | +16,659 | −4,383 |
-| `acy-materials` | ⚙️ Backend | 20 | +29,658 | −1,038 |
+| `acy-ui` | 🎨 Frontend (web app) | 46 | +24,970 | −12,520 |
+| `acy-rest` | ⚙️ Backend | 39 | +19,121 | −4,530 |
+| `acy-materials` | ⚙️ Backend | 21 | +29,751 | −1,062 |
 
 ## 🧪 Projects
 
@@ -153,4 +153,4 @@ React UI, Java REST API, Python AI services and Terraform-managed infrastructure
 <sub>+ 14 more in the [full stats](https://github.com/Arpnik/git-tracker/blob/main/README_STATS.md) and the [dashboard](https://arpnik.github.io/git-tracker/).</sub>
 
 ---
-<sub>🤖 This page regenerates daily from my commit history by [git-tracker](https://github.com/Arpnik/git-tracker) ([how it works](https://github.com/Arpnik/git-tracker/blob/main/docs/HOW_IT_WORKS.md)) · last updated Dec 04, 2026</sub>
+<sub>🤖 This page regenerates daily from my commit history by [git-tracker](https://github.com/Arpnik/git-tracker) ([how it works](https://github.com/Arpnik/git-tracker/blob/main/docs/HOW_IT_WORKS.md)) · last updated Dec 05, 2026</sub>

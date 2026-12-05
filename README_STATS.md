@@ -1,33 +1,33 @@
 # Full dev stats
 
-_Last updated: 2026-12-04T03:52:24.482537+00:00_
+_Last updated: 2026-12-05T11:28:41.030344+00:00_
 
 ← [Back to profile](https://github.com/Arpnik/git-tracker)
 
-**Totals:** 1,015 commits · +565,644 / -98,926 lines
+**Totals:** 1,019 commits · +568,410 / -99,347 lines
 
 ## By work area
 
 | Area | Industry | Personal | All |
 |---|--:|--:|--:|
 | AI / ML | 32,029 | 55,553 | 87,582 |
-| Backend | 37,129 | 29,552 | 66,681 |
-| DevOps | 7,067 | 4,485 | 11,552 |
-| Frontend | 46,012 | 2,945 | 48,957 |
-| Docs & data | 25,550 | 14,222 | 39,772 |
+| Backend | 39,355 | 29,552 | 68,907 |
+| DevOps | 7,068 | 4,485 | 11,553 |
+| Frontend | 46,097 | 2,945 | 49,042 |
+| Docs & data | 25,960 | 14,222 | 40,182 |
 
 ## By language
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
 | Jupyter Notebook | 249,883 | 5,345 | 20 |
-| JSON | 109,573 | 22,650 | 201 |
+| JSON | 109,821 | 22,909 | 213 |
 | Python | 56,172 | 12,563 | 922 |
-| JavaScript | 39,277 | 15,292 | 819 |
+| JavaScript | 39,333 | 15,307 | 823 |
 | Text | 30,529 | 61 | 4 |
-| Java | 26,002 | 7,100 | 572 |
+| Java | 28,432 | 7,242 | 586 |
 | Lock | 15,361 | 14,864 | 26 |
-| Markdown | 10,815 | 5,638 | 209 |
+| Markdown | 10,844 | 5,643 | 210 |
 | Dart | 5,253 | 3,300 | 160 |
 | Solidity | 5,197 | 4,852 | 30 |
 | Terraform | 3,971 | 726 | 106 |
@@ -35,8 +35,8 @@ _Last updated: 2026-12-04T03:52:24.482537+00:00_
 | HTML | 2,095 | 743 | 39 |
 | XML | 1,588 | 319 | 57 |
 | Scala | 1,375 | 1,602 | 33 |
-| Shell | 1,255 | 149 | 14 |
-| YAML | 1,247 | 297 | 97 |
+| Shell | 1,256 | 149 | 15 |
+| YAML | 1,249 | 297 | 98 |
 | SCSS | 801 | 47 | 11 |
 | Other | 754 | 183 | 204 |
 | TypeScript | 245 | 161 | 21 |
@@ -57,18 +57,18 @@ _Last updated: 2026-12-04T03:52:24.482537+00:00_
 | GetKnowbie/knowbie-back | 💼 Industry | Backend | 51 | 10,203 | 5,247 |
 | altconvey/acy-ai | 💼 Industry | AI / ML | 50 | 4,555 | 1,278 |
 | Arpnik/neetcode-submissions | Personal | Backend | 48 | 3,783 | 0 |
-| altconvey/acy-ui | 💼 Industry | Frontend (web app) | 45 | 24,759 | 12,270 |
+| altconvey/acy-ui | 💼 Industry | Frontend (web app) | 46 | 24,970 | 12,520 |
 | Arpnik/EDU-Chunking-RAG | Personal | AI / ML | 41 | 278,427 | 2,717 |
 | Arpnik/SafeNL2SQL | Personal | Backend | 39 | 4,247 | 526 |
-| altconvey/acy-rest | 💼 Industry | Backend | 37 | 16,659 | 4,383 |
+| altconvey/acy-rest | 💼 Industry | Backend | 39 | 19,121 | 4,530 |
 | Arpnik/taskd-technical-challenge | Personal | AI / ML | 33 | 1,324 | 586 |
 | GetKnowbie/AdminV2 | 💼 Industry | Frontend (web app) · Backend | 25 | 15,234 | 14,518 |
 | Arpnik/SOEN-341 | Personal | Backend | 25 | 242 | 24 |
 | FrancescoBonzi/twin-transformer | Personal | AI / ML | 24 | 344 | 226 |
 | Arpnik/git-tracker | Personal | DevOps | 24 | 5,647 | 2,840 |
+| altconvey/acy-materials | 💼 Industry | Backend | 21 | 29,751 | 1,062 |
 | Arpnik/DISRPT-Segmenter | Personal | AI / ML | 20 | 22,034 | 930 |
 | Arpnik/FedBN | Personal | AI / ML | 20 | 2,259 | 843 |
-| altconvey/acy-materials | 💼 Industry | Backend | 20 | 29,658 | 1,038 |
 | Arpnik/COMP-6481-Assignment-2 | Personal | Backend | 16 | 1,531 | 244 |
 | Arpnik/agentic-assistant | Personal | AI / ML | 15 | 12,565 | 1,349 |
 | Arpnik/LinkedInQueenGame | Personal | Backend | 12 | 595 | 13 |
@@ -136,7 +136,7 @@ _Last updated: 2026-12-04T03:52:24.482537+00:00_
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
-| JSON | 29,105 | 980 | 54 |
+| JSON | 29,198 | 1,004 | 64 |
 | Python | 270 | 2 | 3 |
 | YAML | 189 | 24 | 7 |
 | Makefile | 94 | 32 | 5 |
@@ -147,8 +147,8 @@ _Last updated: 2026-12-04T03:52:24.482537+00:00_
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
-| JavaScript | 18,943 | 4,611 | 298 |
-| JSON | 4,768 | 7,612 | 6 |
+| JavaScript | 18,999 | 4,626 | 302 |
+| JSON | 4,923 | 7,847 | 8 |
 | SCSS | 801 | 47 | 11 |
 | Markdown | 247 | 0 | 1 |
 
@@ -182,6 +182,21 @@ _Last updated: 2026-12-04T03:52:24.482537+00:00_
 
 </details>
 
+<details><summary><strong>altconvey/acy-rest</strong></summary>
+
+| Language | + | - | Files touched |
+|---|--:|--:|--:|
+| Java | 18,645 | 4,250 | 253 |
+| Shell | 192 | 146 | 3 |
+| Markdown | 104 | 12 | 4 |
+| YAML | 83 | 51 | 8 |
+| XML | 45 | 43 | 2 |
+| JSON | 38 | 27 | 2 |
+| Config | 10 | 1 | 3 |
+| Properties | 4 | 0 | 1 |
+
+</details>
+
 <details><summary><strong>Fall2024-MLProjects/SignLanguage</strong></summary>
 
 | Language | + | - | Files touched |
@@ -197,21 +212,6 @@ _Last updated: 2026-12-04T03:52:24.482537+00:00_
 | Dev | 0 | 0 | 2 |
 | Test | 0 | 0 | 2 |
 | Train | 0 | 0 | 2 |
-
-</details>
-
-<details><summary><strong>altconvey/acy-rest</strong></summary>
-
-| Language | + | - | Files touched |
-|---|--:|--:|--:|
-| Java | 16,215 | 4,108 | 239 |
-| Shell | 191 | 146 | 2 |
-| YAML | 81 | 51 | 7 |
-| Markdown | 75 | 7 | 3 |
-| XML | 45 | 43 | 2 |
-| JSON | 38 | 27 | 2 |
-| Config | 10 | 1 | 3 |
-| Properties | 4 | 0 | 1 |
 
 </details>
 
