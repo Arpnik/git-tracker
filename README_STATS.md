@@ -1,50 +1,50 @@
 # Full dev stats
 
-_Last updated: 2026-12-05T11:28:41.030344+00:00_
+_Last updated: 2026-12-06T11:21:00.740688+00:00_
 
 ← [Back to profile](https://github.com/Arpnik/git-tracker)
 
-**Totals:** 1,019 commits · +568,410 / -99,347 lines
+**Totals:** 1,028 commits · +596,784 / -101,207 lines
 
 ## By work area
 
 | Area | Industry | Personal | All |
 |---|--:|--:|--:|
-| AI / ML | 32,029 | 55,553 | 87,582 |
-| Backend | 39,355 | 29,552 | 68,907 |
-| DevOps | 7,068 | 4,485 | 11,553 |
-| Frontend | 46,097 | 2,945 | 49,042 |
-| Docs & data | 25,960 | 14,222 | 40,182 |
+| AI / ML | 32,029 | 56,160 | 88,189 |
+| Backend | 39,355 | 42,819 | 82,174 |
+| DevOps | 7,068 | 5,259 | 12,327 |
+| Frontend | 46,097 | 9,302 | 55,399 |
+| Docs & data | 25,960 | 19,272 | 45,232 |
 
 ## By language
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
 | Jupyter Notebook | 249,883 | 5,345 | 20 |
-| JSON | 109,821 | 22,909 | 213 |
-| Python | 56,172 | 12,563 | 922 |
-| JavaScript | 39,333 | 15,307 | 823 |
-| Text | 30,529 | 61 | 4 |
+| JSON | 113,752 | 22,910 | 221 |
+| Python | 69,211 | 13,913 | 1,199 |
+| JavaScript | 39,354 | 15,307 | 824 |
+| Text | 30,905 | 61 | 30 |
 | Java | 28,432 | 7,242 | 586 |
-| Lock | 15,361 | 14,864 | 26 |
-| Markdown | 10,844 | 5,643 | 210 |
+| Lock | 17,922 | 14,871 | 29 |
+| Markdown | 12,599 | 5,883 | 222 |
+| TypeScript | 6,230 | 388 | 89 |
 | Dart | 5,253 | 3,300 | 160 |
 | Solidity | 5,197 | 4,852 | 30 |
 | Terraform | 3,971 | 726 | 106 |
-| Config | 2,737 | 238 | 47 |
-| HTML | 2,095 | 743 | 39 |
+| Config | 2,975 | 239 | 51 |
+| HTML | 2,111 | 744 | 41 |
 | XML | 1,588 | 319 | 57 |
+| YAML | 1,427 | 313 | 104 |
 | Scala | 1,375 | 1,602 | 33 |
-| Shell | 1,256 | 149 | 15 |
-| YAML | 1,249 | 297 | 98 |
+| Shell | 1,293 | 152 | 17 |
 | SCSS | 801 | 47 | 11 |
-| Other | 754 | 183 | 204 |
-| TypeScript | 245 | 161 | 21 |
+| Other | 761 | 183 | 208 |
+| TOML | 281 | 13 | 16 |
 | Kotlin | 172 | 1 | 4 |
-| Image | 169 | 26 | 62 |
-| TOML | 162 | 9 | 9 |
-| Docker | 142 | 80 | 9 |
-| CSS | 125 | 62 | 8 |
+| Image | 169 | 26 | 64 |
+| Docker | 166 | 80 | 11 |
+| CSS | 134 | 62 | 9 |
 
 ## By repository
 
@@ -76,6 +76,7 @@ _Last updated: 2026-12-05T11:28:41.030344+00:00_
 | Arpnik/web-crawler | Personal | Backend | 11 | 3,967 | 269 |
 | Fall2024-MLProjects/SignLanguage | Personal | AI / ML | 10 | 16,965 | 3,742 |
 | Arpnik/COMP-6481-Assignment-3 | Personal | Backend | 9 | 614 | 53 |
+| Arpnik/rfp-response-automation | Personal | Backend | 9 | 28,374 | 1,860 |
 | Arpnik/ProgramSynth | Personal | AI / ML | 8 | 19,122 | 376 |
 | Aisha8665/rexploit-dataset | Personal | Backend | 4 | 5,226 | 4,942 |
 | GetKnowbie/knowbie-cms | 💼 Industry | AI / ML | 3 | 5,069 | 426 |
@@ -140,6 +141,32 @@ _Last updated: 2026-12-05T11:28:41.030344+00:00_
 | Python | 270 | 2 | 3 |
 | YAML | 189 | 24 | 7 |
 | Makefile | 94 | 32 | 5 |
+
+</details>
+
+<details><summary><strong>Arpnik/rfp-response-automation</strong></summary>
+
+| Language | + | - | Files touched |
+|---|--:|--:|--:|
+| Python | 13,039 | 1,350 | 277 |
+| TypeScript | 5,985 | 227 | 68 |
+| JSON | 3,931 | 1 | 8 |
+| Lock | 2,561 | 7 | 3 |
+| Markdown | 1,755 | 240 | 12 |
+| Text | 376 | 0 | 26 |
+| Config | 238 | 1 | 4 |
+| YAML | 178 | 16 | 6 |
+| TOML | 119 | 4 | 7 |
+| Example | 60 | 10 | 4 |
+| Shell | 37 | 3 | 2 |
+| Docker | 24 | 0 | 2 |
+| JavaScript | 21 | 0 | 1 |
+| Conf | 18 | 0 | 1 |
+| HTML | 16 | 1 | 2 |
+| CSS | 9 | 0 | 1 |
+| Other | 7 | 0 | 4 |
+| Image | 0 | 0 | 2 |
+| Xlsx | 0 | 0 | 1 |
 
 </details>
 
