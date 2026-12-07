@@ -48,43 +48,43 @@ _Last updated: 2026-12-07T12:37:49.518516+00:00_
 
 ## By repository
 
-| Repo | Type | Discipline | Commits | + | - |
-|---|---|---|--:|--:|--:|
-| altconvey/acy-ai-contract | 💼 Industry | AI / ML | 129 | 37,985 | 16,192 |
-| GetKnowbie/Operators | 💼 Industry | Frontend (web app) · Backend | 117 | 14,616 | 12,171 |
-| GetKnowbie/end-user | 💼 Industry | Frontend (mobile app) | 92 | 6,625 | 4,701 |
-| anubhavm101/SOEN-6441--TubeLytics | Personal | Backend | 64 | 6,173 | 6,973 |
-| GetKnowbie/knowbie-back | 💼 Industry | Backend | 51 | 10,203 | 5,247 |
-| altconvey/acy-ai | 💼 Industry | AI / ML | 50 | 4,555 | 1,278 |
-| Arpnik/neetcode-submissions | Personal | Backend | 48 | 3,783 | 0 |
-| altconvey/acy-ui | 💼 Industry | Frontend (web app) | 46 | 24,970 | 12,520 |
-| Arpnik/EDU-Chunking-RAG | Personal | AI / ML | 41 | 278,427 | 2,717 |
-| Arpnik/SafeNL2SQL | Personal | Backend | 39 | 4,247 | 526 |
-| altconvey/acy-rest | 💼 Industry | Backend | 39 | 19,121 | 4,530 |
-| Arpnik/taskd-technical-challenge | Personal | AI / ML | 33 | 1,324 | 586 |
-| GetKnowbie/AdminV2 | 💼 Industry | Frontend (web app) · Backend | 25 | 15,234 | 14,518 |
-| Arpnik/SOEN-341 | Personal | Backend | 25 | 242 | 24 |
-| FrancescoBonzi/twin-transformer | Personal | AI / ML | 24 | 344 | 226 |
-| Arpnik/git-tracker | Personal | DevOps | 24 | 5,647 | 2,840 |
-| altconvey/acy-materials | 💼 Industry | Backend | 21 | 29,751 | 1,062 |
-| Arpnik/DISRPT-Segmenter | Personal | AI / ML | 20 | 22,034 | 930 |
-| Arpnik/FedBN | Personal | AI / ML | 20 | 2,259 | 843 |
-| Arpnik/rfp-response-automation | Personal | Backend | 18 | 33,315 | 2,499 |
-| Arpnik/COMP-6481-Assignment-2 | Personal | Backend | 16 | 1,531 | 244 |
-| Arpnik/agentic-assistant | Personal | AI / ML | 15 | 12,565 | 1,349 |
-| Arpnik/LinkedInQueenGame | Personal | Backend | 12 | 595 | 13 |
-| Arpnik/speech-pd-detection | Personal | AI / ML | 12 | 5,430 | 31 |
-| Arpnik/web-crawler | Personal | Backend | 11 | 3,967 | 269 |
-| Fall2024-MLProjects/SignLanguage | Personal | AI / ML | 10 | 16,965 | 3,742 |
-| Arpnik/COMP-6481-Assignment-3 | Personal | Backend | 9 | 614 | 53 |
-| Arpnik/ProgramSynth | Personal | AI / ML | 8 | 19,122 | 376 |
-| Aisha8665/rexploit-dataset | Personal | Backend | 4 | 5,226 | 4,942 |
-| GetKnowbie/knowbie-cms | 💼 Industry | AI / ML | 3 | 5,069 | 426 |
-| Arpnik/test-jest | Personal | Frontend | 3 | 5,947 | 0 |
-| toyosi12/fs-agent | Personal | AI / ML | 3 | 153 | 18 |
-| Arpnik/tech-salary-analysis | Personal | Docs & data | 2 | 366 | 0 |
-| Arpnik/Recommender-Systems | Personal | AI / ML | 2 | 2,955 | 0 |
-| Arpnik/llm-zoomcamp | Personal | AI / ML | 1 | 365 | 0 |
+| Repo | Type | Discipline | Area split | Commits | + | - |
+|---|---|---|---|--:|--:|--:|
+| altconvey/acy-ai-contract | 💼 Industry | AI / ML | AI / ML 78% · DevOps 22% | 129 | 37,985 | 16,192 |
+| GetKnowbie/Operators | 💼 Industry | Frontend (web app) · Backend | Frontend 76% · Backend 24% | 117 | 14,616 | 12,171 |
+| GetKnowbie/end-user | 💼 Industry | Frontend (mobile app) | Frontend 100% | 92 | 6,625 | 4,701 |
+| anubhavm101/SOEN-6441--TubeLytics | Personal | Backend | Backend 91% · Frontend 9% | 64 | 6,173 | 6,973 |
+| GetKnowbie/knowbie-back | 💼 Industry | Backend | Backend 100% | 51 | 10,203 | 5,247 |
+| altconvey/acy-ai | 💼 Industry | AI / ML | AI / ML 100% | 50 | 4,555 | 1,278 |
+| Arpnik/neetcode-submissions | Personal | Backend | Backend 98% · Frontend 2% | 48 | 3,783 | 0 |
+| altconvey/acy-ui | 💼 Industry | Frontend (web app) | Frontend 100% | 46 | 24,970 | 12,520 |
+| Arpnik/EDU-Chunking-RAG | Personal | AI / ML | AI / ML 100% · DevOps 0% | 41 | 278,427 | 2,717 |
+| Arpnik/SafeNL2SQL | Personal | Backend | Backend 78% · AI / ML 19% · DevOps 3% | 39 | 4,247 | 526 |
+| altconvey/acy-rest | 💼 Industry | Backend | Backend 98% · DevOps 2% · AI / ML 0% | 39 | 19,121 | 4,530 |
+| Arpnik/taskd-technical-challenge | Personal | AI / ML | AI / ML 100% | 33 | 1,324 | 586 |
+| GetKnowbie/AdminV2 | 💼 Industry | Frontend (web app) · Backend | Frontend 73% · Backend 27% | 25 | 15,234 | 14,518 |
+| Arpnik/SOEN-341 | Personal | Backend | Backend 100% | 25 | 242 | 24 |
+| FrancescoBonzi/twin-transformer | Personal | AI / ML | AI / ML 100% | 24 | 344 | 226 |
+| Arpnik/git-tracker | Personal | DevOps | DevOps 69% · Frontend 31% | 24 | 5,647 | 2,840 |
+| altconvey/acy-materials | 💼 Industry | Backend | Backend 78% · AI / ML 19% · DevOps 3% | 21 | 29,751 | 1,062 |
+| Arpnik/DISRPT-Segmenter | Personal | AI / ML | AI / ML 100% | 20 | 22,034 | 930 |
+| Arpnik/FedBN | Personal | AI / ML | AI / ML 100% | 20 | 2,259 | 843 |
+| Arpnik/rfp-response-automation | Personal | AI / ML · Backend · Frontend (web app) | Backend 63% · Frontend 31% · DevOps 4% · AI / ML 3% | 18 | 33,315 | 2,499 |
+| Arpnik/COMP-6481-Assignment-2 | Personal | Backend | Backend 100% | 16 | 1,531 | 244 |
+| Arpnik/agentic-assistant | Personal | AI / ML | AI / ML 99% · DevOps 1% | 15 | 12,565 | 1,349 |
+| Arpnik/LinkedInQueenGame | Personal | Backend | Backend 100% | 12 | 595 | 13 |
+| Arpnik/speech-pd-detection | Personal | AI / ML | AI / ML 100% | 12 | 5,430 | 31 |
+| Arpnik/web-crawler | Personal | Backend | Backend 100% | 11 | 3,967 | 269 |
+| Fall2024-MLProjects/SignLanguage | Personal | AI / ML | AI / ML 100% · DevOps 0% | 10 | 16,965 | 3,742 |
+| Arpnik/COMP-6481-Assignment-3 | Personal | Backend | Backend 100% | 9 | 614 | 53 |
+| Arpnik/ProgramSynth | Personal | AI / ML | AI / ML 100% · DevOps 0% | 8 | 19,122 | 376 |
+| Aisha8665/rexploit-dataset | Personal | Backend | Backend 100% | 4 | 5,226 | 4,942 |
+| GetKnowbie/knowbie-cms | 💼 Industry | AI / ML | AI / ML 100% | 3 | 5,069 | 426 |
+| Arpnik/test-jest | Personal | Frontend | Frontend 58% · DevOps 42% | 3 | 5,947 | 0 |
+| toyosi12/fs-agent | Personal | AI / ML | AI / ML 100% | 3 | 153 | 18 |
+| Arpnik/tech-salary-analysis | Personal | Docs & data | – | 2 | 366 | 0 |
+| Arpnik/Recommender-Systems | Personal | AI / ML | AI / ML 100% | 2 | 2,955 | 0 |
+| Arpnik/llm-zoomcamp | Personal | AI / ML | AI / ML 100% | 1 | 365 | 0 |
 
 ## Language detail by repository
 

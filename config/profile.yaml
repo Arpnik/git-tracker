@@ -57,6 +57,7 @@ repo_areas:
   altconvey/acy-ai-contract: ai
   altconvey/acy-materials: backend
   Arpnik/agentic-assistant: ai
+  Arpnik/rfp-response-automation: ai     # LangGraph agents + FastAPI + React
   Arpnik/NL2SQL: ai
   Arpnik/EDU-Chunking-RAG: ai
   Arpnik/DISRPT-Segmenter: ai
@@ -79,6 +80,7 @@ repo_areas:
 repo_paths:
   GetKnowbie/Operators: {client/: frontend, "*": backend}   # React client + Express API
   GetKnowbie/AdminV2: {client/: frontend, "*": backend}     # React client + Express API
+  Arpnik/rfp-response-automation: {ai_workflows/: ai, frontend/: frontend, backend/: backend, models/: backend, "*": ai}
 
 # What each repo's "Discipline" column says, when one measured area isn't the
 # whole story. List areas (ai | backend | devops | frontend), or use
@@ -87,6 +89,7 @@ repo_paths:
 repo_disciplines:
   GetKnowbie/Operators: [frontend:web, backend]
   GetKnowbie/AdminV2: [frontend:web, backend]
+  Arpnik/rfp-response-automation: [ai, backend, frontend:web]
   GetKnowbie/end-user: [frontend:mobile]
   altconvey/acy-ui: [frontend:web]
 

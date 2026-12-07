@@ -725,12 +725,13 @@ def write_stats_md(stats, profile):
         out.append(f"| {lang} | {s['additions']:,} | {s['deletions']:,} | {s['files']:,} |")
 
     out.append("\n## By repository\n")
-    out.append("| Repo | Type | Discipline | Commits | + | - |")
-    out.append("|---|---|---|--:|--:|--:|")
+    out.append("| Repo | Type | Discipline | Area split | Commits | + | - |")
+    out.append("|---|---|---|---|--:|--:|--:|")
     for repo, s in sorted(stats["by_repo"].items(), key=lambda x: -x[1]["commits"]):
         kind = "💼 Industry" if repo_scope(repo, profile) == "professional" else "Personal"
+        split = area_mix_text({a: lines(v) for a, v in stats.get("by_repo_area", {}).get(repo, {}).items()}, 4)
         out.append(f"| {repo} | {kind} | {discipline_text(stats, profile, repo, emoji=False)} "
-                   f"| {s['commits']:,} | {s['additions']:,} | {s['deletions']:,} |")
+                   f"| {split or '–'} | {s['commits']:,} | {s['additions']:,} | {s['deletions']:,} |")
 
     out.append("\n## Language detail by repository\n")
     for repo, langs in sorted(stats.get("by_repo_language", {}).items(),

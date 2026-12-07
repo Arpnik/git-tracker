@@ -103,7 +103,10 @@
   th{color:var(--text-2);font-weight:500;font-size:12px}
   td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
   td .repo{font-family:var(--mono);font-size:13px}
-  td .mini{width:120px}
+  td .mini{width:150px}
+  .mix{display:flex;flex-direction:column;gap:2px;margin-top:5px;font-size:11px;color:var(--text-2);font-variant-numeric:tabular-nums}
+  .mix i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;vertical-align:middle}
+  .mix b{font-weight:500;color:var(--text);margin-left:4px}
   .tags{display:flex;gap:4px;align-items:center}
   .tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--text-2);white-space:nowrap}
   .tag.more{background:none;border:1px dashed var(--line);cursor:help}
@@ -371,6 +374,15 @@ function areaBar(areas) {
     .map(a => `<span title="${esc(DATA.areas[a].label)} ${Math.round(100 * areas[a] / tot)}%" style="width:${100 * areas[a] / tot}%;background:${color(a)}"></span>`).join("")}</div>`;
 }
 
+// Labelled split under each repo's bar, so the mix reads without hovering.
+function areaMix(areas) {
+  const ks = AREA_ORDER.filter(a => a !== "other" && areas[a] > 0);
+  const tot = ks.reduce((s, a) => s + areas[a], 0);
+  if (!tot) return "";
+  return `<div class="mix">${ks.sort((x, y) => areas[y] - areas[x])
+    .map(a => `<span><i style="background:${color(a)}"></i>${esc(DATA.areas[a].label)}<b>${Math.max(1, Math.round(100 * areas[a] / tot))}%</b></span>`).join("")}</div>`;
+}
+
 function renderOrgs() {
   const card = document.getElementById("orgCard");
   card.hidden = state.scope === "personal";
@@ -454,7 +466,7 @@ function renderTable() {
         <td><span class="badge ${pro ? "pro" : "per"}">${pro ? "Industry · " + esc(r.org) : "Personal"}</span></td>
         <td>${esc(r.focus || DATA.areas[primaryArea(r)].label)}</td>
         <td>${techTags(r.tech || [])}</td>
-        <td><div class="mini">${areaBar(r.areas)}</div></td>
+        <td><div class="mini">${areaBar(r.areas)}${areaMix(r.areas)}</div></td>
         <td class="num">${nf.format(r.commits)}</td><td class="num">+${short(r.additions)}</td><td class="num">−${short(r.deletions)}</td></tr>`;
     }).join("") + "</tbody>";
 }
