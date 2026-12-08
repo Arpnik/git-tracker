@@ -1,8 +1,8 @@
 {
  "totals": {
-  "commits": 1037,
-  "additions": 601725,
-  "deletions": 101846
+  "commits": 1046,
+  "additions": 605517,
+  "deletions": 103278
  },
  "by_repo": {
   "GetKnowbie/Operators": {
@@ -136,9 +136,9 @@
    "deletions": 376
   },
   "Arpnik/git-tracker": {
-   "commits": 24,
-   "additions": 5647,
-   "deletions": 2840
+   "commits": 25,
+   "additions": 5720,
+   "deletions": 2885
   },
   "Arpnik/web-crawler": {
    "commits": 11,
@@ -151,14 +151,14 @@
    "deletions": 1349
   },
   "altconvey/acy-ui": {
-   "commits": 46,
-   "additions": 24970,
-   "deletions": 12520
+   "commits": 47,
+   "additions": 24995,
+   "deletions": 12540
   },
   "altconvey/acy-rest": {
-   "commits": 39,
-   "additions": 19121,
-   "deletions": 4530
+   "commits": 40,
+   "additions": 19126,
+   "deletions": 4535
   },
   "altconvey/acy-ai": {
    "commits": 50,
@@ -176,9 +176,9 @@
    "deletions": 16192
   },
   "Arpnik/rfp-response-automation": {
-   "commits": 18,
-   "additions": 33315,
-   "deletions": 2499
+   "commits": 24,
+   "additions": 37004,
+   "deletions": 3861
   }
  },
  "by_language": {
@@ -188,9 +188,9 @@
    "files": 824
   },
   "JSON": {
-   "additions": 113752,
-   "deletions": 22910,
-   "files": 221
+   "additions": 114396,
+   "deletions": 22937,
+   "files": 227
   },
   "Production": {
    "additions": 1,
@@ -208,19 +208,19 @@
    "files": 9
   },
   "CSS": {
-   "additions": 134,
+   "additions": 202,
    "deletions": 62,
-   "files": 9
+   "files": 10
   },
   "Markdown": {
-   "additions": 13227,
-   "deletions": 6205,
-   "files": 227
+   "additions": 13830,
+   "deletions": 7073,
+   "files": 236
   },
   "Lock": {
-   "additions": 18033,
+   "additions": 18062,
    "deletions": 14871,
-   "files": 30
+   "files": 31
   },
   "Image": {
    "additions": 169,
@@ -233,9 +233,9 @@
    "files": 52
   },
   "TypeScript": {
-   "additions": 7496,
-   "deletions": 561,
-   "files": 125
+   "additions": 7900,
+   "deletions": 626,
+   "files": 137
   },
   "Realm": {
    "additions": 0,
@@ -263,9 +263,9 @@
    "files": 2
   },
   "XML": {
-   "additions": 1588,
-   "deletions": 319,
-   "files": 57
+   "additions": 1589,
+   "deletions": 320,
+   "files": 58
   },
   "Mp4": {
    "additions": 0,
@@ -273,9 +273,9 @@
    "files": 1
   },
   "YAML": {
-   "additions": 1428,
+   "additions": 1431,
    "deletions": 314,
-   "files": 105
+   "files": 106
   },
   "Dart": {
    "additions": 5253,
@@ -328,9 +328,9 @@
    "files": 20
   },
   "Python": {
-   "additions": 71805,
-   "deletions": 14031,
-   "files": 1276
+   "additions": 73738,
+   "deletions": 14466,
+   "files": 1334
   },
   "Dev": {
    "additions": 0,
@@ -363,9 +363,9 @@
    "files": 586
   },
   "Conf": {
-   "additions": 30,
-   "deletions": 17,
-   "files": 14
+   "additions": 31,
+   "deletions": 18,
+   "files": 15
   },
   "Scala": {
    "additions": 1375,
@@ -373,9 +373,9 @@
    "files": 33
   },
   "HTML": {
-   "additions": 2111,
-   "deletions": 744,
-   "files": 41
+   "additions": 2140,
+   "deletions": 749,
+   "files": 43
   },
   "Log": {
    "additions": 16,
@@ -403,19 +403,19 @@
    "files": 3
   },
   "TOML": {
-   "additions": 297,
+   "additions": 298,
    "deletions": 14,
-   "files": 17
+   "files": 18
   },
   "Text": {
-   "additions": 31172,
-   "deletions": 75,
-   "files": 53
+   "additions": 31244,
+   "deletions": 105,
+   "files": 61
   },
   "PDF": {
    "additions": 0,
    "deletions": 0,
-   "files": 4
+   "files": 5
   },
   "Safetensors": {
    "additions": 0,
@@ -468,9 +468,9 @@
    "files": 3
   },
   "Example": {
-   "additions": 116,
+   "additions": 120,
    "deletions": 19,
-   "files": 13
+   "files": 14
   },
   "PowerShell": {
    "additions": 44,
@@ -490,34 +490,34 @@
  },
  "by_category": {
   "frontend": {
-   "additions": 63867,
-   "deletions": 27237,
-   "files": 1033
+   "additions": 64955,
+   "deletions": 27306,
+   "files": 1049
   },
   "other": {
-   "additions": 163500,
-   "deletions": 39397,
-   "files": 937
+   "additions": 163636,
+   "deletions": 39452,
+   "files": 954
   },
   "docs": {
-   "additions": 12735,
-   "deletions": 5889,
-   "files": 219
+   "additions": 13338,
+   "deletions": 6757,
+   "files": 228
   },
   "ui_design": {
-   "additions": 2649,
-   "deletions": 780,
-   "files": 106
+   "additions": 2678,
+   "deletions": 785,
+   "files": 108
   },
   "infra": {
-   "additions": 6485,
+   "additions": 6488,
    "deletions": 1498,
-   "files": 310
+   "files": 311
   },
   "backend": {
-   "additions": 100287,
-   "deletions": 21300,
-   "files": 1848
+   "additions": 102220,
+   "deletions": 21735,
+   "files": 1906
   },
   "data_ml": {
    "additions": 249910,
@@ -985,6 +985,11 @@
    "commits": 24,
    "additions": 36085,
    "deletions": 2923
+  },
+  "2026-12-07": {
+   "commits": 9,
+   "additions": 3792,
+   "deletions": 1432
   }
  },
  "by_repo_language": {
@@ -1817,9 +1822,9 @@
   },
   "Arpnik/git-tracker": {
    "Markdown": {
-    "additions": 660,
-    "deletions": 357,
-    "files": 28
+    "additions": 697,
+    "deletions": 394,
+    "files": 29
    },
    "Image": {
     "additions": 147,
@@ -1832,19 +1837,19 @@
     "files": 3
    },
    "HTML": {
-    "additions": 1519,
-    "deletions": 371,
-    "files": 18
+    "additions": 1548,
+    "deletions": 376,
+    "files": 20
    },
    "YAML": {
-    "additions": 320,
+    "additions": 323,
     "deletions": 41,
-    "files": 15
+    "files": 16
    },
    "Python": {
-    "additions": 2747,
-    "deletions": 825,
-    "files": 29
+    "additions": 2751,
+    "deletions": 828,
+    "files": 30
    },
    "Config": {
     "additions": 224,
@@ -1928,9 +1933,9 @@
     "files": 1
    },
    "JSON": {
-    "additions": 4923,
-    "deletions": 7847,
-    "files": 8
+    "additions": 4948,
+    "deletions": 7867,
+    "files": 10
    },
    "SCSS": {
     "additions": 801,
@@ -1955,14 +1960,14 @@
     "files": 8
    },
    "XML": {
-    "additions": 45,
-    "deletions": 43,
-    "files": 2
+    "additions": 46,
+    "deletions": 44,
+    "files": 3
    },
    "JSON": {
-    "additions": 38,
-    "deletions": 27,
-    "files": 2
+    "additions": 42,
+    "deletions": 31,
+    "files": 4
    },
    "Markdown": {
     "additions": 104,
@@ -2108,9 +2113,9 @@
     "files": 7
    },
    "TypeScript": {
-    "additions": 7251,
-    "deletions": 400,
-    "files": 104
+    "additions": 7655,
+    "deletions": 465,
+    "files": 116
    },
    "Shell": {
     "additions": 40,
@@ -2118,24 +2123,24 @@
     "files": 3
    },
    "Markdown": {
-    "additions": 2383,
-    "deletions": 562,
-    "files": 17
+    "additions": 2949,
+    "deletions": 1393,
+    "files": 25
    },
    "Python": {
-    "additions": 15633,
-    "deletions": 1468,
-    "files": 354
+    "additions": 17562,
+    "deletions": 1900,
+    "files": 411
    },
    "Example": {
-    "additions": 60,
+    "additions": 64,
     "deletions": 10,
-    "files": 4
+    "files": 5
    },
    "TOML": {
-    "additions": 135,
+    "additions": 136,
     "deletions": 5,
-    "files": 8
+    "files": 9
    },
    "HTML": {
     "additions": 16,
@@ -2143,9 +2148,9 @@
     "files": 2
    },
    "JSON": {
-    "additions": 3931,
-    "deletions": 1,
-    "files": 8
+    "additions": 4546,
+    "deletions": 4,
+    "files": 10
    },
    "Image": {
     "additions": 0,
@@ -2153,9 +2158,9 @@
     "files": 2
    },
    "Lock": {
-    "additions": 2672,
+    "additions": 2701,
     "deletions": 7,
-    "files": 4
+    "files": 5
    },
    "Config": {
     "additions": 239,
@@ -2178,19 +2183,19 @@
     "files": 1
    },
    "Conf": {
-    "additions": 19,
-    "deletions": 1,
-    "files": 2
+    "additions": 20,
+    "deletions": 2,
+    "files": 3
    },
    "CSS": {
-    "additions": 9,
+    "additions": 77,
     "deletions": 0,
-    "files": 1
+    "files": 2
    },
    "Text": {
-    "additions": 643,
-    "deletions": 14,
-    "files": 49
+    "additions": 715,
+    "deletions": 44,
+    "files": 57
    },
    "Xlsx": {
     "additions": 0,
@@ -2210,35 +2215,35 @@
    "PDF": {
     "additions": 0,
     "deletions": 0,
-    "files": 2
+    "files": 3
    }
   }
  },
  "by_area": {
   "backend": {
-   "additions": 66292,
-   "deletions": 18464,
-   "files": 1586
+   "additions": 66473,
+   "deletions": 18499,
+   "files": 1601
   },
   "frontend": {
-   "additions": 41930,
-   "deletions": 14908,
-   "files": 933
+   "additions": 42438,
+   "deletions": 14980,
+   "files": 950
   },
   "other": {
-   "additions": 31595,
-   "deletions": 15009,
-   "files": 894
+   "additions": 32758,
+   "deletions": 15625,
+   "files": 917
   },
   "devops": {
-   "additions": 10357,
-   "deletions": 2090,
-   "files": 315
+   "additions": 10365,
+   "deletions": 2094,
+   "files": 318
   },
   "ai": {
-   "additions": 75752,
-   "deletions": 12504,
-   "files": 903
+   "additions": 77503,
+   "deletions": 12903,
+   "files": 948
   }
  },
  "by_repo_area": {
@@ -2606,19 +2611,19 @@
   },
   "Arpnik/git-tracker": {
    "other": {
-    "additions": 840,
-    "deletions": 1204,
-    "files": 45
+    "additions": 877,
+    "deletions": 1241,
+    "files": 46
    },
    "frontend": {
-    "additions": 1519,
-    "deletions": 371,
-    "files": 18
+    "additions": 1548,
+    "deletions": 376,
+    "files": 20
    },
    "devops": {
-    "additions": 3288,
-    "deletions": 865,
-    "files": 45
+    "additions": 3295,
+    "deletions": 868,
+    "files": 47
    }
   },
   "Arpnik/web-crawler": {
@@ -2652,21 +2657,21 @@
   },
   "altconvey/acy-ui": {
    "frontend": {
-    "additions": 19732,
-    "deletions": 4631,
-    "files": 317
+    "additions": 19735,
+    "deletions": 4633,
+    "files": 318
    },
    "other": {
-    "additions": 1750,
-    "deletions": 1273,
-    "files": 5
+    "additions": 1772,
+    "deletions": 1291,
+    "files": 6
    }
   },
   "altconvey/acy-rest": {
    "backend": {
-    "additions": 17377,
-    "deletions": 4218,
-    "files": 262
+    "additions": 17379,
+    "deletions": 4220,
+    "files": 264
    },
    "devops": {
     "additions": 269,
@@ -2674,9 +2679,9 @@
     "files": 6
    },
    "other": {
-    "additions": 134,
-    "deletions": 39,
-    "files": 5
+    "additions": 137,
+    "deletions": 42,
+    "files": 6
    },
    "ai": {
     "additions": 65,
@@ -2742,29 +2747,29 @@
   },
   "Arpnik/rfp-response-automation": {
    "devops": {
-    "additions": 825,
-    "deletions": 69,
-    "files": 34
+    "additions": 826,
+    "deletions": 70,
+    "files": 35
    },
    "frontend": {
-    "additions": 7395,
-    "deletions": 401,
-    "files": 116
+    "additions": 7871,
+    "deletions": 466,
+    "files": 130
    },
    "other": {
-    "additions": 5823,
-    "deletions": 599,
-    "files": 99
+    "additions": 6924,
+    "deletions": 1157,
+    "files": 119
    },
    "backend": {
-    "additions": 14464,
-    "deletions": 1385,
-    "files": 327
+    "additions": 14643,
+    "deletions": 1418,
+    "files": 340
    },
    "ai": {
-    "additions": 629,
-    "deletions": 45,
-    "files": 15
+    "additions": 2380,
+    "deletions": 444,
+    "files": 60
    }
   }
  },
@@ -2970,7 +2975,8 @@
    "2026-11-23": 11,
    "2026-11-16": 1,
    "2026-07-20": 9,
-   "2026-07-06": 3
+   "2026-07-06": 3,
+   "2026-12-07": 1
   },
   "Arpnik/web-crawler": {
    "2026-08-31": 1,
@@ -3004,7 +3010,8 @@
    "2026-02-16": 4,
    "2026-02-02": 1,
    "2026-01-26": 1,
-   "2026-11-30": 2
+   "2026-11-30": 2,
+   "2026-12-07": 1
   },
   "altconvey/acy-rest": {
    "2026-11-23": 1,
@@ -3030,7 +3037,8 @@
    "2026-02-16": 1,
    "2026-02-02": 1,
    "2026-01-26": 1,
-   "2026-11-30": 2
+   "2026-11-30": 2,
+   "2026-12-07": 1
   },
   "altconvey/acy-ai": {
    "2026-07-27": 8,
@@ -3071,7 +3079,8 @@
    "2026-08-24": 24
   },
   "Arpnik/rfp-response-automation": {
-   "2026-11-30": 18
+   "2026-11-30": 18,
+   "2026-12-07": 6
   }
  },
  "by_repo_habits": {
@@ -5242,10 +5251,10 @@
   "Arpnik/git-tracker": {
    "tests": {
     "test": 0,
-    "code": 6043
+    "code": 6087
    },
    "types": {
-    "feature": 18,
+    "feature": 19,
     "fix": 1,
     "docs": 4,
     "chore": 1
@@ -5274,14 +5283,16 @@
     339,
     2,
     531,
-    218
+    218,
+    44
    ],
    "days": {
     "2026-11-27": 6,
     "2026-11-26": 5,
     "2026-11-19": 1,
     "2026-07-22": 9,
-    "2026-07-11": 3
+    "2026-07-11": 3,
+    "2026-12-07": 1
    },
    "slots": {
     "4-14": 3,
@@ -5291,20 +5302,24 @@
     "2-14": 1,
     "2-13": 3,
     "2-12": 5,
-    "5-17": 3
+    "5-17": 3,
+    "0-11": 1
    },
    "lang_months": {
     "HTML": {
      "2026-11": 1569,
-     "2026-07": 321
+     "2026-07": 321,
+     "2026-12": 34
     },
     "YAML": {
      "2026-11": 238,
-     "2026-07": 123
+     "2026-07": 123,
+     "2026-12": 3
     },
     "Python": {
      "2026-11": 2566,
-     "2026-07": 1002
+     "2026-07": 1002,
+     "2026-12": 7
     },
     "Config": {
      "2026-11": 3,
@@ -5428,12 +5443,12 @@
   "altconvey/acy-ui": {
    "tests": {
     "test": 518,
-    "code": 23845
+    "code": 23850
    },
    "types": {
     "chore": 2,
     "feature": 32,
-    "fix": 11,
+    "fix": 12,
     "refactor": 1
    },
    "sizes": [
@@ -5482,7 +5497,8 @@
     155,
     146,
     1,
-    85
+    85,
+    5
    ],
    "days": {
     "2026-11-26": 1,
@@ -5523,12 +5539,13 @@
     "2026-02-06": 1,
     "2026-01-30": 1,
     "2026-12-03": 1,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-07": 1
    },
    "slots": {
     "3-16": 1,
     "4-15": 3,
-    "0-11": 3,
+    "0-11": 4,
     "1-11": 3,
     "0-15": 2,
     "3-14": 3,
@@ -5577,7 +5594,7 @@
      "2026-11": 8,
      "2026-10": 21,
      "2026-09": 4,
-     "2026-12": 14
+     "2026-12": 19
     },
     "SCSS": {
      "2026-11": 162,
@@ -5590,13 +5607,13 @@
   "altconvey/acy-rest": {
    "tests": {
     "test": 9720,
-    "code": 12406
+    "code": 12410
    },
    "types": {
     "chore": 2,
     "feature": 24,
     "test": 8,
-    "fix": 3,
+    "fix": 4,
     "refactor": 2
    },
    "sizes": [
@@ -5638,7 +5655,8 @@
     86,
     152,
     2,
-    2108
+    2108,
+    4
    ],
    "days": {
     "2026-11-26": 1,
@@ -5673,7 +5691,8 @@
     "2026-02-17": 1,
     "2026-02-06": 1,
     "2026-01-30": 1,
-    "2026-12-04": 2
+    "2026-12-04": 2,
+    "2026-12-07": 1
    },
    "slots": {
     "3-16": 2,
@@ -5695,7 +5714,8 @@
     "4-9": 1,
     "4-11": 3,
     "3-15": 2,
-    "1-14": 2
+    "1-14": 2,
+    "0-10": 1
    },
    "lang_months": {
     "Java": {
@@ -5726,10 +5746,12 @@
     },
     "XML": {
      "2026-10": 2,
-     "2026-05": 86
+     "2026-05": 86,
+     "2026-12": 2
     },
     "JSON": {
-     "2026-10": 8
+     "2026-10": 8,
+     "2026-12": 2
     },
     "Shell": {
      "2026-07": 158,
@@ -6220,15 +6242,15 @@
   },
   "Arpnik/rfp-response-automation": {
    "tests": {
-    "test": 2830,
-    "code": 22383
+    "test": 3628,
+    "code": 24490
    },
    "types": {
-    "fix": 5,
-    "feature": 8,
+    "fix": 9,
+    "feature": 9,
     "chore": 2,
     "test": 1,
-    "docs": 2
+    "docs": 3
    },
    "sizes": [
     53,
@@ -6248,11 +6270,18 @@
     1709,
     1827,
     25,
-    112
+    112,
+    22,
+    106,
+    1054,
+    242,
+    1481,
+    0
    ],
    "days": {
     "2026-12-06": 10,
-    "2026-12-05": 8
+    "2026-12-05": 8,
+    "2026-12-07": 6
    },
    "slots": {
     "6-0": 1,
@@ -6266,26 +6295,30 @@
     "6-21": 1,
     "6-13": 1,
     "6-10": 1,
-    "6-9": 1
+    "6-9": 1,
+    "0-19": 3,
+    "0-17": 1,
+    "0-12": 1,
+    "0-8": 1
    },
    "lang_months": {
     "YAML": {
      "2026-12": 141
     },
     "TypeScript": {
-     "2026-12": 7651
+     "2026-12": 8120
     },
     "Shell": {
      "2026-12": 46
     },
     "Python": {
-     "2026-12": 17101
+     "2026-12": 19462
     },
     "HTML": {
      "2026-12": 17
     },
     "JSON": {
-     "2026-12": 94
+     "2026-12": 98
     },
     "Other": {
      "2026-12": 28
@@ -6297,18 +6330,123 @@
      "2026-12": 21
     },
     "Conf": {
-     "2026-12": 20
+     "2026-12": 22
     },
     "CSS": {
-     "2026-12": 9
+     "2026-12": 77
     },
     "TOML": {
-     "2026-12": 36
+     "2026-12": 37
     }
    }
   }
  },
  "recent": [
+  {
+   "repo": "Arpnik/rfp-response-automation",
+   "sha": "cd7666e",
+   "date": "2026-12-08T00:55:44Z",
+   "type": "fix",
+   "message": "fixed  rejected rfps in view",
+   "areas": {
+    "backend": 18,
+    "frontend": 4
+   }
+  },
+  {
+   "repo": "Arpnik/rfp-response-automation",
+   "sha": "80e8016",
+   "date": "2026-12-08T00:52:16Z",
+   "type": "fix",
+   "message": "fixed  parsing of price and shipper",
+   "areas": {
+    "other": 10,
+    "ai": 106
+   }
+  },
+  {
+   "repo": "Arpnik/rfp-response-automation",
+   "sha": "4285989",
+   "date": "2026-12-08T00:30:30Z",
+   "type": "fix",
+   "message": "fixed pricing parsing",
+   "areas": {
+    "other": 67,
+    "ai": 934,
+    "backend": 40,
+    "frontend": 80
+   }
+  },
+  {
+   "repo": "Arpnik/rfp-response-automation",
+   "sha": "0950f02",
+   "date": "2026-12-07T22:02:53Z",
+   "type": "fix",
+   "message": "fixed partial pricing information availability",
+   "areas": {
+    "ai": 183,
+    "other": 20,
+    "frontend": 59
+   }
+  },
+  {
+   "repo": "Arpnik/rfp-response-automation",
+   "sha": "70d3d35",
+   "date": "2026-12-07T17:41:16Z",
+   "type": "feature",
+   "message": "updated email templates and partial content in emails",
+   "areas": {
+    "other": 706,
+    "ai": 927,
+    "backend": 154,
+    "devops": 2,
+    "frontend": 398
+   }
+  },
+  {
+   "repo": "Arpnik/git-tracker",
+   "sha": "5996e3d",
+   "date": "2026-12-07T16:42:53Z",
+   "type": "feature",
+   "message": "updated code type for each repo",
+   "areas": {
+    "other": 74,
+    "devops": 10,
+    "frontend": 34
+   }
+  },
+  {
+   "repo": "altconvey/acy-ui",
+   "sha": "52f70c7",
+   "date": "2026-12-07T16:24:55Z",
+   "type": "fix",
+   "message": "",
+   "areas": {
+    "other": 40,
+    "frontend": 5
+   }
+  },
+  {
+   "repo": "altconvey/acy-rest",
+   "sha": "77f489a",
+   "date": "2026-12-07T15:51:13Z",
+   "type": "fix",
+   "message": "",
+   "areas": {
+    "backend": 4,
+    "other": 6
+   }
+  },
+  {
+   "repo": "Arpnik/rfp-response-automation",
+   "sha": "0e67dc2",
+   "date": "2026-12-07T13:00:20Z",
+   "type": "docs",
+   "message": "updated documentation",
+   "areas": {
+    "other": 856
+   }
+  },
   {
    "repo": "Arpnik/rfp-response-automation",
    "sha": "29759d3",
@@ -6412,80 +6550,6 @@
     "backend": 4,
     "devops": 14,
     "frontend": 94
-   }
-  },
-  {
-   "repo": "Arpnik/rfp-response-automation",
-   "sha": "522be90",
-   "date": "2026-12-06T05:00:53Z",
-   "type": "fix",
-   "message": "fixed sonar cube warnings",
-   "areas": {
-    "devops": 35,
-    "frontend": 18
-   }
-  },
-  {
-   "repo": "Arpnik/rfp-response-automation",
-   "sha": "b9a000f",
-   "date": "2026-12-06T04:54:22Z",
-   "type": "feature",
-   "message": "added attachment preview, added an option to update transit table, maintained a cache for graph, made side menu bar coll",
-   "areas": {
-    "other": 65,
-    "backend": 650,
-    "frontend": 945
-   }
-  },
-  {
-   "repo": "Arpnik/rfp-response-automation",
-   "sha": "2302325",
-   "date": "2026-12-06T03:42:29Z",
-   "type": "feature",
-   "message": "enhanced UI to have a flow digram, added logo, and updated status checks",
-   "areas": {
-    "other": 559,
-    "backend": 726,
-    "frontend": 1080
-   }
-  },
-  {
-   "repo": "Arpnik/rfp-response-automation",
-   "sha": "4d7168e",
-   "date": "2026-12-05T22:07:48Z",
-   "type": "feature",
-   "message": "made langfuse optional and integrated different email providers",
-   "areas": {
-    "other": 148,
-    "backend": 368,
-    "devops": 19,
-    "frontend": 50
-   }
-  },
-  {
-   "repo": "Arpnik/rfp-response-automation",
-   "sha": "05a54b7",
-   "date": "2026-12-05T21:53:25Z",
-   "type": "chore",
-   "message": "added ui components and configured linter",
-   "areas": {
-    "devops": 611,
-    "other": 1052,
-    "backend": 290,
-    "frontend": 4264
-   }
-  },
-  {
-   "repo": "Arpnik/rfp-response-automation",
-   "sha": "91a9719",
-   "date": "2026-12-05T21:52:40Z",
-   "type": "test",
-   "message": "built ui,added tests, configrued github actions, updated docs",
-   "areas": {
-    "other": 1046,
-    "backend": 4332,
-    "ai": 146,
-    "devops": 64
    }
   },
   {
@@ -7592,16 +7656,6 @@
    }
   },
   {
-   "repo": "altconvey/acy-rest",
-   "sha": "fbf8c28",
-   "date": "2026-10-02T17:32:15Z",
-   "type": "test",
-   "message": "",
-   "areas": {
-    "backend": 6
-   }
-  },
-  {
    "repo": "altconvey/acy-ui",
    "sha": "bfdcea7",
    "date": "2026-09-30T15:21:43Z",
@@ -7609,16 +7663,6 @@
    "message": "",
    "areas": {
     "frontend": 54
-   }
-  },
-  {
-   "repo": "altconvey/acy-ui",
-   "sha": "6e9a56d",
-   "date": "2026-09-30T14:47:23Z",
-   "type": "feature",
-   "message": "",
-   "areas": {
-    "frontend": 810
    }
   },
   {
@@ -7929,16 +7973,6 @@
    "message": "file updated",
    "areas": {
     "devops": 15
-   }
-  },
-  {
-   "repo": "Arpnik/git-tracker",
-   "sha": "82445f9",
-   "date": "2026-07-22T17:31:03Z",
-   "type": "docs",
-   "message": "file updated",
-   "areas": {
-    "other": 9
    }
   },
   {
@@ -10862,16 +10896,16 @@
   }
  },
  "pull_requests": {
-  "since": "2023-12-08",
+  "since": "2023-12-09",
   "all": {
-   "opened": 249,
-   "merged": 226,
+   "opened": 251,
+   "merged": 229,
    "reviewed": 11
   },
   "orgs": {
    "altconvey": {
-    "opened": 130,
-    "merged": 118,
+    "opened": 131,
+    "merged": 120,
     "reviewed": 0
    },
    "GetKnowbie": {
@@ -10881,5 +10915,5 @@
    }
   }
  },
- "generated_at": "2026-12-07T12:37:49.518516+00:00"
+ "generated_at": "2026-12-08T13:54:48.772345+00:00"
 }

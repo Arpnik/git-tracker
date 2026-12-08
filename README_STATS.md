@@ -1,50 +1,50 @@
 # Full dev stats
 
-_Last updated: 2026-12-07T12:37:49.518516+00:00_
+_Last updated: 2026-12-08T13:54:48.772345+00:00_
 
 ← [Back to profile](https://github.com/Arpnik/git-tracker)
 
-**Totals:** 1,037 commits · +601,725 / -101,846 lines
+**Totals:** 1,046 commits · +605,517 / -103,278 lines
 
 ## By work area
 
 | Area | Industry | Personal | All |
 |---|--:|--:|--:|
-| AI / ML | 32,029 | 56,227 | 88,256 |
-| Backend | 39,355 | 45,401 | 84,756 |
-| DevOps | 7,068 | 5,379 | 12,447 |
-| Frontend | 46,097 | 10,741 | 56,838 |
-| Docs & data | 25,960 | 20,644 | 46,604 |
+| AI / ML | 32,029 | 58,377 | 90,406 |
+| Backend | 39,359 | 45,613 | 84,972 |
+| DevOps | 7,068 | 5,391 | 12,459 |
+| Frontend | 46,102 | 11,316 | 57,418 |
+| Docs & data | 26,006 | 22,377 | 48,383 |
 
 ## By language
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
 | Jupyter Notebook | 249,883 | 5,345 | 20 |
-| JSON | 113,752 | 22,910 | 221 |
-| Python | 71,805 | 14,031 | 1,276 |
+| JSON | 114,396 | 22,937 | 227 |
+| Python | 73,738 | 14,466 | 1,334 |
 | JavaScript | 39,354 | 15,307 | 824 |
-| Text | 31,172 | 75 | 53 |
+| Text | 31,244 | 105 | 61 |
 | Java | 28,432 | 7,242 | 586 |
-| Lock | 18,033 | 14,871 | 30 |
-| Markdown | 13,227 | 6,205 | 227 |
-| TypeScript | 7,496 | 561 | 125 |
+| Lock | 18,062 | 14,871 | 31 |
+| Markdown | 13,830 | 7,073 | 236 |
+| TypeScript | 7,900 | 626 | 137 |
 | Dart | 5,253 | 3,300 | 160 |
 | Solidity | 5,197 | 4,852 | 30 |
 | Terraform | 3,971 | 726 | 106 |
 | Config | 2,976 | 239 | 52 |
-| HTML | 2,111 | 744 | 41 |
-| XML | 1,588 | 319 | 57 |
-| YAML | 1,428 | 314 | 105 |
+| HTML | 2,140 | 749 | 43 |
+| XML | 1,589 | 320 | 58 |
+| YAML | 1,431 | 314 | 106 |
 | Scala | 1,375 | 1,602 | 33 |
 | Shell | 1,296 | 155 | 18 |
 | SCSS | 801 | 47 | 11 |
 | Other | 783 | 183 | 209 |
-| TOML | 297 | 14 | 17 |
+| TOML | 298 | 14 | 18 |
+| CSS | 202 | 62 | 10 |
 | Docker | 185 | 86 | 15 |
 | Kotlin | 172 | 1 | 4 |
 | Image | 169 | 26 | 64 |
-| CSS | 134 | 62 | 9 |
 
 ## By repository
 
@@ -57,19 +57,19 @@ _Last updated: 2026-12-07T12:37:49.518516+00:00_
 | GetKnowbie/knowbie-back | 💼 Industry | Backend | Backend 100% | 51 | 10,203 | 5,247 |
 | altconvey/acy-ai | 💼 Industry | AI / ML | AI / ML 100% | 50 | 4,555 | 1,278 |
 | Arpnik/neetcode-submissions | Personal | Backend | Backend 98% · Frontend 2% | 48 | 3,783 | 0 |
-| altconvey/acy-ui | 💼 Industry | Frontend (web app) | Frontend 100% | 46 | 24,970 | 12,520 |
+| altconvey/acy-ui | 💼 Industry | Frontend (web app) | Frontend 100% | 47 | 24,995 | 12,540 |
 | Arpnik/EDU-Chunking-RAG | Personal | AI / ML | AI / ML 100% · DevOps 0% | 41 | 278,427 | 2,717 |
+| altconvey/acy-rest | 💼 Industry | Backend | Backend 98% · DevOps 2% · AI / ML 0% | 40 | 19,126 | 4,535 |
 | Arpnik/SafeNL2SQL | Personal | Backend | Backend 78% · AI / ML 19% · DevOps 3% | 39 | 4,247 | 526 |
-| altconvey/acy-rest | 💼 Industry | Backend | Backend 98% · DevOps 2% · AI / ML 0% | 39 | 19,121 | 4,530 |
 | Arpnik/taskd-technical-challenge | Personal | AI / ML | AI / ML 100% | 33 | 1,324 | 586 |
 | GetKnowbie/AdminV2 | 💼 Industry | Frontend (web app) · Backend | Frontend 73% · Backend 27% | 25 | 15,234 | 14,518 |
 | Arpnik/SOEN-341 | Personal | Backend | Backend 100% | 25 | 242 | 24 |
+| Arpnik/git-tracker | Personal | DevOps | DevOps 68% · Frontend 32% | 25 | 5,720 | 2,885 |
 | FrancescoBonzi/twin-transformer | Personal | AI / ML | AI / ML 100% | 24 | 344 | 226 |
-| Arpnik/git-tracker | Personal | DevOps | DevOps 69% · Frontend 31% | 24 | 5,647 | 2,840 |
+| Arpnik/rfp-response-automation | Personal | AI / ML · Backend · Frontend (web app) | Backend 57% · Frontend 30% · AI / ML 10% · DevOps 3% | 24 | 37,004 | 3,861 |
 | altconvey/acy-materials | 💼 Industry | Backend | Backend 78% · AI / ML 19% · DevOps 3% | 21 | 29,751 | 1,062 |
 | Arpnik/DISRPT-Segmenter | Personal | AI / ML | AI / ML 100% | 20 | 22,034 | 930 |
 | Arpnik/FedBN | Personal | AI / ML | AI / ML 100% | 20 | 2,259 | 843 |
-| Arpnik/rfp-response-automation | Personal | AI / ML · Backend · Frontend (web app) | Backend 63% · Frontend 31% · DevOps 4% · AI / ML 3% | 18 | 33,315 | 2,499 |
 | Arpnik/COMP-6481-Assignment-2 | Personal | Backend | Backend 100% | 16 | 1,531 | 244 |
 | Arpnik/agentic-assistant | Personal | AI / ML | AI / ML 99% · DevOps 1% | 15 | 12,565 | 1,349 |
 | Arpnik/LinkedInQueenGame | Personal | Backend | Backend 100% | 12 | 595 | 13 |
@@ -137,28 +137,28 @@ _Last updated: 2026-12-07T12:37:49.518516+00:00_
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
-| Python | 15,633 | 1,468 | 354 |
-| TypeScript | 7,251 | 400 | 104 |
-| JSON | 3,931 | 1 | 8 |
-| Lock | 2,672 | 7 | 4 |
-| Markdown | 2,383 | 562 | 17 |
-| Text | 643 | 14 | 49 |
+| Python | 17,562 | 1,900 | 411 |
+| TypeScript | 7,655 | 465 | 116 |
+| JSON | 4,546 | 4 | 10 |
+| Markdown | 2,949 | 1,393 | 25 |
+| Lock | 2,701 | 7 | 5 |
+| Text | 715 | 44 | 57 |
 | Config | 239 | 1 | 5 |
 | YAML | 179 | 17 | 7 |
-| TOML | 135 | 5 | 8 |
-| Example | 60 | 10 | 4 |
+| TOML | 136 | 5 | 9 |
+| CSS | 77 | 0 | 2 |
+| Example | 64 | 10 | 5 |
 | Docker | 43 | 6 | 6 |
 | Shell | 40 | 6 | 3 |
 | Other | 29 | 0 | 5 |
 | JavaScript | 21 | 0 | 1 |
-| Conf | 19 | 1 | 2 |
+| Conf | 20 | 2 | 3 |
 | HTML | 16 | 1 | 2 |
 | CSV | 12 | 0 | 2 |
-| CSS | 9 | 0 | 1 |
 | Image | 0 | 0 | 2 |
 | Xlsx | 0 | 0 | 3 |
 | Docx | 0 | 0 | 2 |
-| PDF | 0 | 0 | 2 |
+| PDF | 0 | 0 | 3 |
 
 </details>
 
@@ -178,7 +178,7 @@ _Last updated: 2026-12-07T12:37:49.518516+00:00_
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
 | JavaScript | 18,999 | 4,626 | 302 |
-| JSON | 4,923 | 7,847 | 8 |
+| JSON | 4,948 | 7,867 | 10 |
 | SCSS | 801 | 47 | 11 |
 | Markdown | 247 | 0 | 1 |
 
@@ -198,6 +198,21 @@ _Last updated: 2026-12-07T12:37:49.518516+00:00_
 
 </details>
 
+<details><summary><strong>altconvey/acy-rest</strong></summary>
+
+| Language | + | - | Files touched |
+|---|--:|--:|--:|
+| Java | 18,645 | 4,250 | 253 |
+| Shell | 192 | 146 | 3 |
+| Markdown | 104 | 12 | 4 |
+| YAML | 83 | 51 | 8 |
+| XML | 46 | 44 | 3 |
+| JSON | 42 | 31 | 4 |
+| Config | 10 | 1 | 3 |
+| Properties | 4 | 0 | 1 |
+
+</details>
+
 <details><summary><strong>Arpnik/ProgramSynth</strong></summary>
 
 | Language | + | - | Files touched |
@@ -209,21 +224,6 @@ _Last updated: 2026-12-07T12:37:49.518516+00:00_
 | YAML | 17 | 0 | 1 |
 | Docker | 11 | 0 | 1 |
 | Other | 7 | 0 | 1 |
-
-</details>
-
-<details><summary><strong>altconvey/acy-rest</strong></summary>
-
-| Language | + | - | Files touched |
-|---|--:|--:|--:|
-| Java | 18,645 | 4,250 | 253 |
-| Shell | 192 | 146 | 3 |
-| Markdown | 104 | 12 | 4 |
-| YAML | 83 | 51 | 8 |
-| XML | 45 | 43 | 2 |
-| JSON | 38 | 27 | 2 |
-| Config | 10 | 1 | 3 |
-| Properties | 4 | 0 | 1 |
 
 </details>
 
@@ -371,10 +371,10 @@ _Last updated: 2026-12-07T12:37:49.518516+00:00_
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
-| Python | 2,747 | 825 | 29 |
-| HTML | 1,519 | 371 | 18 |
-| Markdown | 660 | 357 | 28 |
-| YAML | 320 | 41 | 15 |
+| Python | 2,751 | 828 | 30 |
+| HTML | 1,548 | 376 | 20 |
+| Markdown | 697 | 394 | 29 |
+| YAML | 323 | 41 | 16 |
 | Config | 224 | 0 | 3 |
 | Image | 147 | 26 | 12 |
 | JSON | 30 | 1,220 | 3 |
