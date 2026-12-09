@@ -10896,24 +10896,24 @@
   }
  },
  "pull_requests": {
-  "since": "2023-12-09",
+  "since": "2023-12-10",
   "all": {
-   "opened": 251,
+   "opened": 252,
    "merged": 229,
-   "reviewed": 11
+   "reviewed": 12
   },
   "orgs": {
    "altconvey": {
-    "opened": 131,
+    "opened": 132,
     "merged": 120,
     "reviewed": 0
    },
    "GetKnowbie": {
     "opened": 59,
     "merged": 56,
-    "reviewed": 9
+    "reviewed": 10
    }
   }
  },
- "generated_at": "2026-12-08T13:54:48.772345+00:00"
+ "generated_at": "2026-12-09T15:54:39.799151+00:00"
 }
