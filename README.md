@@ -27,7 +27,7 @@
 | 🧪 Personal | 25 | 471 | +437,358 | −30,608 |
 | **Both** | 35 | 1,046 | +605,517 | −103,278 |
 
-<sub>🔄 All stats, charts and activity on this page update automatically every day from my commit history · last updated Dec 09, 2026</sub>
+<sub>🔄 All stats, charts and activity on this page update automatically every day from my commit history · last updated Dec 10, 2026</sub>
 
 ## 🧭 What I work on
 
@@ -102,12 +102,12 @@ Every changed file in my commits is classified as **AI / ML**, **Backend**, **De
 | ✂️ Small commits (≤ 200 lines) | 78% | 75% | 77% |
 | 🧩 Commit mix | Features 62% · Fixes 16% · Build/CI 10% | Features 56% · Docs 14% · Refactors 9% | Features 59% · Fixes 12% · Docs 8% |
 | ♻️ Lines deleted per 100 added | 32 | 18 | 25 |
-| 📅 Active days, last 12 months | 120 | 48 | 157 |
+| 📅 Active days, last 12 months | 119 | 48 | 156 |
 | 🔥 Longest streak | 6 days | 14 days | 14 days |
 | 🕒 Most active | Wednesdays, 10:00–13:00 | Sundays, 12:00–15:00 | Tuesdays, 10:00–13:00 |
 | 🗣️ Languages, last 90 days | JavaScript, Python, Java, Terraform | Python, JavaScript, TypeScript, HTML | Python, JavaScript, Java, TypeScript |
 
-<sub>Pull requests since Dec 2023: 252 opened · 229 merged · 12 reviewed</sub>
+<sub>Pull requests since Dec 2023: 252 opened · 229 merged · 17 reviewed</sub>
 
 ## 💼 Industry experience
 
@@ -153,4 +153,4 @@ React UI, Java REST API, Python AI services and Terraform-managed infrastructure
 <sub>+ 15 more in the [full stats](https://github.com/Arpnik/git-tracker/blob/main/README_STATS.md) and the [dashboard](https://arpnik.github.io/git-tracker/).</sub>
 
 ---
-<sub>🤖 This page regenerates daily from my commit history by [git-tracker](https://github.com/Arpnik/git-tracker) ([how it works](https://github.com/Arpnik/git-tracker/blob/main/docs/HOW_IT_WORKS.md)) · last updated Dec 09, 2026</sub>
+<sub>🤖 This page regenerates daily from my commit history by [git-tracker](https://github.com/Arpnik/git-tracker) ([how it works](https://github.com/Arpnik/git-tracker/blob/main/docs/HOW_IT_WORKS.md)) · last updated Dec 10, 2026</sub>
