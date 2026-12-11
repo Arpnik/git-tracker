@@ -1,10 +1,10 @@
 # Full dev stats
 
-_Last updated: 2026-12-10T17:40:35.978411+00:00_
+_Last updated: 2026-12-11T18:58:42.862162+00:00_
 
 ← [Back to profile](https://github.com/Arpnik/git-tracker)
 
-**Totals:** 1,046 commits · +605,517 / -103,278 lines
+**Totals:** 1,047 commits · +605,649 / -103,279 lines
 
 ## By work area
 
@@ -13,7 +13,7 @@ _Last updated: 2026-12-10T17:40:35.978411+00:00_
 | AI / ML | 32,029 | 58,377 | 90,406 |
 | Backend | 39,359 | 45,613 | 84,972 |
 | DevOps | 7,068 | 5,391 | 12,459 |
-| Frontend | 46,102 | 11,316 | 57,418 |
+| Frontend | 46,235 | 11,316 | 57,551 |
 | Docs & data | 26,006 | 22,377 | 48,383 |
 
 ## By language
@@ -23,7 +23,7 @@ _Last updated: 2026-12-10T17:40:35.978411+00:00_
 | Jupyter Notebook | 249,883 | 5,345 | 20 |
 | JSON | 114,396 | 22,937 | 227 |
 | Python | 73,738 | 14,466 | 1,334 |
-| JavaScript | 39,354 | 15,307 | 824 |
+| JavaScript | 39,486 | 15,308 | 826 |
 | Text | 31,244 | 105 | 61 |
 | Java | 28,432 | 7,242 | 586 |
 | Lock | 18,062 | 14,871 | 31 |
@@ -57,7 +57,7 @@ _Last updated: 2026-12-10T17:40:35.978411+00:00_
 | GetKnowbie/knowbie-back | 💼 Industry | Backend | Backend 100% | 51 | 10,203 | 5,247 |
 | altconvey/acy-ai | 💼 Industry | AI / ML | AI / ML 100% | 50 | 4,555 | 1,278 |
 | Arpnik/neetcode-submissions | Personal | Backend | Backend 98% · Frontend 2% | 48 | 3,783 | 0 |
-| altconvey/acy-ui | 💼 Industry | Frontend (web app) | Frontend 100% | 47 | 24,995 | 12,540 |
+| altconvey/acy-ui | 💼 Industry | Frontend (web app) | Frontend 100% | 48 | 25,127 | 12,541 |
 | Arpnik/EDU-Chunking-RAG | Personal | AI / ML | AI / ML 100% · DevOps 0% | 41 | 278,427 | 2,717 |
 | altconvey/acy-rest | 💼 Industry | Backend | Backend 98% · DevOps 2% · AI / ML 0% | 40 | 19,126 | 4,535 |
 | Arpnik/SafeNL2SQL | Personal | Backend | Backend 78% · AI / ML 19% · DevOps 3% | 39 | 4,247 | 526 |
@@ -177,7 +177,7 @@ _Last updated: 2026-12-10T17:40:35.978411+00:00_
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
-| JavaScript | 18,999 | 4,626 | 302 |
+| JavaScript | 19,131 | 4,627 | 304 |
 | JSON | 4,948 | 7,867 | 10 |
 | SCSS | 801 | 47 | 11 |
 | Markdown | 247 | 0 | 1 |
