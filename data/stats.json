@@ -10899,15 +10899,15 @@
   }
  },
  "pull_requests": {
-  "since": "2023-12-15",
+  "since": "2023-12-16",
   "all": {
-   "opened": 254,
+   "opened": 257,
    "merged": 230,
    "reviewed": 19
   },
   "orgs": {
    "altconvey": {
-    "opened": 132,
+    "opened": 135,
     "merged": 121,
     "reviewed": 0
    },
@@ -10918,5 +10918,5 @@
    }
   }
  },
- "generated_at": "2026-12-14T18:27:52.693001+00:00"
+ "generated_at": "2026-12-15T22:35:42.183808+00:00"
 }
