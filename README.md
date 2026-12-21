@@ -19,7 +19,7 @@
 
 **Tech Stack:** Python · PyTorch · LangGraph · LlamaIndex · AWS · Terraform · Docker · Java · React · Node.js
 
-> **1,048 commits** across **35 repositories** (10 industry, 25 personal) · **+606k** lines added · **−103k** lines deleted · **63 commits in the last 4 weeks**
+> **1,048 commits** across **35 repositories** (10 industry, 25 personal) · **+606k** lines added · **−103k** lines deleted · **35 commits in the last 4 weeks**
 
 | | Repos | Commits | Lines added | Lines deleted |
 |---|--:|--:|--:|--:|
@@ -27,7 +27,7 @@
 | 🧪 Personal | 25 | 471 | +437,358 | −30,608 |
 | **Both** | 35 | 1,048 | +606,393 | −103,321 |
 
-<sub>🔄 All stats, charts and activity on this page update automatically every day from my commit history · last updated Dec 20, 2026</sub>
+<sub>🔄 All stats, charts and activity on this page update automatically every day from my commit history · last updated Dec 21, 2026</sub>
 
 ## 🧭 What I work on
 
@@ -153,4 +153,4 @@ Operator & admin platforms (web app frontends + backend), Flutter mobile app, No
 <sub>+ 15 more in the [full stats](https://github.com/Arpnik/git-tracker/blob/main/README_STATS.md) and the [dashboard](https://arpnik.github.io/git-tracker/).</sub>
 
 ---
-<sub>🤖 This page regenerates daily from my commit history by [git-tracker](https://github.com/Arpnik/git-tracker) ([how it works](https://github.com/Arpnik/git-tracker/blob/main/docs/HOW_IT_WORKS.md)) · last updated Dec 20, 2026</sub>
+<sub>🤖 This page regenerates daily from my commit history by [git-tracker](https://github.com/Arpnik/git-tracker) ([how it works](https://github.com/Arpnik/git-tracker/blob/main/docs/HOW_IT_WORKS.md)) · last updated Dec 21, 2026</sub>
