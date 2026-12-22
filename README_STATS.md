@@ -1,19 +1,19 @@
 # Full dev stats
 
-_Last updated: 2026-12-21T10:02:30.094958+00:00_
+_Last updated: 2026-12-22T09:48:43.786514+00:00_
 
 ← [Back to profile](https://github.com/Arpnik/git-tracker)
 
-**Totals:** 1,048 commits · +606,393 / -103,321 lines
+**Totals:** 1,053 commits · +606,506 / -103,416 lines
 
 ## By work area
 
 | Area | Industry | Personal | All |
 |---|--:|--:|--:|
 | AI / ML | 32,029 | 58,377 | 90,406 |
-| Backend | 40,145 | 45,613 | 85,758 |
+| Backend | 40,186 | 45,613 | 85,799 |
 | DevOps | 7,068 | 5,391 | 12,459 |
-| Frontend | 46,235 | 11,316 | 57,551 |
+| Frontend | 46,402 | 11,316 | 57,718 |
 | Docs & data | 26,006 | 22,377 | 48,383 |
 
 ## By language
@@ -23,19 +23,19 @@ _Last updated: 2026-12-21T10:02:30.094958+00:00_
 | Jupyter Notebook | 249,883 | 5,345 | 20 |
 | JSON | 115,140 | 22,979 | 235 |
 | Python | 73,738 | 14,466 | 1,334 |
-| JavaScript | 39,486 | 15,308 | 826 |
+| JavaScript | 39,577 | 15,389 | 833 |
 | Text | 31,244 | 105 | 61 |
 | Java | 28,432 | 7,242 | 586 |
 | Lock | 18,062 | 14,871 | 31 |
 | Markdown | 13,830 | 7,073 | 236 |
 | TypeScript | 7,900 | 626 | 137 |
-| Dart | 5,253 | 3,300 | 160 |
+| Dart | 5,254 | 3,301 | 161 |
 | Solidity | 5,197 | 4,852 | 30 |
 | Terraform | 3,971 | 726 | 106 |
 | Config | 2,976 | 239 | 52 |
 | HTML | 2,140 | 749 | 43 |
 | XML | 1,589 | 320 | 58 |
-| YAML | 1,431 | 314 | 106 |
+| YAML | 1,432 | 315 | 107 |
 | Scala | 1,375 | 1,602 | 33 |
 | Shell | 1,296 | 155 | 18 |
 | SCSS | 801 | 47 | 11 |
@@ -51,8 +51,8 @@ _Last updated: 2026-12-21T10:02:30.094958+00:00_
 | Repo | Type | Discipline | Area split | Commits | + | - |
 |---|---|---|---|--:|--:|--:|
 | altconvey/acy-ai-contract | 💼 Industry | AI / ML | AI / ML 78% · DevOps 22% | 129 | 37,985 | 16,192 |
-| GetKnowbie/Operators | 💼 Industry | Frontend (web app) · Backend | Frontend 76% · Backend 24% | 117 | 14,616 | 12,171 |
-| GetKnowbie/end-user | 💼 Industry | Frontend (mobile app) | Frontend 100% | 92 | 6,625 | 4,701 |
+| GetKnowbie/Operators | 💼 Industry | Frontend (web app) · Backend | Frontend 76% · Backend 24% | 120 | 14,707 | 12,252 |
+| GetKnowbie/end-user | 💼 Industry | Frontend (mobile app) | Frontend 100% | 94 | 6,647 | 4,715 |
 | anubhavm101/SOEN-6441--TubeLytics | Personal | Backend | Backend 91% · Frontend 9% | 64 | 6,173 | 6,973 |
 | GetKnowbie/knowbie-back | 💼 Industry | Backend | Backend 100% | 51 | 10,203 | 5,247 |
 | altconvey/acy-ai | 💼 Industry | AI / ML | AI / ML 100% | 50 | 4,555 | 1,278 |
@@ -265,7 +265,7 @@ _Last updated: 2026-12-21T10:02:30.094958+00:00_
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
-| JavaScript | 8,918 | 7,038 | 216 |
+| JavaScript | 9,009 | 7,119 | 223 |
 | JSON | 5,500 | 4,992 | 35 |
 | CSS | 125 | 62 | 6 |
 | Dotenv | 52 | 55 | 30 |
@@ -313,13 +313,13 @@ _Last updated: 2026-12-21T10:02:30.094958+00:00_
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
-| Dart | 5,253 | 3,300 | 160 |
+| Dart | 5,254 | 3,301 | 161 |
 | Lock | 771 | 967 | 17 |
 | Kotlin | 172 | 1 | 4 |
 | Plist | 124 | 122 | 2 |
+| Pbxproj | 100 | 86 | 15 |
 | Swift | 93 | 0 | 3 |
-| Pbxproj | 80 | 74 | 13 |
-| YAML | 61 | 53 | 27 |
+| YAML | 62 | 54 | 28 |
 | Gradle | 28 | 14 | 5 |
 | Dotenv | 24 | 25 | 8 |
 | Other | 7 | 2 | 3 |

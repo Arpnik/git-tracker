@@ -1,14 +1,14 @@
 {
  "totals": {
-  "commits": 1048,
-  "additions": 606393,
-  "deletions": 103321
+  "commits": 1053,
+  "additions": 606506,
+  "deletions": 103416
  },
  "by_repo": {
   "GetKnowbie/Operators": {
-   "commits": 117,
-   "additions": 14616,
-   "deletions": 12171
+   "commits": 120,
+   "additions": 14707,
+   "deletions": 12252
   },
   "GetKnowbie/AdminV2": {
    "commits": 25,
@@ -21,9 +21,9 @@
    "deletions": 5247
   },
   "GetKnowbie/end-user": {
-   "commits": 92,
-   "additions": 6625,
-   "deletions": 4701
+   "commits": 94,
+   "additions": 6647,
+   "deletions": 4715
   },
   "Arpnik/tech-salary-analysis": {
    "commits": 2,
@@ -183,9 +183,9 @@
  },
  "by_language": {
   "JavaScript": {
-   "additions": 39486,
-   "deletions": 15308,
-   "files": 826
+   "additions": 39577,
+   "deletions": 15389,
+   "files": 833
   },
   "JSON": {
    "additions": 115140,
@@ -273,19 +273,19 @@
    "files": 1
   },
   "YAML": {
-   "additions": 1431,
-   "deletions": 314,
-   "files": 106
+   "additions": 1432,
+   "deletions": 315,
+   "files": 107
   },
   "Dart": {
-   "additions": 5253,
-   "deletions": 3300,
-   "files": 160
+   "additions": 5254,
+   "deletions": 3301,
+   "files": 161
   },
   "Pbxproj": {
-   "additions": 80,
-   "deletions": 74,
-   "files": 13
+   "additions": 100,
+   "deletions": 86,
+   "files": 15
   },
   "Gradle": {
    "additions": 28,
@@ -490,14 +490,14 @@
  },
  "by_category": {
   "frontend": {
-   "additions": 65087,
-   "deletions": 27307,
-   "files": 1051
+   "additions": 65178,
+   "deletions": 27388,
+   "files": 1058
   },
   "other": {
-   "additions": 164380,
-   "deletions": 39494,
-   "files": 962
+   "additions": 164401,
+   "deletions": 39507,
+   "files": 965
   },
   "docs": {
    "additions": 13338,
@@ -510,9 +510,9 @@
    "files": 108
   },
   "infra": {
-   "additions": 6488,
-   "deletions": 1498,
-   "files": 311
+   "additions": 6489,
+   "deletions": 1499,
+   "files": 312
   },
   "backend": {
    "additions": 102220,
@@ -987,22 +987,27 @@
    "deletions": 2923
   },
   "2026-12-07": {
-   "commits": 10,
+   "commits": 11,
    "additions": 3924,
-   "deletions": 1433
+   "deletions": 1474
   },
   "2026-12-14": {
    "commits": 1,
    "additions": 744,
    "deletions": 42
+  },
+  "2026-12-21": {
+   "commits": 4,
+   "additions": 113,
+   "deletions": 54
   }
  },
  "by_repo_language": {
   "GetKnowbie/Operators": {
    "JavaScript": {
-    "additions": 8918,
-    "deletions": 7038,
-    "files": 216
+    "additions": 9009,
+    "deletions": 7119,
+    "files": 223
    },
    "JSON": {
     "additions": 5500,
@@ -1151,14 +1156,14 @@
   },
   "GetKnowbie/end-user": {
    "YAML": {
-    "additions": 61,
-    "deletions": 53,
-    "files": 27
+    "additions": 62,
+    "deletions": 54,
+    "files": 28
    },
    "Dart": {
-    "additions": 5253,
-    "deletions": 3300,
-    "files": 160
+    "additions": 5254,
+    "deletions": 3301,
+    "files": 161
    },
    "Other": {
     "additions": 7,
@@ -1171,9 +1176,9 @@
     "files": 17
    },
    "Pbxproj": {
-    "additions": 80,
-    "deletions": 74,
-    "files": 13
+    "additions": 100,
+    "deletions": 86,
+    "files": 15
    },
    "Dotenv": {
     "additions": 24,
@@ -2227,13 +2232,13 @@
  "by_area": {
   "backend": {
    "additions": 67217,
-   "deletions": 18541,
-   "files": 1609
+   "deletions": 18582,
+   "files": 1610
   },
   "frontend": {
-   "additions": 42570,
-   "deletions": 14981,
-   "files": 952
+   "additions": 42683,
+   "deletions": 15035,
+   "files": 962
   },
   "other": {
    "additions": 32758,
@@ -2255,13 +2260,13 @@
   "GetKnowbie/Operators": {
    "backend": {
     "additions": 2343,
-    "deletions": 1037,
-    "files": 106
+    "deletions": 1078,
+    "files": 107
    },
    "frontend": {
-    "additions": 5729,
-    "deletions": 5121,
-    "files": 173
+    "additions": 5820,
+    "deletions": 5161,
+    "files": 179
    },
    "other": {
     "additions": 1999,
@@ -2305,9 +2310,9 @@
   },
   "GetKnowbie/end-user": {
    "frontend": {
-    "additions": 5842,
-    "deletions": 3590,
-    "files": 226
+    "additions": 5864,
+    "deletions": 3604,
+    "files": 230
    },
    "other": {
     "additions": 783,
@@ -2810,7 +2815,9 @@
    "2025-06-23": 1,
    "2025-06-09": 4,
    "2025-06-02": 7,
-   "2025-05-26": 2
+   "2025-05-26": 2,
+   "2026-12-21": 2,
+   "2026-12-07": 1
   },
   "GetKnowbie/AdminV2": {
    "2026-04-27": 3,
@@ -2872,7 +2879,8 @@
    "2026-11-23": 10,
    "2026-11-16": 6,
    "2026-11-09": 1,
-   "2026-11-02": 2
+   "2026-11-02": 2,
+   "2026-12-21": 2
   },
   "Arpnik/tech-salary-analysis": {
    "2024-05-06": 2
@@ -3092,14 +3100,15 @@
  "by_repo_habits": {
   "GetKnowbie/Operators": {
    "tests": {
-    "test": 0,
-    "code": 14230
+    "test": 34,
+    "code": 14368
    },
    "types": {
     "chore": 11,
-    "feature": 75,
+    "feature": 77,
     "fix": 28,
-    "test": 3
+    "test": 3,
+    "refactor": 1
    },
    "sizes": [
     283,
@@ -3218,7 +3227,10 @@
     4,
     4,
     60,
-    594
+    594,
+    19,
+    112,
+    41
    ],
    "days": {
     "2026-11-24": 1,
@@ -3276,7 +3288,9 @@
     "2025-06-04": 2,
     "2025-06-03": 3,
     "2025-06-02": 1,
-    "2025-05-28": 2
+    "2025-05-28": 2,
+    "2026-12-21": 2,
+    "2026-12-11": 1
    },
    "slots": {
     "1-12": 3,
@@ -3305,8 +3319,8 @@
     "2-11": 3,
     "1-17": 3,
     "1-11": 5,
-    "0-15": 2,
-    "0-14": 1,
+    "0-15": 3,
+    "0-14": 2,
     "0-13": 2,
     "0-11": 3,
     "0-8": 1,
@@ -3331,7 +3345,8 @@
     "3-12": 2,
     "4-10": 1,
     "2-15": 1,
-    "1-10": 1
+    "1-10": 1,
+    "4-15": 1
    },
    "lang_months": {
     "JavaScript": {
@@ -3348,7 +3363,8 @@
      "2025-08": 1528,
      "2025-07": 1781,
      "2025-06": 456,
-     "2025-05": 650
+     "2025-05": 650,
+     "2026-12": 172
     },
     "Production": {
      "2026-09": 2
@@ -3648,10 +3664,10 @@
   "GetKnowbie/end-user": {
    "tests": {
     "test": 129,
-    "code": 9303
+    "code": 9339
    },
    "types": {
-    "chore": 22,
+    "chore": 24,
     "feature": 59,
     "refactor": 3,
     "fix": 5,
@@ -3749,7 +3765,9 @@
     14,
     132,
     431,
-    86
+    86,
+    26,
+    10
    ],
    "days": {
     "2026-10-22": 4,
@@ -3799,7 +3817,8 @@
     "2026-11-23": 2,
     "2026-11-20": 6,
     "2026-11-13": 1,
-    "2026-11-07": 2
+    "2026-11-07": 2,
+    "2026-12-21": 2
    },
    "slots": {
     "3-20": 1,
@@ -3815,7 +3834,7 @@
     "3-10": 2,
     "1-13": 3,
     "1-19": 1,
-    "0-15": 2,
+    "0-15": 4,
     "2-11": 1,
     "1-16": 3,
     "3-18": 1,
@@ -3859,7 +3878,8 @@
      "2025-08": 4,
      "2025-07": 8,
      "2025-06": 2,
-     "2026-11": 12
+     "2026-11": 12,
+     "2026-12": 2
     },
     "Dart": {
      "2026-10": 307,
@@ -3871,13 +3891,15 @@
      "2025-08": 3316,
      "2025-07": 2797,
      "2025-06": 45,
-     "2026-11": 1454
+     "2026-11": 1454,
+     "2026-12": 2
     },
     "Pbxproj": {
      "2026-10": 20,
      "2025-09": 30,
      "2025-07": 21,
-     "2026-11": 83
+     "2026-11": 83,
+     "2026-12": 32
     },
     "Dotenv": {
      "2026-02": 12,
@@ -6354,6 +6376,46 @@
  },
  "recent": [
   {
+   "repo": "GetKnowbie/end-user",
+   "sha": "aa38e8c",
+   "date": "2026-12-21T20:59:22Z",
+   "type": "chore",
+   "message": "",
+   "areas": {
+    "frontend": 26
+   }
+  },
+  {
+   "repo": "GetKnowbie/end-user",
+   "sha": "cc25bef",
+   "date": "2026-12-21T20:54:27Z",
+   "type": "chore",
+   "message": "",
+   "areas": {
+    "frontend": 10
+   }
+  },
+  {
+   "repo": "GetKnowbie/Operators",
+   "sha": "95c18b6",
+   "date": "2026-12-21T20:07:02Z",
+   "type": "feature",
+   "message": "",
+   "areas": {
+    "frontend": 19
+   }
+  },
+  {
+   "repo": "GetKnowbie/Operators",
+   "sha": "dd7ee8b",
+   "date": "2026-12-21T19:47:24Z",
+   "type": "feature",
+   "message": "",
+   "areas": {
+    "frontend": 112
+   }
+  },
+  {
    "repo": "altconvey/acy-materials",
    "sha": "06d3a5c",
    "date": "2026-12-18T16:46:52Z",
@@ -6361,6 +6423,16 @@
    "message": "",
    "areas": {
     "backend": 786
+   }
+  },
+  {
+   "repo": "GetKnowbie/Operators",
+   "sha": "db5e8a8",
+   "date": "2026-12-11T20:05:41Z",
+   "type": "refactor",
+   "message": "",
+   "areas": {
+    "backend": 41
    }
   },
   {
@@ -6992,26 +7064,6 @@
    "areas": {
     "other": 1047,
     "frontend": 5788
-   }
-  },
-  {
-   "repo": "GetKnowbie/end-user",
-   "sha": "65cc43d",
-   "date": "2026-11-20T19:34:27Z",
-   "type": "chore",
-   "message": "",
-   "areas": {
-    "frontend": 8
-   }
-  },
-  {
-   "repo": "GetKnowbie/end-user",
-   "sha": "2a38585",
-   "date": "2026-11-20T19:33:27Z",
-   "type": "chore",
-   "message": "",
-   "areas": {
-    "frontend": 25
    }
   },
   {
@@ -8290,16 +8342,6 @@
    }
   },
   {
-   "repo": "GetKnowbie/Operators",
-   "sha": "4ca34f4",
-   "date": "2026-05-08T16:32:34Z",
-   "type": "feature",
-   "message": "",
-   "areas": {
-    "backend": 34
-   }
-  },
-  {
    "repo": "GetKnowbie/AdminV2",
    "sha": "c1b911c",
    "date": "2026-05-01T21:19:07Z",
@@ -8567,27 +8609,6 @@
    "areas": {
     "other": 11,
     "ai": 20
-   }
-  },
-  {
-   "repo": "GetKnowbie/Operators",
-   "sha": "30cb2b4",
-   "date": "2026-02-28T20:38:39Z",
-   "type": "feature",
-   "message": "",
-   "areas": {
-    "backend": 2
-   }
-  },
-  {
-   "repo": "GetKnowbie/Operators",
-   "sha": "aca4886",
-   "date": "2026-02-21T20:39:36Z",
-   "type": "feature",
-   "message": "",
-   "areas": {
-    "backend": 2,
-    "frontend": 4
    }
   },
   {
@@ -10906,10 +10927,10 @@
   }
  },
  "pull_requests": {
-  "since": "2023-12-22",
+  "since": "2023-12-23",
   "all": {
-   "opened": 258,
-   "merged": 231,
+   "opened": 260,
+   "merged": 235,
    "reviewed": 23
   },
   "orgs": {
@@ -10919,11 +10940,11 @@
     "reviewed": 0
    },
    "GetKnowbie": {
-    "opened": 61,
-    "merged": 56,
+    "opened": 63,
+    "merged": 60,
     "reviewed": 21
    }
   }
  },
- "generated_at": "2026-12-21T10:02:30.094958+00:00"
+ "generated_at": "2026-12-22T09:48:43.786514+00:00"
 }
