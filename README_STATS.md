@@ -1,17 +1,17 @@
 # Full dev stats
 
-_Last updated: 2026-12-22T09:48:43.786514+00:00_
+_Last updated: 2026-12-23T09:31:03.608483+00:00_
 
 ← [Back to profile](https://github.com/Arpnik/git-tracker)
 
-**Totals:** 1,053 commits · +606,506 / -103,416 lines
+**Totals:** 1,055 commits · +606,512 / -103,422 lines
 
 ## By work area
 
 | Area | Industry | Personal | All |
 |---|--:|--:|--:|
 | AI / ML | 32,029 | 58,377 | 90,406 |
-| Backend | 40,186 | 45,613 | 85,799 |
+| Backend | 40,198 | 45,613 | 85,811 |
 | DevOps | 7,068 | 5,391 | 12,459 |
 | Frontend | 46,402 | 11,316 | 57,718 |
 | Docs & data | 26,006 | 22,377 | 48,383 |
@@ -23,7 +23,7 @@ _Last updated: 2026-12-22T09:48:43.786514+00:00_
 | Jupyter Notebook | 249,883 | 5,345 | 20 |
 | JSON | 115,140 | 22,979 | 235 |
 | Python | 73,738 | 14,466 | 1,334 |
-| JavaScript | 39,577 | 15,389 | 833 |
+| JavaScript | 39,583 | 15,395 | 835 |
 | Text | 31,244 | 105 | 61 |
 | Java | 28,432 | 7,242 | 586 |
 | Lock | 18,062 | 14,871 | 31 |
@@ -54,7 +54,7 @@ _Last updated: 2026-12-22T09:48:43.786514+00:00_
 | GetKnowbie/Operators | 💼 Industry | Frontend (web app) · Backend | Frontend 76% · Backend 24% | 120 | 14,707 | 12,252 |
 | GetKnowbie/end-user | 💼 Industry | Frontend (mobile app) | Frontend 100% | 94 | 6,647 | 4,715 |
 | anubhavm101/SOEN-6441--TubeLytics | Personal | Backend | Backend 91% · Frontend 9% | 64 | 6,173 | 6,973 |
-| GetKnowbie/knowbie-back | 💼 Industry | Backend | Backend 100% | 51 | 10,203 | 5,247 |
+| GetKnowbie/knowbie-back | 💼 Industry | Backend | Backend 100% | 53 | 10,209 | 5,253 |
 | altconvey/acy-ai | 💼 Industry | AI / ML | AI / ML 100% | 50 | 4,555 | 1,278 |
 | Arpnik/neetcode-submissions | Personal | Backend | Backend 98% · Frontend 2% | 48 | 3,783 | 0 |
 | altconvey/acy-ui | 💼 Industry | Frontend (web app) | Frontend 100% | 48 | 25,127 | 12,541 |
@@ -296,7 +296,7 @@ _Last updated: 2026-12-22T09:48:43.786514+00:00_
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
 | JSON | 8,486 | 3,040 | 8 |
-| JavaScript | 1,697 | 2,166 | 169 |
+| JavaScript | 1,703 | 2,172 | 171 |
 | Dotenv | 20 | 9 | 7 |
 | P12 | 0 | 0 | 2 |
 | Other | 0 | 0 | 5 |
