@@ -63,9 +63,7 @@ INCLUDE_ORGS = {o.strip() for o in os.environ.get("INCLUDE_ORGS", "").split(",")
 # Add "owner/repo" entries here to permanently skip a repo (e.g. a repo full of
 # generated/vendored files that drowns out your real work). This in-script list
 # is merged with anything passed via the EXCLUDE_REPOS env var.
-EXCLUDE_REPOS_DEFAULT = {
-    "Arpnik/RExploit",
-}
+EXCLUDE_REPOS_DEFAULT = set()
 EXCLUDE_REPOS = EXCLUDE_REPOS_DEFAULT | {
     r.strip() for r in os.environ.get("EXCLUDE_REPOS", "").split(",") if r.strip()
 }

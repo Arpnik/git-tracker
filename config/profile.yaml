@@ -106,7 +106,7 @@ professional_orgs:
   altconvey:
     display: AltConvey
     role: Software Engineer
-    dates: Jun 2026 – Present
+    dates: Jan 2026 – Present
     summary: React UI, Java REST API, Python AI services and Terraform-managed infrastructure.
     url: https://github.com/altconvey
   GetKnowbie:
@@ -133,6 +133,7 @@ repo_areas:
   altconvey/acy-ai-contract: ai
   altconvey/acy-materials: backend
   Arpnik/agentic-assistant: ai
+  Arpnik/RExploit: ai
   Arpnik/rfp-response-automation: ai     # LangGraph agents + FastAPI + React
   Arpnik/NL2SQL: ai
   Arpnik/EDU-Chunking-RAG: ai
@@ -151,12 +152,19 @@ repo_areas:
   anubhavm101/SOEN-6441--TubeLytics: backend
 
 # Repos that hold more than one discipline, split by folder: {prefix: area},
-# first match wins, "*" = everything else. Overrides repo_areas for those files
+# first match wins, "*" = everything else, "*.ext" = files of that type. The area
+# `other` ("Docs & data") always wins. Overrides repo_areas for those files
 # (clear signals like Dockerfiles, .tsx or .css still win).
 repo_paths:
   GetKnowbie/Operators: {client/: frontend, "*": backend}   # React client + Express API
   GetKnowbie/AdminV2: {client/: frontend, "*": backend}     # React client + Express API
+  altconvey/acy-materials: {"*.json": other}                # data files, not code
   Arpnik/rfp-response-automation: {ai_workflows/: ai, frontend/: frontend, backend/: backend, models/: backend, "*": ai}
+
+# Generated folders to leave out of every line count ({repo: [folder, ...]}).
+# The commits themselves still count.
+skip_paths:
+  Arpnik/RExploit: [outputs/]            # experiment results
 
 # What each repo's "Discipline" column says, when one measured area isn't the
 # whole story. List areas (ai | backend | devops | frontend), or use

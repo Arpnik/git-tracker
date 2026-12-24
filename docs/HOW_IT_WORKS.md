@@ -103,6 +103,7 @@ python scripts/render.py     # then open README.md / index.html
 - **Profile repo didn't update**: check the *Publish profile README* step. It skips with a
   warning if `PROFILE_REPO` doesn't exist or the token can't push to it.
 - **A repo is classified wrong**: set it in `repo_areas` in `profile.yaml`.
+- **Skip a generated folder** (results, dumps): list it under `skip_paths` in `profile.yaml`.
 - **Skip a noisy repo**: add it to `EXCLUDE_REPOS_DEFAULT` in `collect_stats.py` or the
   `EXCLUDE_REPOS` env var.
 - **Confidentiality**: private industry repos show by name (no link). Their commits are left
