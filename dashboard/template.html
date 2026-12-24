@@ -144,7 +144,7 @@
   .cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr))}
   .org .result{font-weight:600}
   .org .tags{flex-wrap:wrap}
-  .org .go{display:inline-block;margin-top:10px;font-size:13px}
+  .org .go{display:inline-block;margin:10px 14px 0 0;font-size:13px}
   .skills{display:grid;grid-template-columns:170px 1fr;gap:12px 16px;margin:0;align-items:baseline}
   .skills dt{font-size:13px;font-weight:600}
   .skills dd{margin:0}
@@ -325,10 +325,10 @@ function renderHeader() {
 function renderProfile() {
   const p = DATA.profile, tags = xs => (xs || []).map(x => `<span class="tag">${esc(x)}</span>`).join("");
   const fill = (id, card, html) => { document.getElementById(id).innerHTML = html; document.getElementById(card).hidden = !html; };
-  const link = s => s.url ? `<a class="go" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.link_text || "View code")}</a>` : "";
+  const links = xs => Object.entries(xs || {}).map(([k, u]) => `<a class="go" href="${esc(u)}" target="_blank" rel="noopener">${esc(k)}</a>`).join("");
   const pills = xs => xs.map(x => `<span>${esc(x)}</span>`).join("");
   fill("showcase", "showcaseCard", (p.showcase || []).map(s => `<div class="org"><h3>${esc(s.name)}</h3>
-    <p>${esc(s.what)}</p><p class="result">${esc(s.result)}</p><div class="tags">${tags(s.tech)}</div>${link(s)}</div>`).join(""));
+    <p>${esc(s.what)}</p><p class="result">${esc(s.result)}</p><div class="tags">${tags(s.tech)}</div>${links(s.links)}</div>`).join(""));
   fill("skills", "skillsCard", Object.entries(p.skills || {}).map(([k, xs]) => `<dt>${esc(k)}</dt><dd class="pills">${pills(xs)}</dd>`).join(""));
 }
 

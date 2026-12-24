@@ -28,15 +28,17 @@ impact:
   - {value: "35–40K/min", label: "requests served by the auth server I built; client onboarding cut from hours to minutes", where: Increff, scope: professional}
   - {value: "20% lower", label: "LLM inference cost in a multi-stage email pipeline", where: AltConvey, scope: professional}
   - {value: "8 tools", label: "run by Envoy, an AI assistant that answers from live deal data with citations", where: AltConvey, scope: professional}
+  - {value: "30% faster", label: "PDF loading in the iOS and Android app, after fixing critical rendering crashes", where: Knowbie, scope: professional}
   - {value: "ERP + e-commerce", label: "integrations scoped and delivered directly with clients", where: Increff, scope: professional}
   - {value: "61% → 83%", label: "true positive rate for a multi-agent exploit generator", where: RExploit, scope: personal}
   - {value: "80% lower", label: "alerting cost, saving $4.5K a year", where: Increff, scope: professional}
-  - {value: "60%+ faster", label: "printing, using JNI and C++", where: Increff, scope: professional}
+  - {value: "60%+ faster", label: "printing, using JNI and C++", where: Increff, scope: professional, tab_only: true}
   - {value: "94.7% F1", label: "weighted, for a fine-tuned BERT that finds discourse boundaries in text", where: Discourse-aware chunking, scope: personal, tab_only: true}
   - {value: "+3.9%", label: "Accuracy@5 on SQuAD from splitting text at those boundaries", where: Discourse-aware chunking, scope: personal, tab_only: true}
   - {value: "5 layers", label: "of checks between a plain-English question and the SQL that runs", where: NL2SQL guardrail engine, scope: personal, tab_only: true}
 
-# Project cards. `repo` is linked only if it's public.
+# Project cards. `repo` is linked as "View code" once the stats show it as public.
+# `links` ({text: url}) are always shown, so list only public pages there.
 showcase:
   - name: AirQuote
     what: Agents turn an air-freight RFP into a routed, priced quote, and people approve the key steps.
@@ -47,8 +49,7 @@ showcase:
     what: Multi-agent pipeline that writes, runs and debugs reentrancy exploits for smart contracts.
     result: True positive rate up from 61% to 83%
     tech: [LangGraph, Foundry, AST/CFG analysis]
-    repo: Aisha8665/rexploit-dataset
-    link_text: Dataset
+    links: {View code: "https://github.com/Arpnik/RExploit", Dataset: "https://github.com/Aisha8665/rexploit-dataset"}
   - name: Discourse-aware chunking for RAG
     what: Fine-tuned BERT to split text at discourse boundaries, tested against 3 chunking baselines.
     result: 94.7% weighted F1; +3.9% Accuracy@5 on SQuAD
@@ -58,7 +59,7 @@ showcase:
     what: Turns plain-English questions into safe SQL, with access rules enforced in code, not by the LLM.
     result: 5-layer pipeline with read-only and row-level checks
     tech: [Claude API, LangGraph, SQLGlot, SQLite]
-    repo: Arpnik/SafeNL2SQL
+    links: {View code: "https://github.com/Arpnik/SafeNL2SQL"}
 
 skills:
   Applied AI: [LLM agents, RAG, Prompt engineering, Agent evaluation & observability, LoRA fine-tuning, MCP]
