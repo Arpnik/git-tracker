@@ -2,9 +2,9 @@
 # the interactive dashboard and the auto-generated charts.
 
 name: Arpnik Singh
-headline: Builder at heart. AI Engineer & Senior Software Engineer
+headline: Applied AI Engineer | Forward Deployed & Full-Stack
 # Shown after the bold headline, separated by " · ".
-headline_note: 6+ years building and shipping production systems.
+headline_note: 6+ years shipping production systems with customers.
 # Short paragraphs under the headline on the profile page. Keep each in quotes.
 about:
   - "🧠 Building production-grade LLM applications, RAG pipelines, and agentic AI systems."
@@ -16,8 +16,79 @@ tech_stack: [Python, PyTorch, LangGraph, LlamaIndex, AWS, Terraform, Docker, Jav
 links:
   GitHub: https://github.com/Arpnik
   Dashboard: https://arpnik.github.io/git-tracker/
-  # LinkedIn: https://www.linkedin.com/in/<your-handle>
-  # Email: mailto:you@example.com
+  LinkedIn: https://www.linkedin.com/in/arpnik-singh
+  Email: mailto:s.arpnik1997@gmail.com
+
+# ---- Dashboard only: written by hand (everything else there is measured) ----
+
+# Results shown first on the dashboard. `scope` (professional | personal) picks the
+# Industry or Personal tab; "Both" shows all except those marked `tab_only`.
+impact:
+  - {value: "15s+ → <1s", label: "project page load time on a financial due-diligence platform", where: AltConvey, scope: professional}
+  - {value: "35–40K/min", label: "requests served by the auth server I built; client onboarding cut from hours to minutes", where: Increff, scope: professional}
+  - {value: "20% lower", label: "LLM inference cost in a multi-stage email pipeline", where: AltConvey, scope: professional}
+  - {value: "8 tools", label: "run by Envoy, an AI assistant that answers from live deal data with citations", where: AltConvey, scope: professional}
+  - {value: "ERP + e-commerce", label: "integrations scoped and delivered directly with clients", where: Increff, scope: professional}
+  - {value: "61% → 83%", label: "true positive rate for a multi-agent exploit generator", where: RExploit, scope: personal}
+  - {value: "80% lower", label: "alerting cost, saving $4.5K a year", where: Increff, scope: professional}
+  - {value: "60%+ faster", label: "printing, using JNI and C++", where: Increff, scope: professional}
+  - {value: "94.7% F1", label: "weighted, for a fine-tuned BERT that finds discourse boundaries in text", where: Discourse-aware chunking, scope: personal, tab_only: true}
+  - {value: "+3.9%", label: "Accuracy@5 on SQuAD from splitting text at those boundaries", where: Discourse-aware chunking, scope: personal, tab_only: true}
+  - {value: "5 layers", label: "of checks between a plain-English question and the SQL that runs", where: NL2SQL guardrail engine, scope: personal, tab_only: true}
+
+# Project cards. `repo` is linked only if it's public.
+showcase:
+  - name: AirQuote
+    what: Agents turn an air-freight RFP into a routed, priced quote, and people approve the key steps.
+    result: Resumable workflows with a live trace of every agent step
+    tech: [LangGraph, LlamaIndex, FastAPI, React, PostgreSQL]
+    repo: Arpnik/rfp-response-automation
+  - name: RExploit
+    what: Multi-agent pipeline that writes, runs and debugs reentrancy exploits for smart contracts.
+    result: True positive rate up from 61% to 83%
+    tech: [LangGraph, Foundry, AST/CFG analysis]
+    repo: Aisha8665/rexploit-dataset
+    link_text: Dataset
+  - name: Discourse-aware chunking for RAG
+    what: Fine-tuned BERT to split text at discourse boundaries, tested against 3 chunking baselines.
+    result: 94.7% weighted F1; +3.9% Accuracy@5 on SQuAD
+    tech: [PyTorch, BERT, Ollama, Vector DB]
+    repo: Arpnik/EDU-Chunking-RAG
+  - name: NL2SQL guardrail engine
+    what: Turns plain-English questions into safe SQL, with access rules enforced in code, not by the LLM.
+    result: 5-layer pipeline with read-only and row-level checks
+    tech: [Claude API, LangGraph, SQLGlot, SQLite]
+    repo: Arpnik/SafeNL2SQL
+
+skills:
+  Applied AI: [LLM agents, RAG, Prompt engineering, Agent evaluation & observability, LoRA fine-tuning, MCP]
+  AI frameworks: [LangGraph, LangChain, LlamaIndex, Claude API, Langfuse, PyTorch, Hugging Face, vLLM, Ollama]
+  Languages: [Python, Java, TypeScript, JavaScript, SQL, C++]
+  Backend & frontend: [FastAPI, Spring Boot, Node.js, Express, React, Flutter, RabbitMQ, Elasticsearch]
+  Cloud & DevOps: [AWS Bedrock, Lambda, Step Functions, GCP, Docker, Kubernetes, Terraform, GitHub Actions]
+  Data & vector stores: [PostgreSQL, pgvector, Qdrant, MongoDB, DynamoDB, BigQuery, Neo4j]
+  Testing: [Playwright, Pytest, JMeter, Allure]
+
+# Jobs with no commits in the tracked history, added to "Industry experience".
+past_experience:
+  - company: Increff
+    role: Software Development Engineer II (Team Lead)
+    dates: Jul 2020 – Aug 2024
+    summary: Led 2 teams running 10+ internal apps for retail and warehouse clients. Built auth, billing and alerting systems, and mentored 10+ engineers.
+
+# Public names for industry repos. A repo not listed shows its real name.
+repo_labels:
+  altconvey/acy-ai-contract: Contract AI platform
+  altconvey/acy-ai: AI services
+  altconvey/acy-ui: React web app
+  altconvey/acy-rest: Java REST API
+  GetKnowbie/Operators: Operator web app
+  GetKnowbie/AdminV2: Admin platform
+  GetKnowbie/end-user: Flutter mobile app
+  GetKnowbie/knowbie-back: Node.js API
+
+# Left out of the dashboard's repo table (still counted in every total).
+table_hidden: [Arpnik/test-jest, Arpnik/SOEN-341, Arpnik/COMP-6481-Assignment-2, Arpnik/COMP-6481-Assignment-3]
 
 # Your local timezone, for streaks and the "when I code" heatmap.
 timezone: America/Toronto
@@ -32,11 +103,13 @@ professional_orgs:
   altconvey:
     display: AltConvey
     role: Software Engineer
+    dates: Jun 2026 – Present
     summary: React UI, Java REST API, Python AI services and Terraform-managed infrastructure.
     url: https://github.com/altconvey
   GetKnowbie:
     display: Knowbie
     role: Lead Software Engineer
+    dates: May 2025 – Present
     summary: Operator & admin platforms (web app frontends + backend), Flutter mobile app, Node.js API and CMS.
     url: https://github.com/GetKnowbie
 

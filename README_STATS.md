@@ -50,19 +50,19 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 
 | Repo | Type | Discipline | Area split | Commits | + | - |
 |---|---|---|---|--:|--:|--:|
-| altconvey/acy-ai-contract | 💼 Industry | AI / ML | AI / ML 78% · DevOps 22% | 129 | 37,985 | 16,192 |
-| GetKnowbie/Operators | 💼 Industry | Frontend (web app) · Backend | Frontend 76% · Backend 24% | 120 | 14,707 | 12,252 |
-| GetKnowbie/end-user | 💼 Industry | Frontend (mobile app) | Frontend 100% | 94 | 6,647 | 4,715 |
+| AltConvey: Contract AI platform | 💼 Industry | AI / ML | AI / ML 78% · DevOps 22% | 129 | 37,985 | 16,192 |
+| Knowbie: Operator web app | 💼 Industry | Frontend (web app) · Backend | Frontend 76% · Backend 24% | 120 | 14,707 | 12,252 |
+| Knowbie: Flutter mobile app | 💼 Industry | Frontend (mobile app) | Frontend 100% | 94 | 6,647 | 4,715 |
 | anubhavm101/SOEN-6441--TubeLytics | Personal | Backend | Backend 91% · Frontend 9% | 64 | 6,173 | 6,973 |
-| GetKnowbie/knowbie-back | 💼 Industry | Backend | Backend 100% | 53 | 10,209 | 5,253 |
-| altconvey/acy-ai | 💼 Industry | AI / ML | AI / ML 100% | 50 | 4,555 | 1,278 |
+| Knowbie: Node.js API | 💼 Industry | Backend | Backend 100% | 53 | 10,209 | 5,253 |
+| AltConvey: AI services | 💼 Industry | AI / ML | AI / ML 100% | 50 | 4,555 | 1,278 |
 | Arpnik/neetcode-submissions | Personal | Backend | Backend 98% · Frontend 2% | 48 | 3,783 | 0 |
-| altconvey/acy-ui | 💼 Industry | Frontend (web app) | Frontend 100% | 48 | 25,127 | 12,541 |
+| AltConvey: React web app | 💼 Industry | Frontend (web app) | Frontend 100% | 48 | 25,127 | 12,541 |
 | Arpnik/EDU-Chunking-RAG | Personal | AI / ML | AI / ML 100% · DevOps 0% | 41 | 278,427 | 2,717 |
-| altconvey/acy-rest | 💼 Industry | Backend | Backend 98% · DevOps 2% · AI / ML 0% | 40 | 19,126 | 4,535 |
+| AltConvey: Java REST API | 💼 Industry | Backend | Backend 98% · DevOps 2% · AI / ML 0% | 40 | 19,126 | 4,535 |
 | Arpnik/SafeNL2SQL | Personal | Backend | Backend 78% · AI / ML 19% · DevOps 3% | 39 | 4,247 | 526 |
 | Arpnik/taskd-technical-challenge | Personal | AI / ML | AI / ML 100% | 33 | 1,324 | 586 |
-| GetKnowbie/AdminV2 | 💼 Industry | Frontend (web app) · Backend | Frontend 73% · Backend 27% | 25 | 15,234 | 14,518 |
+| Knowbie: Admin platform | 💼 Industry | Frontend (web app) · Backend | Frontend 73% · Backend 27% | 25 | 15,234 | 14,518 |
 | Arpnik/SOEN-341 | Personal | Backend | Backend 100% | 25 | 242 | 24 |
 | Arpnik/git-tracker | Personal | DevOps | DevOps 68% · Frontend 32% | 25 | 5,720 | 2,885 |
 | FrancescoBonzi/twin-transformer | Personal | AI / ML | AI / ML 100% | 24 | 344 | 226 |
@@ -108,7 +108,7 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 
 </details>
 
-<details><summary><strong>altconvey/acy-ai-contract</strong></summary>
+<details><summary><strong>AltConvey: Contract AI platform</strong></summary>
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
@@ -173,7 +173,7 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 
 </details>
 
-<details><summary><strong>altconvey/acy-ui</strong></summary>
+<details><summary><strong>AltConvey: React web app</strong></summary>
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
@@ -198,7 +198,7 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 
 </details>
 
-<details><summary><strong>altconvey/acy-rest</strong></summary>
+<details><summary><strong>AltConvey: Java REST API</strong></summary>
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
@@ -245,7 +245,7 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 
 </details>
 
-<details><summary><strong>GetKnowbie/AdminV2</strong></summary>
+<details><summary><strong>Knowbie: Admin platform</strong></summary>
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
@@ -261,7 +261,7 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 
 </details>
 
-<details><summary><strong>GetKnowbie/Operators</strong></summary>
+<details><summary><strong>Knowbie: Operator web app</strong></summary>
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
@@ -291,7 +291,7 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 
 </details>
 
-<details><summary><strong>GetKnowbie/knowbie-back</strong></summary>
+<details><summary><strong>Knowbie: Node.js API</strong></summary>
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
@@ -309,7 +309,7 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 
 </details>
 
-<details><summary><strong>GetKnowbie/end-user</strong></summary>
+<details><summary><strong>Knowbie: Flutter mobile app</strong></summary>
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
@@ -410,7 +410,7 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 
 </details>
 
-<details><summary><strong>altconvey/acy-ai</strong></summary>
+<details><summary><strong>AltConvey: AI services</strong></summary>
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|

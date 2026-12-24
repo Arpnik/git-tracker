@@ -1,10 +1,12 @@
 <h1>Hi, I'm Arpnik Singh 👋</h1>
 
-**Builder at heart. AI Engineer & Senior Software Engineer** · 6+ years building and shipping production systems.
+**Applied AI Engineer | Forward Deployed & Full-Stack** · 6+ years shipping production systems with customers.
 
 <p>
   <a href="https://github.com/Arpnik"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Arpnik-181717?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="https://arpnik.github.io/git-tracker/"><img alt="Dashboard" src="https://img.shields.io/badge/Dashboard-open%20interactive%20view-257de0?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/arpnik-singh"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-arpnik--singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:s.arpnik1997@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 🧠 Building production-grade LLM applications, RAG pipelines, and agentic AI systems.
@@ -103,8 +105,6 @@ Every changed file in my commits is classified as **AI / ML**, **Backend**, **De
 | 🧩 Commit mix | Features 62% · Fixes 16% · Build/CI 11% | Features 56% · Docs 14% · Refactors 9% | Features 59% · Fixes 12% · Build/CI 8% |
 | ♻️ Lines deleted per 100 added | 31 | 18 | 25 |
 | 📅 Active days, last 12 months | 121 | 45 | 155 |
-| 🔥 Longest streak | 6 days | 14 days | 14 days |
-| 🕒 Most active | Wednesdays, 10:00–13:00 | Sundays, 12:00–15:00 | Fridays, 10:00–13:00 |
 | 🗣️ Languages, last 90 days | JavaScript, Python, Java, Terraform | Python, JavaScript, TypeScript, HTML | Python, JavaScript, Java, TypeScript |
 
 <sub>Pull requests since Dec 2023: 260 opened · 235 merged · 23 reviewed</sub>
@@ -117,10 +117,10 @@ Operator & admin platforms (web app frontends + backend), Flutter mobile app, No
 
 | Repository | Discipline | Commits | Added | Deleted |
 |---|---|--:|--:|--:|
-| `Operators` | 🎨 Frontend (web app) · ⚙️ Backend | 120 | +14,707 | −12,252 |
-| `end-user` | 📱 Frontend (mobile app) | 94 | +6,647 | −4,715 |
-| `knowbie-back` | ⚙️ Backend | 53 | +10,209 | −5,253 |
-| `AdminV2` | 🎨 Frontend (web app) · ⚙️ Backend | 25 | +15,234 | −14,518 |
+| `Operator web app` | 🎨 Frontend (web app) · ⚙️ Backend | 120 | +14,707 | −12,252 |
+| `Flutter mobile app` | 📱 Frontend (mobile app) | 94 | +6,647 | −4,715 |
+| `Node.js API` | ⚙️ Backend | 53 | +10,209 | −5,253 |
+| `Admin platform` | 🎨 Frontend (web app) · ⚙️ Backend | 25 | +15,234 | −14,518 |
 | `knowbie-cms` | 🧠 AI / ML | 3 | +5,069 | −426 |
 
 ### AltConvey · Software Engineer
@@ -129,10 +129,10 @@ React UI, Java REST API, Python AI services and Terraform-managed infrastructure
 
 | Repository | Discipline | Commits | Added | Deleted |
 |---|---|--:|--:|--:|
-| `acy-ai-contract` | 🧠 AI / ML | 129 | +37,985 | −16,192 |
-| `acy-ai` | 🧠 AI / ML | 50 | +4,555 | −1,278 |
-| `acy-ui` | 🎨 Frontend (web app) | 48 | +25,127 | −12,541 |
-| `acy-rest` | ⚙️ Backend | 40 | +19,126 | −4,535 |
+| `Contract AI platform` | 🧠 AI / ML | 129 | +37,985 | −16,192 |
+| `AI services` | 🧠 AI / ML | 50 | +4,555 | −1,278 |
+| `React web app` | 🎨 Frontend (web app) | 48 | +25,127 | −12,541 |
+| `Java REST API` | ⚙️ Backend | 40 | +19,126 | −4,535 |
 | `acy-materials` | ⚙️ Backend | 22 | +30,495 | −1,104 |
 
 ## 🧪 Projects

@@ -103,7 +103,9 @@
   th{color:var(--text-2);font-weight:500;font-size:12px}
   td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
   td .repo{font-family:var(--mono);font-size:13px}
-  td .mini{width:150px}
+  td .mini{width:125px}
+  td:nth-child(1),td:nth-child(3){white-space:normal}
+  td:nth-child(1){min-width:150px;overflow-wrap:anywhere}
   .mix{display:flex;flex-direction:column;gap:2px;margin-top:5px;font-size:11px;color:var(--text-2);font-variant-numeric:tabular-nums}
   .mix i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;vertical-align:middle}
   .mix b{font-weight:500;color:var(--text);margin-left:4px}
@@ -123,17 +125,47 @@
   .lang .v{text-align:right;color:var(--text-2);font-variant-numeric:tabular-nums}
   .chart-box{position:relative;height:220px}
   .habit-grid{display:grid;gap:20px 28px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:20px}
-  .habit-grid .wide{grid-column:1/-1}
   .habit-grid h3{margin:0 0 10px;font-size:13px;font-weight:600}
   .habit-grid .lang{grid-template-columns:140px 1fr 44px}
   .dim{color:var(--text-3);font-weight:400}
-  .heat{display:grid;grid-template-columns:34px repeat(24,minmax(0,1fr));gap:2px;font-size:10px;color:var(--text-3);max-width:760px}
-  .heat .c{height:14px;border-radius:2px;background:var(--line-soft);min-width:0}
-  .heat .rl{display:flex;align-items:center}
-  .heat .hl{text-align:center}
   .pills{display:flex;flex-wrap:wrap;gap:6px}
   .pills span{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--chip)}
   .pr{margin:16px 0 0;font-size:12px;color:var(--text-3)}
+  .impact{margin-bottom:24px}
+  .impact .kpis{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px 24px}
+  .impact .n{font-size:24px}
+  .impact .l{font-size:14px}
+  .impact .where{color:var(--text-2);font-size:12px;font-weight:600;margin-top:4px}
+  .live{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;color:var(--text-2);font-size:13px;margin-bottom:14px}
+  .live b{display:inline-flex;align-items:center;gap:6px;color:var(--text);font-size:15px}
+  .live b::before{content:"";width:8px;height:8px;border-radius:50%;background:#00b894}
+  .cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr))}
+  .org .result{font-weight:600}
+  .org .tags{flex-wrap:wrap}
+  .org .go{display:inline-block;margin-top:10px;font-size:13px}
+  .skills{display:grid;grid-template-columns:170px 1fr;gap:12px 16px;margin:0;align-items:baseline}
+  .skills dt{font-size:13px;font-weight:600}
+  .skills dd{margin:0}
+  #chips{margin-bottom:16px}
+  #moreRepos{margin-top:14px}
+  @media (max-width:640px){
+    .impact .kpis{grid-template-columns:1fr 1fr;gap:18px 16px}
+    .impact .n{font-size:20px}
+    .impact .l{font-size:13px}
+    .skills{grid-template-columns:1fr;gap:6px}
+    .skills dd{margin-bottom:10px}
+    /* Repo table: one card per repo */
+    #repoTable thead{display:none}
+    #repoTable tbody,#repoTable td{display:block}
+    #repoTable tr{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line-soft)}
+    #repoTable td{padding:0;border:0;white-space:normal}
+    #repoTable td:nth-child(1),#repoTable td:nth-child(4),#repoTable td:nth-child(5){flex-basis:100%}
+    #repoTable td .repo{overflow-wrap:anywhere}
+    #repoTable td .mini{width:100%}
+    #repoTable .mix{flex-flow:row wrap;gap:2px 12px}
+    #repoTable td.num{font-size:13px;color:var(--text-2)}
+    #repoTable td.num:nth-child(6)::after{content:" commits"}
+  }
   footer{margin-top:28px;color:var(--text-3);font-size:13px;text-align:center}
   .warn{font-size:12px;color:var(--text-2);margin-top:10px}
 </style>
@@ -154,11 +186,38 @@
       <button data-scope="professional" aria-pressed="false">Industry</button>
       <button data-scope="personal" aria-pressed="false">Personal</button>
     </div>
-    <div class="chips" id="chips" role="group" aria-label="Work areas shown in chart"></div>
   </div>
 
+  <section class="card impact" id="impactCard">
+    <h2>Impact</h2>
+    <p class="hint" id="impactHint"></p>
+    <div class="kpis" id="impact"></div>
+  </section>
+
   <div class="grid">
-    <section class="card span-12"><div class="kpis" id="kpis"></div></section>
+    <section class="card span-12">
+      <div class="live"><b>Live from Git</b><span>Calculated daily from my commits, not typed by hand · <span id="liveDate"></span> ·
+        <a href="https://github.com/Arpnik/git-tracker/blob/main/docs/HOW_IT_WORKS.md" target="_blank" rel="noopener">How it works</a></span></div>
+      <div class="kpis" id="kpis"></div>
+    </section>
+
+    <section class="card span-12" id="showcaseCard">
+      <h2>Featured projects</h2>
+      <p class="hint">What I built, and how it turned out.</p>
+      <div class="cards" id="showcase"></div>
+    </section>
+
+    <section class="card span-12" id="orgCard">
+      <h2>Industry experience</h2>
+      <p class="hint">Production work at companies.</p>
+      <div class="orgs" id="orgs"></div>
+    </section>
+
+    <section class="card span-12" id="skillsCard">
+      <h2>Skills and technologies</h2>
+      <p class="hint">What I work with, grouped by area.</p>
+      <dl class="skills" id="skills"></dl>
+    </section>
 
     <section class="card span-7">
       <div class="card-head">
@@ -170,6 +229,7 @@
         </div>
       </div>
       <p class="hint">Docs, lockfiles and data files are left out unless you turn on <em>Docs &amp; data</em>. Click a slice or row to filter projects.</p>
+      <div class="chips" id="chips" role="group" aria-label="Work areas shown in chart"></div>
       <div class="pie-wrap">
         <div class="pie-box"><canvas id="pie" aria-label="Work split donut chart" role="img"></canvas>
           <div class="pie-center"><div class="n" id="pieTotal">–</div><div class="l" id="pieUnit">lines changed</div></div></div>
@@ -180,14 +240,8 @@
 
     <section class="card span-5">
       <h2>Top languages</h2>
-      <p class="hint" id="langHint">By lines changed in the selected scope.</p>
+      <p class="hint" id="langHint">By lines changed in the selected scope, counted the same way as the area split.</p>
       <div class="langs" id="langs"></div>
-    </section>
-
-    <section class="card span-12" id="orgCard">
-      <h2>Industry experience</h2>
-      <p class="hint">Production codebases in company organizations.</p>
-      <div class="orgs" id="orgs"></div>
     </section>
 
     <section class="card span-12">
@@ -203,7 +257,6 @@
       <div class="habit-grid">
         <div><h3>Commit mix</h3><div class="langs" id="mix"></div></div>
         <div><h3>Commit size <span class="dim">(lines, excl. docs &amp; data)</span></h3><div class="langs" id="sizes"></div></div>
-        <div class="wide"><h3>When I code <span class="dim" id="tzNote"></span></h3><div class="heat" id="heat"></div></div>
         <div><h3>Languages · last 90 days</h3><div class="pills" id="recentLangs"></div></div>
       </div>
       <p class="pr" id="prLine"></p>
@@ -211,9 +264,10 @@
 
     <section class="card span-12">
       <h2>Repositories</h2>
-      <p class="hint">Every repository I've committed to, tagged industry or personal, with its languages and tech.</p>
+      <p class="hint">Repositories I've committed to, most commits first, with their languages and tech.<span id="unlisted"></span></p>
       <div class="filter-note" id="filterNote" hidden></div>
       <div class="table-wrap"><table id="repoTable"></table></div>
+      <button class="btn" id="moreRepos" hidden></button>
       <div class="tip" id="tagTip" role="tooltip" hidden></div>
     </section>
   </div>
@@ -223,7 +277,8 @@
 <script>
 const DATA = /*__STATS_JSON__*/null;
 const AREA_ORDER = ["ai","backend","devops","frontend","other"];
-const state = { scope: "all", metric: "changed", shown: new Set(["ai","backend","devops","frontend"]), focus: null };
+const state = { scope: "all", metric: "changed", shown: new Set(["ai","backend","devops","frontend"]), focus: null, allRepos: false };
+const TOP_REPOS = 8;
 const METRIC_KEY = { changed: "areas", added: "areas_added", deleted: "areas_deleted" };
 const METRIC_WORD = { changed: "lines changed", added: "lines added", deleted: "lines deleted" };
 const nf = new Intl.NumberFormat();
@@ -257,6 +312,27 @@ function renderHeader() {
   const when = DATA.generated_at ? new Date(DATA.generated_at).toLocaleDateString(undefined, {year:"numeric",month:"short",day:"numeric"}) : "–";
   document.getElementById("footer").innerHTML = `Auto-updated daily from GitHub · last run ${esc(when)} · <a href="https://github.com/Arpnik/git-tracker">source</a>`;
   document.getElementById("estimated").hidden = !DATA.area_estimated;
+  document.getElementById("liveDate").textContent = "updated " + when;
+}
+
+// Hand-written sections from config/profile.yaml; each hides itself when empty.
+function renderProfile() {
+  const p = DATA.profile, tags = xs => (xs || []).map(x => `<span class="tag">${esc(x)}</span>`).join("");
+  const fill = (id, card, html) => { document.getElementById(id).innerHTML = html; document.getElementById(card).hidden = !html; };
+  fill("showcase", "showcaseCard", (p.showcase || []).map(s => `<div class="org"><h3>${esc(s.name)}</h3>
+    <p>${esc(s.what)}</p><p class="result">${esc(s.result)}</p><div class="tags">${tags(s.tech)}</div>
+    ${s.url ? `<a class="go" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.link_text || "View code")}</a>` : ""}</div>`).join(""));
+  fill("skills", "skillsCard", Object.entries(p.skills || {}).map(([k, xs]) =>
+    `<dt>${esc(k)}</dt><dd class="pills">${xs.map(x => `<span>${esc(x)}</span>`).join("")}</dd>`).join(""));
+}
+
+function renderImpact() {
+  const items = (DATA.profile.impact || []).filter(i => state.scope === "all" ? !i.tab_only : i.scope === state.scope);
+  document.getElementById("impactCard").hidden = !items.length;
+  document.getElementById("impactHint").textContent =
+    { all: "Results from my work.", professional: "Results from my work at companies.", personal: "Results from my personal and research projects." }[state.scope];
+  document.getElementById("impact").innerHTML = items.map(i => `<div class="kpi"><div class="n">${esc(i.value)}</div>
+    <div class="l">${esc(i.label)}</div><div class="where">${esc(i.where || "")}</div></div>`).join("");
 }
 
 // ---------- controls
@@ -398,12 +474,17 @@ function renderOrgs() {
       const top = AREA_ORDER.filter(a => a !== "other" && areas[a]).sort((x, y) => areas[y] - areas[x]).slice(0, 3).map(a => DATA.areas[a].label).join(" · ");
       return `<div class="org">
         <h3>${meta.url ? `<a href="${esc(meta.url)}" target="_blank" rel="noopener">${esc(org)}</a>` : esc(org)}</h3>
-        ${meta.role ? `<div class="role">${esc(meta.role)}</div>` : ""}
+        ${meta.role ? `<div class="role">${esc([meta.role, meta.dates].filter(Boolean).join(" · "))}</div>` : ""}
         ${meta.summary ? `<p>${esc(meta.summary)}</p>` : ""}
         ${areaBar(areas)}
         <div class="meta">${list.length} repos · ${nf.format(commits)} commits${top ? " · " + esc(top) : ""}</div>
       </div>`;
-    }).join("") || `<p class="hint">No industry repos yet — add orgs in config/profile.yaml.</p>`;
+    }).concat((DATA.profile.past_experience || []).map(e => `<div class="org">
+        <h3>${esc(e.company)}</h3>
+        <div class="role">${esc([e.role, e.dates].filter(Boolean).join(" · "))}</div>
+        <p>${esc(e.summary)}</p>
+        <div class="meta">Not part of the live Git stats</div>
+      </div>`)).join("") || `<p class="hint">No industry repos yet — add orgs in config/profile.yaml.</p>`;
 }
 
 function renderLangs() {
@@ -457,6 +538,14 @@ function renderTable() {
     note.innerHTML = `Showing repos with ${esc(DATA.areas[state.focus].label)} work, sorted by lines in that area · <button id="clearFocus">clear filter</button>`;
     document.getElementById("clearFocus").onclick = () => focusArea(state.focus);
   }
+  const unlisted = rs.filter(([, r]) => r.unlisted).length;
+  rs = rs.filter(([, r]) => !r.unlisted);
+  const more = document.getElementById("moreRepos"), listed = rs.length;
+  more.hidden = listed <= TOP_REPOS;
+  more.textContent = state.allRepos ? "Show fewer" : `Show all ${listed}`;
+  more.onclick = () => { state.allRepos = !state.allRepos; renderTable(); };
+  if (!state.allRepos) rs = rs.slice(0, TOP_REPOS);
+  document.getElementById("unlisted").textContent = unlisted ? ` ${unlisted} test or coursework repos are counted in the totals but not listed.` : "";
   document.getElementById("repoTable").innerHTML = `<thead><tr><th>Repository</th><th>Type</th><th>Focus</th><th>Languages &amp; tech</th><th>Area mix</th>
       <th class="num">Commits</th><th class="num">Added</th><th class="num">Deleted</th></tr></thead><tbody>` +
     rs.map(([name, r]) => {
@@ -473,13 +562,6 @@ function renderTable() {
 
 // ---------- habits
 const TYPE_ORDER = ["feature","fix","refactor","test","docs","chore"];
-const DOW = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
-function streaks(days) {
-  const ds = Object.keys(days).sort().map(d => new Date(d + "T00:00:00Z").getTime() / 864e5);
-  let longest = 0, run = 0, prev = null;
-  for (const d of ds) { run = prev !== null && d - prev === 1 ? run + 1 : 1; longest = Math.max(longest, run); prev = d; }
-  return longest;
-}
 function renderHabits() {
   const hs = repos().map(([, r]) => r.habits).filter(Boolean);
   const card = document.getElementById("habitsCard");
@@ -491,7 +573,7 @@ function renderHabits() {
   }
   card.querySelector(".habit-grid").hidden = false;
   document.getElementById("habitsHint").textContent = "How I work in the selected scope: testing, commit hygiene, consistency.";
-  let test = 0, code = 0; const sizes = [], types = {}, days = {}, slots = {}, langs = {};
+  let test = 0, code = 0; const sizes = [], types = {}, days = {}, langs = {};
   const now = DATA.generated_at ? new Date(DATA.generated_at) : new Date();
   const cutoffMonth = new Date(now - 90 * 864e5).toISOString().slice(0, 7);
   const yearAgo = new Date(now - 365 * 864e5).toISOString().slice(0, 10);
@@ -501,7 +583,6 @@ function renderHabits() {
     for (const x of h.sizes) if (x > 0) sizes.push(x);
     for (const [k, v] of Object.entries(h.types)) types[k] = (types[k] || 0) + v;
     for (const [k, v] of Object.entries(h.days)) days[k] = (days[k] || 0) + v;
-    for (const [k, v] of Object.entries(h.slots)) slots[k] = (slots[k] || 0) + v;
     for (const [l, ms] of Object.entries(h.lang_months)) for (const [m, v] of Object.entries(ms))
       if (m >= cutoffMonth && !noise.has(l)) langs[l] = (langs[l] || 0) + v;
   }
@@ -510,14 +591,22 @@ function renderHabits() {
   let add = 0, del = 0;
   for (const [, r] of repos()) for (const [a, v] of Object.entries(r.areas_added || {})) if (a !== "other") { add += v; del += (r.areas_deleted || {})[a] || 0; }
   const pct = x => Math.round(100 * x) + "%";
+  const pr = DATA.pull_requests;
+  let prc = pr && pr.all;
+  if (pr && state.scope !== "all") {
+    const orgs = Object.values(pr.orgs || {});
+    const sum = k => orgs.reduce((s, o) => s + (o[k] || 0), 0);
+    prc = state.scope === "professional" ? { opened: sum("opened"), merged: sum("merged"), reviewed: sum("reviewed") }
+      : { opened: (pr.all.opened || 0) - sum("opened"), merged: (pr.all.merged || 0) - sum("merged"), reviewed: (pr.all.reviewed || 0) - sum("reviewed") };
+  }
   document.getElementById("habitKpis").innerHTML = [
+    prc && prc.opened != null && [`${nf.format(prc.merged || 0)} of ${nf.format(prc.opened)}`, "pull requests merged"],
     [pct(test / ((test + code) || 1)), "test code share"],
     [median + "", "median commit size (lines)"],
     [pct(sizes.filter(x => x <= 200).length / (sizes.length || 1)), "commits ≤ 200 lines"],
     [Math.round(100 * del / (add || 1)) + "", "lines deleted per 100 added"],
     [Object.keys(days).filter(d => d >= yearAgo).length + "", "active days, last 12 months"],
-    [streaks(days) + "d", "longest streak"],
-  ].map(([n, l]) => `<div class="kpi"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
+  ].filter(Boolean).map(([n, l]) => `<div class="kpi"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
 
   const nT = Object.values(types).reduce((s, v) => s + v, 0) || 1;
   const maxT = Math.max(...TYPE_ORDER.map(t => types[t] || 0), 1);
@@ -530,32 +619,11 @@ function renderHabits() {
   document.getElementById("sizes").innerHTML = buckets.map(([lbl], i) => `<div class="lang"><span>${lbl}</span>
     <div class="track"><div class="fill" style="width:${100 * counts[i] / maxB}%"></div></div><span class="v">${counts[i]}</span></div>`).join("");
 
-  const maxS = Math.max(...Object.values(slots), 1);
-  const ink = isDark() ? "230,237,243" : "31,35,40";
-  let heat = `<span></span>` + Array.from({length: 24}, (_, h) => `<span class="hl">${h % 6 === 0 ? h : ""}</span>`).join("");
-  for (let d = 0; d < 7; d++) {
-    heat += `<span class="rl">${DOW[d]}</span>`;
-    for (let h = 0; h < 24; h++) {
-      const v = slots[`${d}-${h}`] || 0;
-      heat += `<span class="c" title="${DOW[d]} ${String(h).padStart(2, "0")}:00 · ${v} commits" style="${v ? `background:rgba(${ink},${0.15 + 0.85 * v / maxS})` : ""}"></span>`;
-    }
-  }
-  document.getElementById("heat").innerHTML = heat;
-  document.getElementById("tzNote").textContent = "(commits by weekday & hour, local time)";
-
   document.getElementById("recentLangs").innerHTML = Object.entries(langs).sort((a, b) => b[1] - a[1]).slice(0, 8)
     .map(([l]) => `<span>${esc(l)}</span>`).join("") || `<span class="dim">No commits in the last 90 days</span>`;
 
-  const pr = DATA.pull_requests;
-  let prc = pr && pr.all;
-  if (pr && state.scope !== "all") {
-    const orgs = Object.values(pr.orgs || {});
-    const sum = k => orgs.reduce((s, o) => s + (o[k] || 0), 0);
-    prc = state.scope === "professional" ? { opened: sum("opened"), merged: sum("merged"), reviewed: sum("reviewed") }
-      : { opened: (pr.all.opened || 0) - sum("opened"), merged: (pr.all.merged || 0) - sum("merged"), reviewed: (pr.all.reviewed || 0) - sum("reviewed") };
-  }
   document.getElementById("prLine").textContent = prc && prc.opened != null
-    ? `Pull requests since ${new Date(pr.since).toLocaleDateString(undefined, {month: "short", year: "numeric"})}: ${nf.format(prc.opened)} opened · ${nf.format(prc.merged || 0)} merged · ${nf.format(prc.reviewed || 0)} reviewed` : "";
+    ? `Pull requests counted since ${new Date(pr.since).toLocaleDateString(undefined, {month: "short", year: "numeric"})} · ${nf.format(prc.reviewed || 0)} reviewed for others` : "";
 }
 
 function safe(fn) { try { fn(); } catch (e) { console.error(fn.name, e); } }
@@ -572,12 +640,12 @@ function writeHash() {
   if (state.focus) h.set("area", state.focus);
   history.replaceState(null, "", "#" + h.toString());
 }
-function update() { writeHash(); [renderChips, renderKpis, renderPie, renderLangs, renderOrgs, renderWeeks, renderHabits, renderTable].forEach(safe); }
+function update() { writeHash(); [renderImpact, renderChips, renderKpis, renderPie, renderLangs, renderOrgs, renderWeeks, renderHabits, renderTable].forEach(safe); }
 
 if (!DATA) {
   document.querySelector(".wrap").innerHTML = "<p>No data embedded yet — run <code>python scripts/render.py</code>.</p>";
 } else {
-  renderHeader(); readHash(); update();
+  renderHeader(); renderProfile(); readHash(); update();
   addEventListener("hashchange", () => { readHash(); update(); });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { pie && pie.destroy(); pie = null; update(); });
 }
