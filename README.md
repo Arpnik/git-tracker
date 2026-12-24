@@ -121,7 +121,7 @@ Operator & admin platforms (web app frontends + backend), Flutter mobile app, No
 | `Flutter mobile app` | 📱 Frontend (mobile app) | 94 | +6,647 | −4,715 |
 | `Node.js API` | ⚙️ Backend | 53 | +10,209 | −5,253 |
 | `Admin platform` | 🎨 Frontend (web app) · ⚙️ Backend | 25 | +15,234 | −14,518 |
-| `knowbie-cms` | 🧠 AI / ML | 3 | +5,069 | −426 |
+| `Strapi CMS` | ⚙️ Backend | 3 | +5,069 | −426 |
 
 ### AltConvey · Software Engineer
 React UI, Java REST API, Python AI services and Terraform-managed infrastructure.  
@@ -133,7 +133,7 @@ React UI, Java REST API, Python AI services and Terraform-managed infrastructure
 | `AI services` | 🧠 AI / ML | 50 | +4,555 | −1,278 |
 | `React web app` | 🎨 Frontend (web app) | 48 | +25,127 | −12,541 |
 | `Java REST API` | ⚙️ Backend | 40 | +19,126 | −4,535 |
-| `acy-materials` | ⚙️ Backend | 22 | +30,495 | −1,104 |
+| `Automation data and DB config` | ⚙️ Backend | 22 | +30,495 | −1,104 |
 
 ## 🧪 Projects
 

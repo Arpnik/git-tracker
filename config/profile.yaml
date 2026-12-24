@@ -83,10 +83,12 @@ repo_labels:
   altconvey/acy-ai: AI services
   altconvey/acy-ui: React web app
   altconvey/acy-rest: Java REST API
+  altconvey/acy-materials: Automation data and DB config
   GetKnowbie/Operators: Operator web app
   GetKnowbie/AdminV2: Admin platform
   GetKnowbie/end-user: Flutter mobile app
   GetKnowbie/knowbie-back: Node.js API
+  GetKnowbie/knowbie-cms: Strapi CMS
 
 # Left out of the dashboard's repo table (still counted in every total).
 table_hidden: [Arpnik/test-jest, Arpnik/SOEN-341, Arpnik/COMP-6481-Assignment-2, Arpnik/COMP-6481-Assignment-3]
@@ -124,7 +126,7 @@ repo_areas:
   GetKnowbie/Operators: frontend         # operators web app (JS)
   GetKnowbie/AdminV2: frontend           # admin panel (JS/TS)
   GetKnowbie/end-user: frontend          # Flutter app
-  GetKnowbie/knowbie-cms: ai             # notebooks — CHECK
+  GetKnowbie/knowbie-cms: backend        # Strapi CMS
   altconvey/acy-ui: frontend
   altconvey/acy-rest: backend            # Java REST API
   altconvey/acy-ai: ai
@@ -166,6 +168,7 @@ repo_disciplines:
   Arpnik/rfp-response-automation: [ai, backend, frontend:web]
   GetKnowbie/end-user: [frontend:mobile]
   altconvey/acy-ui: [frontend:web]
+  GetKnowbie/knowbie-cms: [backend]      # Strapi CMS; the commits so far are notebooks
 
 # Frameworks/tools to tag on a repo in the dashboard, after its measured
 # languages (which are ranked by lines changed). Optional.
