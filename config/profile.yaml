@@ -28,10 +28,11 @@ impact:
   - {value: "35–40K/min", label: "requests served by the auth server I built; client onboarding cut from hours to minutes", where: Increff, scope: professional}
   - {value: "20% lower", label: "LLM inference cost in a multi-stage email pipeline", where: AltConvey, scope: professional}
   - {value: "8 tools", label: "run by Envoy, an AI assistant that answers from live deal data with citations", where: AltConvey, scope: professional}
+  - {value: "30% faster", label: "PDF loading in the iOS and Android app, after fixing critical rendering crashes", where: Knowbie, scope: professional}
   - {value: "ERP + e-commerce", label: "integrations scoped and delivered directly with clients", where: Increff, scope: professional}
   - {value: "61% → 83%", label: "true positive rate for a multi-agent exploit generator", where: RExploit, scope: personal}
   - {value: "80% lower", label: "alerting cost, saving $4.5K a year", where: Increff, scope: professional}
-  - {value: "60%+ faster", label: "printing, using JNI and C++", where: Increff, scope: professional}
+  - {value: "60%+ faster", label: "printing, using JNI and C++", where: Increff, scope: professional, tab_only: true}
   - {value: "94.7% F1", label: "weighted, for a fine-tuned BERT that finds discourse boundaries in text", where: Discourse-aware chunking, scope: personal, tab_only: true}
   - {value: "+3.9%", label: "Accuracy@5 on SQuAD from splitting text at those boundaries", where: Discourse-aware chunking, scope: personal, tab_only: true}
   - {value: "5 layers", label: "of checks between a plain-English question and the SQL that runs", where: NL2SQL guardrail engine, scope: personal, tab_only: true}
