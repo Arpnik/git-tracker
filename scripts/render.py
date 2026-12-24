@@ -61,10 +61,10 @@ def load_profile():
     p = yaml.safe_load(PROFILE_FILE.read_text()) if PROFILE_FILE.exists() else {}
     p = p or {}
     for k in ("professional_orgs", "links", "repo_areas", "repo_disciplines", "repo_paths",
-              "repo_tech", "featured", "activity"):
+              "repo_tech", "featured", "activity", "skills", "repo_labels"):
         p[k] = p.get(k) or {}
-    p["about"] = p.get("about") or []
-    p["tech_stack"] = p.get("tech_stack") or []
+    for k in ("about", "tech_stack", "impact", "showcase", "past_experience", "table_hidden"):
+        p[k] = p.get(k) or []
     return p
 
 
@@ -77,6 +77,19 @@ def org_meta(owner, profile):
         if org.lower() == owner.lower():
             return org, meta or {}
     return owner, {}
+
+
+def repo_name(repo, profile):
+    """Public name of a repo without its owner: `repo_labels`, else its real name."""
+    return profile["repo_labels"].get(repo) or repo.split("/", 1)[1]
+
+
+def repo_full_name(repo, profile):
+    """`owner/repo`, or "Company: label" for an industry repo with a label."""
+    if repo not in profile["repo_labels"]:
+        return repo
+    org, meta = org_meta(repo.split("/")[0], profile)
+    return f"{meta.get('display', org)}: {repo_name(repo, profile)}"
 
 
 def ensure_area_data(stats, profile):
@@ -110,7 +123,7 @@ def lines(s):
 def area_totals(stats, profile, scope, repos=None, metric="changed"):
     val = {"changed": lines, "added": lambda s: s.get("additions", 0),
            "deleted": lambda s: s.get("deletions", 0)}[metric]
-    out = {a: 0 for a in AREAS}
+    out = dict.fromkeys(AREAS, 0)
     for repo, areas in stats.get("by_repo_area", {}).items():
         if repos is not None and repo not in repos:
             continue
@@ -227,8 +240,8 @@ def weekly_by_scope(stats, profile, n_weeks=26):
     today = now_of(stats).date()
     monday = today - timedelta(days=today.weekday())
     weeks = [(monday - timedelta(weeks=i)).isoformat() for i in range(n_weeks - 1, -1, -1)]
-    pro = {w: 0 for w in weeks}
-    per = {w: 0 for w in weeks}
+    pro = dict.fromkeys(weeks, 0)
+    per = dict.fromkeys(weeks, 0)
     split = bool(stats.get("by_repo_week"))
     if split:
         for repo, wk in stats["by_repo_week"].items():
@@ -290,7 +303,7 @@ def habits(stats, profile, scope):
     tests = sum(h["tests"]["test"] for h in hs.values())
     code = sum(h["tests"]["code"] for h in hs.values())
     sizes = [x for h in hs.values() for x in h["sizes"] if x > 0]
-    types = {t: 0 for t in COMMIT_TYPES}
+    types = dict.fromkeys(COMMIT_TYPES, 0)
     days, slots, langs = {}, {}, {}
     cutoff = (today - timedelta(days=90)).isoformat()[:7]
     for h in hs.values():
@@ -349,8 +362,6 @@ def habits_section(stats, profile):
         ("🧩 Commit mix", mix),
         ("♻️ Lines deleted per 100 added", lambda h: f"{round(100 * h['refactor_ratio'])}"),
         ("📅 Active days, last 12 months", lambda h: f"{h['active_days_year']}"),
-        ("🔥 Longest streak", lambda h: f"{h['longest_streak']} days"),
-        ("🕒 Most active", lambda h: f"{h['busiest_day']}s, {h['peak_hours']}" if h["busiest_day"] else "–"),
         ("🗣️ Languages, last 90 days", lambda h: ", ".join(h["recent_langs"][:4]) or "–"),
     ]
     o = ["## 🛠️ Engineering habits", "",
@@ -532,7 +543,7 @@ def recent_activity(stats, profile, n):
         repo = g["repo"]
         if repo_scope(repo, profile) == "professional":
             org, meta = org_meta(repo.split("/")[0], profile)
-            where = f"💼 **{meta.get('display', org)}** · `{repo.split('/', 1)[1]}`"
+            where = f"💼 **{meta.get('display', org)}** · `{repo_name(repo, profile)}`"
             msg = ""  # industry commit messages are never published
         else:
             where = repo_link(stats, repo)
@@ -666,7 +677,7 @@ def readme(stats, profile):
         o.append("|---|---|--:|--:|--:|")
         for r in sorted(repos, key=lambda x: -stats["by_repo"][x]["commits"]):
             s = stats["by_repo"][r]
-            o.append(f"| `{r.split('/', 1)[1]}` | {discipline_text(stats, profile, r)} "
+            o.append(f"| `{repo_name(r, profile)}` | {discipline_text(stats, profile, r)} "
                      f"| {s['commits']:,} | +{s['additions']:,} | −{s['deletions']:,} |")
         o.append("")
 
@@ -730,15 +741,15 @@ def write_stats_md(stats, profile):
     for repo, s in sorted(stats["by_repo"].items(), key=lambda x: -x[1]["commits"]):
         kind = "💼 Industry" if repo_scope(repo, profile) == "professional" else "Personal"
         split = area_mix_text({a: lines(v) for a, v in stats.get("by_repo_area", {}).get(repo, {}).items()}, 4)
-        out.append(f"| {repo} | {kind} | {discipline_text(stats, profile, repo, emoji=False)} "
+        out.append(f"| {repo_full_name(repo, profile)} | {kind} | {discipline_text(stats, profile, repo, emoji=False)} "
                    f"| {split or '–'} | {s['commits']:,} | {s['additions']:,} | {s['deletions']:,} |")
 
     out.append("\n## Language detail by repository\n")
     for repo, langs in sorted(stats.get("by_repo_language", {}).items(),
                               key=lambda x: -sum(v["additions"] for v in x[1].values())):
-        out.append(f"\n<details><summary><strong>{repo}</strong></summary>\n")
-        out.append("| Language | + | - | Files touched |")
-        out.append("|---|--:|--:|--:|")
+        out.extend([f"\n<details><summary><strong>{repo_full_name(repo, profile)}</strong></summary>\n",
+                    "| Language | + | - | Files touched |",
+                    "|---|--:|--:|--:|"])
         for lang, s in sorted(langs.items(), key=lambda x: -x[1]["additions"]):
             out.append(f"| {lang} | {s['additions']:,} | {s['deletions']:,} | {s['files']:,} |")
         out.append("\n</details>")
@@ -752,7 +763,8 @@ def write_dashboard(stats, profile):
     for r, s in stats["by_repo"].items():
         owner = r.split("/")[0]
         org, meta = org_meta(owner, profile)
-        repos[r] = {
+        habit = stats.get("by_repo_habits", {}).get(r)
+        repos[repo_full_name(r, profile)] = {
             "scope": repo_scope(r, profile),
             "private": stats.get("repo_meta", {}).get(r, {}).get("private", False),
             "org": meta.get("display", org) if meta else owner,
@@ -761,19 +773,29 @@ def write_dashboard(stats, profile):
             "areas_added": {a: v.get("additions", 0) for a, v in stats.get("by_repo_area", {}).get(r, {}).items()},
             "areas_deleted": {a: v.get("deletions", 0) for a, v in stats.get("by_repo_area", {}).get(r, {}).items()},
             "weeks": stats.get("by_repo_week", {}).get(r, {}),
-            "languages": {l: lines(v) for l, v in stats.get("by_repo_language", {}).get(r, {}).items()},
-            "habits": stats.get("by_repo_habits", {}).get(r),
+            # Capped per file like the area split, so both charts add up to the same total.
+            "languages": ({l: sum(m.values()) for l, m in habit["lang_months"].items()} if habit else
+                          {l: lines(v) for l, v in stats.get("by_repo_language", {}).get(r, {}).items()}),
+            "habits": habit,
+            "unlisted": r in profile["table_hidden"],
             "focus": discipline_text(stats, profile, r, emoji=False),
             "tech": repo_tech(stats, profile, r),
         }
+    def is_public(r):
+        return stats.get("repo_meta", {}).get(r, {}).get("private") is False
+    showcase = [{**{k: p.get(k) for k in ("name", "what", "result", "tech", "link_text")},
+                 "url": f"https://github.com/{p['repo']}" if is_public(p.get("repo")) else None}
+                for p in profile["showcase"]]
     payload = {
         "generated_at": stats.get("generated_at"),
         "area_estimated": bool(stats.get("area_estimated")),
         "profile": {
             "name": profile.get("name", ""), "headline": " · ".join(x for x in (profile.get("headline"), profile.get("headline_note")) if x),
             "links": {k: v for k, v in profile["links"].items() if k.lower() != "dashboard"},
-            "orgs": {meta.get("display", org): {k: meta.get(k) for k in ("role", "summary", "url")}
+            "orgs": {meta.get("display", org): {k: meta.get(k) for k in ("role", "dates", "summary", "url")}
                      for org, meta in profile["professional_orgs"].items() if meta is not None},
+            "impact": profile["impact"], "showcase": showcase, "skills": profile["skills"],
+            "past_experience": profile["past_experience"],
         },
         "areas": {a: {"label": AREA_LABELS[a], "light": AREA_COLORS[a][0], "dark": AREA_COLORS[a][1]}
                   for a in AREAS},
