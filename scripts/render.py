@@ -123,7 +123,7 @@ def lines(s):
 def area_totals(stats, profile, scope, repos=None, metric="changed"):
     val = {"changed": lines, "added": lambda s: s.get("additions", 0),
            "deleted": lambda s: s.get("deletions", 0)}[metric]
-    out = {a: 0 for a in AREAS}
+    out = dict.fromkeys(AREAS, 0)
     for repo, areas in stats.get("by_repo_area", {}).items():
         if repos is not None and repo not in repos:
             continue
@@ -240,8 +240,8 @@ def weekly_by_scope(stats, profile, n_weeks=26):
     today = now_of(stats).date()
     monday = today - timedelta(days=today.weekday())
     weeks = [(monday - timedelta(weeks=i)).isoformat() for i in range(n_weeks - 1, -1, -1)]
-    pro = {w: 0 for w in weeks}
-    per = {w: 0 for w in weeks}
+    pro = dict.fromkeys(weeks, 0)
+    per = dict.fromkeys(weeks, 0)
     split = bool(stats.get("by_repo_week"))
     if split:
         for repo, wk in stats["by_repo_week"].items():
@@ -303,7 +303,7 @@ def habits(stats, profile, scope):
     tests = sum(h["tests"]["test"] for h in hs.values())
     code = sum(h["tests"]["code"] for h in hs.values())
     sizes = [x for h in hs.values() for x in h["sizes"] if x > 0]
-    types = {t: 0 for t in COMMIT_TYPES}
+    types = dict.fromkeys(COMMIT_TYPES, 0)
     days, slots, langs = {}, {}, {}
     cutoff = (today - timedelta(days=90)).isoformat()[:7]
     for h in hs.values():
@@ -747,9 +747,9 @@ def write_stats_md(stats, profile):
     out.append("\n## Language detail by repository\n")
     for repo, langs in sorted(stats.get("by_repo_language", {}).items(),
                               key=lambda x: -sum(v["additions"] for v in x[1].values())):
-        out.append(f"\n<details><summary><strong>{repo_full_name(repo, profile)}</strong></summary>\n")
-        out.append("| Language | + | - | Files touched |")
-        out.append("|---|--:|--:|--:|")
+        out.extend([f"\n<details><summary><strong>{repo_full_name(repo, profile)}</strong></summary>\n",
+                    "| Language | + | - | Files touched |",
+                    "|---|--:|--:|--:|"])
         for lang, s in sorted(langs.items(), key=lambda x: -x[1]["additions"]):
             out.append(f"| {lang} | {s['additions']:,} | {s['deletions']:,} | {s['files']:,} |")
         out.append("\n</details>")
