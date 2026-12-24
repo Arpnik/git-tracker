@@ -36,7 +36,8 @@ impact:
   - {value: "+3.9%", label: "Accuracy@5 on SQuAD from splitting text at those boundaries", where: Discourse-aware chunking, scope: personal, tab_only: true}
   - {value: "5 layers", label: "of checks between a plain-English question and the SQL that runs", where: NL2SQL guardrail engine, scope: personal, tab_only: true}
 
-# Project cards. `repo` is linked only if it's public.
+# Project cards. `repo` is linked as "View code" once the stats show it as public.
+# `links` ({text: url}) are always shown, so list only public pages there.
 showcase:
   - name: AirQuote
     what: Agents turn an air-freight RFP into a routed, priced quote, and people approve the key steps.
@@ -47,8 +48,7 @@ showcase:
     what: Multi-agent pipeline that writes, runs and debugs reentrancy exploits for smart contracts.
     result: True positive rate up from 61% to 83%
     tech: [LangGraph, Foundry, AST/CFG analysis]
-    repo: Aisha8665/rexploit-dataset
-    link_text: Dataset
+    links: {View code: "https://github.com/Arpnik/RExploit", Dataset: "https://github.com/Aisha8665/rexploit-dataset"}
   - name: Discourse-aware chunking for RAG
     what: Fine-tuned BERT to split text at discourse boundaries, tested against 3 chunking baselines.
     result: 94.7% weighted F1; +3.9% Accuracy@5 on SQuAD
@@ -58,7 +58,7 @@ showcase:
     what: Turns plain-English questions into safe SQL, with access rules enforced in code, not by the LLM.
     result: 5-layer pipeline with read-only and row-level checks
     tech: [Claude API, LangGraph, SQLGlot, SQLite]
-    repo: Arpnik/SafeNL2SQL
+    links: {View code: "https://github.com/Arpnik/SafeNL2SQL"}
 
 skills:
   Applied AI: [LLM agents, RAG, Prompt engineering, Agent evaluation & observability, LoRA fine-tuning, MCP]

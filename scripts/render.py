@@ -783,8 +783,9 @@ def write_dashboard(stats, profile):
         }
     def is_public(r):
         return stats.get("repo_meta", {}).get(r, {}).get("private") is False
-    showcase = [{**{k: p.get(k) for k in ("name", "what", "result", "tech", "link_text")},
-                 "url": f"https://github.com/{p['repo']}" if is_public(p.get("repo")) else None}
+    showcase = [{**{k: p.get(k) for k in ("name", "what", "result", "tech")},
+                 "links": {**({"View code": f"https://github.com/{p['repo']}"} if is_public(p.get("repo")) else {}),
+                           **(p.get("links") or {})}}
                 for p in profile["showcase"]]
     payload = {
         "generated_at": stats.get("generated_at"),
