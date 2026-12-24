@@ -146,6 +146,7 @@ def build(commits, profile, exclude=(), repo_meta=None, legacy=None):
     tz = ZoneInfo(profile.get("timezone") or "UTC")
     repo_areas = profile.get("repo_areas") or {}
     repo_paths = profile.get("repo_paths") or {}
+    skip_paths = {k.lower(): tuple(v) for k, v in (profile.get("skip_paths") or {}).items()}
     stats = _blank()
     repo_meta = repo_meta or {}
 
@@ -158,10 +159,12 @@ def build(commits, profile, exclude=(), repo_meta=None, legacy=None):
                     or repo_scope(repo, profile) == "professional")
         habit = {"tests": {"test": 0, "code": 0}, "types": {}, "sizes": [],
                  "days": {}, "slots": {}, "lang_months": {}}
+        skip = skip_paths.get(repo.lower(), ())
         for rec in records:
-            rows = classify_rows(rec["files"], repo_area, repo, repo_paths)
+            files = [f for f in rec["files"] if not f[0].startswith(skip)] if skip else rec["files"]
+            rows = classify_rows(files, repo_area, repo, repo_paths)
             ctype = commit_type_for(rec.get("message", ""), rows)
-            cats = [classify_file(p, CATEGORIES)[1] for p, _, _ in rec["files"]]
+            cats = [classify_file(p, CATEGORIES)[1] for p, _, _ in files]
 
             when = datetime.fromisoformat(rec["date"].replace("Z", "+00:00")).astimezone(tz)
             day = when.date().isoformat()

@@ -177,14 +177,18 @@ def repo_default_area(full_name, overrides=None):
 
 def repo_path_area(full_name, path, repo_paths=None, default=None):
     """Discipline for one file of a repo, from `repo_paths` in profile.yaml:
-    {folder prefix: area}, first match wins, "*" for everything else. Falls back
+    {folder prefix: area}, first match wins, "*.ext" for a file type, "*" for everything else. Falls back
     to `default` (the repo's discipline) when the repo has no rule."""
     rules = {k.lower(): v for k, v in (repo_paths or {}).items()}.get(full_name.lower())
     if not rules:
         return default
     p = path.lower()
     for prefix, area in rules.items():
-        if prefix != "*" and p.startswith(prefix.lower()):
+        if prefix.startswith("*."):
+            matched = p.endswith(prefix[1:].lower())
+        else:
+            matched = prefix != "*" and p.startswith(prefix.lower())
+        if matched:
             return area
     return rules.get("*", default)
 
@@ -196,7 +200,7 @@ def area_for(filename, language=None, repo_area=None):
     weak folder conventions -> language fallback.
     """
     path = filename.lower()
-    if any(p.search(path) for p in _NOISE_RE):
+    if repo_area == "other" or any(p.search(path) for p in _NOISE_RE):
         return "other"
     for area, patterns in _STRONG:
         if any(p.search(path) for p in patterns):

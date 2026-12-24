@@ -67,7 +67,7 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 | Arpnik/git-tracker | Personal | DevOps | DevOps 68% · Frontend 32% | 25 | 5,720 | 2,885 |
 | FrancescoBonzi/twin-transformer | Personal | AI / ML | AI / ML 100% | 24 | 344 | 226 |
 | Arpnik/rfp-response-automation | Personal | AI / ML · Backend · Frontend (web app) | Backend 57% · Frontend 30% · AI / ML 10% · DevOps 3% | 24 | 37,004 | 3,861 |
-| altconvey/acy-materials | 💼 Industry | Backend | Backend 79% · AI / ML 18% · DevOps 3% | 22 | 30,495 | 1,104 |
+| AltConvey: Automation data and DB config | 💼 Industry | Backend | Backend 79% · AI / ML 18% · DevOps 3% | 22 | 30,495 | 1,104 |
 | Arpnik/DISRPT-Segmenter | Personal | AI / ML | AI / ML 100% | 20 | 22,034 | 930 |
 | Arpnik/FedBN | Personal | AI / ML | AI / ML 100% | 20 | 2,259 | 843 |
 | Arpnik/COMP-6481-Assignment-2 | Personal | Backend | Backend 100% | 16 | 1,531 | 244 |
@@ -79,7 +79,7 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 | Arpnik/COMP-6481-Assignment-3 | Personal | Backend | Backend 100% | 9 | 614 | 53 |
 | Arpnik/ProgramSynth | Personal | AI / ML | AI / ML 100% · DevOps 0% | 8 | 19,122 | 376 |
 | Aisha8665/rexploit-dataset | Personal | Backend | Backend 100% | 4 | 5,226 | 4,942 |
-| GetKnowbie/knowbie-cms | 💼 Industry | AI / ML | AI / ML 100% | 3 | 5,069 | 426 |
+| Knowbie: Strapi CMS | 💼 Industry | Backend | AI / ML 100% | 3 | 5,069 | 426 |
 | Arpnik/test-jest | Personal | Frontend | Frontend 58% · DevOps 42% | 3 | 5,947 | 0 |
 | toyosi12/fs-agent | Personal | AI / ML | AI / ML 100% | 3 | 153 | 18 |
 | Arpnik/tech-salary-analysis | Personal | Docs & data | – | 2 | 366 | 0 |
@@ -162,7 +162,7 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 
 </details>
 
-<details><summary><strong>altconvey/acy-materials</strong></summary>
+<details><summary><strong>AltConvey: Automation data and DB config</strong></summary>
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
@@ -402,7 +402,7 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 
 </details>
 
-<details><summary><strong>GetKnowbie/knowbie-cms</strong></summary>
+<details><summary><strong>Knowbie: Strapi CMS</strong></summary>
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
