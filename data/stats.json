@@ -1,8 +1,8 @@
 {
  "totals": {
-  "commits": 1055,
-  "additions": 606512,
-  "deletions": 103422
+  "commits": 1090,
+  "additions": 609760,
+  "deletions": 104079
  },
  "by_repo": {
   "GetKnowbie/Operators": {
@@ -120,6 +120,11 @@
    "additions": 5226,
    "deletions": 4942
   },
+  "Arpnik/RExploit": {
+   "commits": 35,
+   "additions": 3248,
+   "deletions": 657
+  },
   "Arpnik/neetcode-submissions": {
    "commits": 48,
    "additions": 3783,
@@ -150,6 +155,11 @@
    "additions": 12565,
    "deletions": 1349
   },
+  "Arpnik/rfp-response-automation": {
+   "commits": 24,
+   "additions": 37004,
+   "deletions": 3861
+  },
   "altconvey/acy-ui": {
    "commits": 48,
    "additions": 25127,
@@ -174,11 +184,6 @@
    "commits": 129,
    "additions": 37985,
    "deletions": 16192
-  },
-  "Arpnik/rfp-response-automation": {
-   "commits": 24,
-   "additions": 37004,
-   "deletions": 3861
   }
  },
  "by_language": {
@@ -188,9 +193,9 @@
    "files": 835
   },
   "JSON": {
-   "additions": 115140,
+   "additions": 115144,
    "deletions": 22979,
-   "files": 235
+   "files": 236
   },
   "Production": {
    "additions": 1,
@@ -213,9 +218,9 @@
    "files": 10
   },
   "Markdown": {
-   "additions": 13830,
-   "deletions": 7073,
-   "files": 236
+   "additions": 14238,
+   "deletions": 7160,
+   "files": 242
   },
   "Lock": {
    "additions": 18062,
@@ -225,12 +230,12 @@
   "Image": {
    "additions": 169,
    "deletions": 26,
-   "files": 64
+   "files": 66
   },
   "Config": {
-   "additions": 2976,
+   "additions": 3185,
    "deletions": 239,
-   "files": 52
+   "files": 55
   },
   "TypeScript": {
    "additions": 7900,
@@ -253,9 +258,9 @@
    "files": 2
   },
   "Other": {
-   "additions": 783,
+   "additions": 788,
    "deletions": 183,
-   "files": 209
+   "files": 210
   },
   "Iml": {
    "additions": 0,
@@ -272,25 +277,35 @@
    "deletions": 0,
    "files": 1
   },
-  "YAML": {
-   "additions": 1432,
-   "deletions": 315,
-   "files": 107
+  "Pbxproj": {
+   "additions": 100,
+   "deletions": 86,
+   "files": 15
   },
   "Dart": {
    "additions": 5254,
    "deletions": 3301,
    "files": 161
   },
-  "Pbxproj": {
-   "additions": 100,
-   "deletions": 86,
-   "files": 15
+  "YAML": {
+   "additions": 1455,
+   "deletions": 317,
+   "files": 110
   },
   "Gradle": {
    "additions": 28,
    "deletions": 14,
    "files": 5
+  },
+  "Kotlin": {
+   "additions": 172,
+   "deletions": 1,
+   "files": 4
+  },
+  "Swift": {
+   "additions": 93,
+   "deletions": 0,
+   "files": 3
   },
   "Entitlements": {
    "additions": 2,
@@ -312,11 +327,6 @@
    "deletions": 1,
    "files": 3
   },
-  "Swift": {
-   "additions": 93,
-   "deletions": 0,
-   "files": 3
-  },
   "Xcscheme": {
    "additions": 2,
    "deletions": 0,
@@ -328,9 +338,9 @@
    "files": 20
   },
   "Python": {
-   "additions": 73738,
-   "deletions": 14466,
-   "files": 1334
+   "additions": 76165,
+   "deletions": 14997,
+   "files": 1396
   },
   "Dev": {
    "additions": 0,
@@ -403,9 +413,9 @@
    "files": 3
   },
   "TOML": {
-   "additions": 298,
-   "deletions": 14,
-   "files": 18
+   "additions": 376,
+   "deletions": 21,
+   "files": 23
   },
   "Text": {
    "additions": 31244,
@@ -415,7 +425,7 @@
   "PDF": {
    "additions": 0,
    "deletions": 0,
-   "files": 5
+   "files": 6
   },
   "Safetensors": {
    "additions": 0,
@@ -432,15 +442,30 @@
    "deletions": 4852,
    "files": 30
   },
+  "Docker": {
+   "additions": 279,
+   "deletions": 116,
+   "files": 19
+  },
   "Db": {
    "additions": 0,
    "deletions": 0,
    "files": 4
   },
-  "Docker": {
-   "additions": 185,
-   "deletions": 86,
-   "files": 15
+  "Example": {
+   "additions": 120,
+   "deletions": 19,
+   "files": 14
+  },
+  "Xlsx": {
+   "additions": 0,
+   "deletions": 0,
+   "files": 3
+  },
+  "Docx": {
+   "additions": 0,
+   "deletions": 0,
+   "files": 57
   },
   "SCSS": {
    "additions": 801,
@@ -457,34 +482,14 @@
    "deletions": 726,
    "files": 106
   },
-  "Docx": {
-   "additions": 0,
-   "deletions": 0,
-   "files": 57
-  },
   "Base": {
    "additions": 44,
    "deletions": 0,
    "files": 3
   },
-  "Example": {
-   "additions": 120,
-   "deletions": 19,
-   "files": 14
-  },
   "PowerShell": {
    "additions": 44,
    "deletions": 44,
-   "files": 3
-  },
-  "Kotlin": {
-   "additions": 172,
-   "deletions": 1,
-   "files": 4
-  },
-  "Xlsx": {
-   "additions": 0,
-   "deletions": 0,
    "files": 3
   }
  },
@@ -495,42 +500,52 @@
    "files": 1060
   },
   "other": {
-   "additions": 164401,
-   "deletions": 39507,
-   "files": 965
+   "additions": 164697,
+   "deletions": 39514,
+   "files": 976
   },
   "docs": {
-   "additions": 13338,
-   "deletions": 6757,
-   "files": 228
+   "additions": 13746,
+   "deletions": 6844,
+   "files": 234
   },
   "ui_design": {
    "additions": 2678,
    "deletions": 785,
-   "files": 108
+   "files": 110
   },
   "infra": {
-   "additions": 6489,
-   "deletions": 1499,
-   "files": 312
+   "additions": 6606,
+   "deletions": 1531,
+   "files": 319
   },
   "backend": {
-   "additions": 102220,
-   "deletions": 21735,
-   "files": 1906
-  },
-  "data_ml": {
-   "additions": 249910,
-   "deletions": 5480,
-   "files": 33
+   "additions": 104647,
+   "deletions": 22266,
+   "files": 1968
   },
   "tests": {
    "additions": 2292,
    "deletions": 265,
    "files": 145
+  },
+  "data_ml": {
+   "additions": 249910,
+   "deletions": 5480,
+   "files": 33
   }
  },
  "by_week": {
+  "2026-12-21": {
+   "commits": 6,
+   "additions": 119,
+   "deletions": 60
+  },
+  "2026-12-07": {
+   "commits": 11,
+   "additions": 3924,
+   "deletions": 1474
+  },
   "2026-11-23": {
    "commits": 28,
    "additions": 11110,
@@ -706,6 +721,16 @@
    "additions": 6289,
    "deletions": 298
   },
+  "2026-11-30": {
+   "commits": 24,
+   "additions": 36085,
+   "deletions": 2923
+  },
+  "2026-11-09": {
+   "commits": 8,
+   "additions": 2515,
+   "deletions": 1487
+  },
   "2026-10-19": {
    "commits": 17,
    "additions": 3185,
@@ -725,6 +750,16 @@
    "commits": 6,
    "additions": 235,
    "deletions": 75
+  },
+  "2026-11-16": {
+   "commits": 22,
+   "additions": 12528,
+   "deletions": 5619
+  },
+  "2026-11-02": {
+   "commits": 10,
+   "additions": 6715,
+   "deletions": 1360
   },
   "2026-07-20": {
    "commits": 13,
@@ -862,9 +897,19 @@
    "deletions": 142
   },
   "2026-04-20": {
-   "commits": 18,
-   "additions": 5678,
-   "deletions": 4944
+   "commits": 27,
+   "additions": 5728,
+   "deletions": 4951
+  },
+  "2026-04-06": {
+   "commits": 5,
+   "additions": 601,
+   "deletions": 130
+  },
+  "2026-03-30": {
+   "commits": 25,
+   "additions": 4721,
+   "deletions": 571
   },
   "2026-05-11": {
    "commits": 25,
@@ -876,20 +921,10 @@
    "additions": 5039,
    "deletions": 577
   },
-  "2026-03-30": {
-   "commits": 2,
-   "additions": 1983,
-   "deletions": 0
-  },
   "2026-08-31": {
    "commits": 39,
    "additions": 12676,
    "deletions": 15324
-  },
-  "2026-11-16": {
-   "commits": 22,
-   "additions": 12528,
-   "deletions": 5619
   },
   "2026-07-06": {
    "commits": 11,
@@ -936,11 +971,6 @@
    "additions": 1347,
    "deletions": 320
   },
-  "2026-04-06": {
-   "commits": 2,
-   "additions": 141,
-   "deletions": 51
-  },
   "2026-03-23": {
    "commits": 1,
    "additions": 23,
@@ -961,45 +991,20 @@
    "additions": 257,
    "deletions": 141
   },
-  "2026-03-02": {
-   "commits": 1,
-   "additions": 4,
-   "deletions": 2
-  },
-  "2026-11-09": {
-   "commits": 8,
-   "additions": 2515,
-   "deletions": 1487
-  },
-  "2026-11-02": {
-   "commits": 10,
-   "additions": 6715,
-   "deletions": 1360
-  },
-  "2026-09-14": {
-   "commits": 5,
-   "additions": 125,
-   "deletions": 155
-  },
-  "2026-11-30": {
-   "commits": 24,
-   "additions": 36085,
-   "deletions": 2923
-  },
-  "2026-12-07": {
-   "commits": 11,
-   "additions": 3924,
-   "deletions": 1474
-  },
   "2026-12-14": {
    "commits": 1,
    "additions": 744,
    "deletions": 42
   },
-  "2026-12-21": {
-   "commits": 6,
-   "additions": 119,
-   "deletions": 60
+  "2026-03-02": {
+   "commits": 1,
+   "additions": 4,
+   "deletions": 2
+  },
+  "2026-09-14": {
+   "commits": 5,
+   "additions": 125,
+   "deletions": 155
   }
  },
  "by_repo_language": {
@@ -1051,6 +1056,11 @@
    }
   },
   "GetKnowbie/AdminV2": {
+   "Dotenv": {
+    "additions": 2,
+    "deletions": 1,
+    "files": 2
+   },
    "Config": {
     "additions": 17,
     "deletions": 13,
@@ -1070,11 +1080,6 @@
     "additions": 236,
     "deletions": 152,
     "files": 19
-   },
-   "Dotenv": {
-    "additions": 2,
-    "deletions": 1,
-    "files": 2
    },
    "Lock": {
     "additions": 13858,
@@ -1103,15 +1108,15 @@
     "deletions": 2172,
     "files": 171
    },
-   "P12": {
-    "additions": 0,
-    "deletions": 0,
-    "files": 2
-   },
    "Dotenv": {
     "additions": 20,
     "deletions": 9,
     "files": 7
+   },
+   "P12": {
+    "additions": 0,
+    "deletions": 0,
+    "files": 2
    },
    "JSON": {
     "additions": 8486,
@@ -1155,19 +1160,34 @@
    }
   },
   "GetKnowbie/end-user": {
-   "YAML": {
-    "additions": 62,
-    "deletions": 54,
-    "files": 28
+   "Pbxproj": {
+    "additions": 100,
+    "deletions": 86,
+    "files": 15
    },
    "Dart": {
     "additions": 5254,
     "deletions": 3301,
     "files": 161
    },
-   "Other": {
-    "additions": 7,
-    "deletions": 2,
+   "YAML": {
+    "additions": 62,
+    "deletions": 54,
+    "files": 28
+   },
+   "Gradle": {
+    "additions": 28,
+    "deletions": 14,
+    "files": 5
+   },
+   "Kotlin": {
+    "additions": 172,
+    "deletions": 1,
+    "files": 4
+   },
+   "Swift": {
+    "additions": 93,
+    "deletions": 0,
     "files": 3
    },
    "Lock": {
@@ -1175,20 +1195,15 @@
     "deletions": 967,
     "files": 17
    },
-   "Pbxproj": {
-    "additions": 100,
-    "deletions": 86,
-    "files": 15
+   "Other": {
+    "additions": 7,
+    "deletions": 2,
+    "files": 3
    },
    "Dotenv": {
     "additions": 24,
     "deletions": 25,
     "files": 8
-   },
-   "Gradle": {
-    "additions": 28,
-    "deletions": 14,
-    "files": 5
    },
    "Entitlements": {
     "additions": 2,
@@ -1215,11 +1230,6 @@
     "deletions": 0,
     "files": 15
    },
-   "Swift": {
-    "additions": 93,
-    "deletions": 0,
-    "files": 3
-   },
    "Config": {
     "additions": 4,
     "deletions": 0,
@@ -1229,11 +1239,6 @@
     "additions": 2,
     "deletions": 0,
     "files": 2
-   },
-   "Kotlin": {
-    "additions": 172,
-    "deletions": 1,
-    "files": 4
    }
   },
   "Arpnik/tech-salary-analysis": {
@@ -1734,6 +1739,58 @@
     "files": 11
    }
   },
+  "Arpnik/RExploit": {
+   "Markdown": {
+    "additions": 408,
+    "deletions": 87,
+    "files": 6
+   },
+   "Image": {
+    "additions": 0,
+    "deletions": 0,
+    "files": 2
+   },
+   "PDF": {
+    "additions": 0,
+    "deletions": 0,
+    "files": 1
+   },
+   "Docker": {
+    "additions": 94,
+    "deletions": 30,
+    "files": 4
+   },
+   "Config": {
+    "additions": 209,
+    "deletions": 0,
+    "files": 3
+   },
+   "Python": {
+    "additions": 2427,
+    "deletions": 531,
+    "files": 62
+   },
+   "JSON": {
+    "additions": 4,
+    "deletions": 0,
+    "files": 1
+   },
+   "YAML": {
+    "additions": 23,
+    "deletions": 2,
+    "files": 3
+   },
+   "TOML": {
+    "additions": 78,
+    "deletions": 7,
+    "files": 5
+   },
+   "Other": {
+    "additions": 5,
+    "deletions": 0,
+    "files": 1
+   }
+  },
   "Arpnik/neetcode-submissions": {
    "Java": {
     "additions": 3711,
@@ -1836,6 +1893,21 @@
     "deletions": 394,
     "files": 29
    },
+   "YAML": {
+    "additions": 323,
+    "deletions": 41,
+    "files": 16
+   },
+   "HTML": {
+    "additions": 1548,
+    "deletions": 376,
+    "files": 20
+   },
+   "Python": {
+    "additions": 2751,
+    "deletions": 828,
+    "files": 30
+   },
    "Image": {
     "additions": 147,
     "deletions": 26,
@@ -1845,21 +1917,6 @@
     "additions": 30,
     "deletions": 1220,
     "files": 3
-   },
-   "HTML": {
-    "additions": 1548,
-    "deletions": 376,
-    "files": 20
-   },
-   "YAML": {
-    "additions": 323,
-    "deletions": 41,
-    "files": 16
-   },
-   "Python": {
-    "additions": 2751,
-    "deletions": 828,
-    "files": 30
    },
    "Config": {
     "additions": 224,
@@ -1931,21 +1988,133 @@
     "files": 2
    }
   },
+  "Arpnik/rfp-response-automation": {
+   "Python": {
+    "additions": 17562,
+    "deletions": 1900,
+    "files": 411
+   },
+   "TypeScript": {
+    "additions": 7655,
+    "deletions": 465,
+    "files": 116
+   },
+   "Markdown": {
+    "additions": 2949,
+    "deletions": 1393,
+    "files": 25
+   },
+   "Text": {
+    "additions": 715,
+    "deletions": 44,
+    "files": 57
+   },
+   "Example": {
+    "additions": 64,
+    "deletions": 10,
+    "files": 5
+   },
+   "TOML": {
+    "additions": 136,
+    "deletions": 5,
+    "files": 9
+   },
+   "PDF": {
+    "additions": 0,
+    "deletions": 0,
+    "files": 3
+   },
+   "Conf": {
+    "additions": 20,
+    "deletions": 2,
+    "files": 3
+   },
+   "JSON": {
+    "additions": 4546,
+    "deletions": 4,
+    "files": 10
+   },
+   "CSS": {
+    "additions": 77,
+    "deletions": 0,
+    "files": 2
+   },
+   "Lock": {
+    "additions": 2701,
+    "deletions": 7,
+    "files": 5
+   },
+   "Config": {
+    "additions": 239,
+    "deletions": 1,
+    "files": 5
+   },
+   "CSV": {
+    "additions": 12,
+    "deletions": 0,
+    "files": 2
+   },
+   "Xlsx": {
+    "additions": 0,
+    "deletions": 0,
+    "files": 3
+   },
+   "Docx": {
+    "additions": 0,
+    "deletions": 0,
+    "files": 2
+   },
+   "Other": {
+    "additions": 29,
+    "deletions": 0,
+    "files": 5
+   },
+   "Docker": {
+    "additions": 43,
+    "deletions": 6,
+    "files": 6
+   },
+   "YAML": {
+    "additions": 179,
+    "deletions": 17,
+    "files": 7
+   },
+   "Shell": {
+    "additions": 40,
+    "deletions": 6,
+    "files": 3
+   },
+   "HTML": {
+    "additions": 16,
+    "deletions": 1,
+    "files": 2
+   },
+   "Image": {
+    "additions": 0,
+    "deletions": 0,
+    "files": 2
+   },
+   "JavaScript": {
+    "additions": 21,
+    "deletions": 0,
+    "files": 1
+   }
+  },
   "altconvey/acy-ui": {
    "JavaScript": {
     "additions": 19131,
     "deletions": 4627,
     "files": 304
    },
-   "Markdown": {
-    "additions": 247,
-    "deletions": 0,
-    "files": 1
-   },
    "JSON": {
     "additions": 4948,
     "deletions": 7867,
     "files": 10
+   },
+   "Markdown": {
+    "additions": 247,
+    "deletions": 0,
+    "files": 1
    },
    "SCSS": {
     "additions": 801,
@@ -1954,21 +2123,6 @@
    }
   },
   "altconvey/acy-rest": {
-   "Java": {
-    "additions": 18645,
-    "deletions": 4250,
-    "files": 253
-   },
-   "Config": {
-    "additions": 10,
-    "deletions": 1,
-    "files": 3
-   },
-   "YAML": {
-    "additions": 83,
-    "deletions": 51,
-    "files": 8
-   },
    "XML": {
     "additions": 46,
     "deletions": 44,
@@ -1979,14 +2133,29 @@
     "deletions": 31,
     "files": 4
    },
+   "Java": {
+    "additions": 18645,
+    "deletions": 4250,
+    "files": 253
+   },
+   "Shell": {
+    "additions": 192,
+    "deletions": 146,
+    "files": 3
+   },
+   "YAML": {
+    "additions": 83,
+    "deletions": 51,
+    "files": 8
+   },
    "Markdown": {
     "additions": 104,
     "deletions": 12,
     "files": 4
    },
-   "Shell": {
-    "additions": 192,
-    "deletions": 146,
+   "Config": {
+    "additions": 10,
+    "deletions": 1,
     "files": 3
    },
    "Properties": {
@@ -2115,158 +2284,46 @@
     "deletions": 0,
     "files": 1
    }
-  },
-  "Arpnik/rfp-response-automation": {
-   "YAML": {
-    "additions": 179,
-    "deletions": 17,
-    "files": 7
-   },
-   "TypeScript": {
-    "additions": 7655,
-    "deletions": 465,
-    "files": 116
-   },
-   "Shell": {
-    "additions": 40,
-    "deletions": 6,
-    "files": 3
-   },
-   "Markdown": {
-    "additions": 2949,
-    "deletions": 1393,
-    "files": 25
-   },
-   "Python": {
-    "additions": 17562,
-    "deletions": 1900,
-    "files": 411
-   },
-   "Example": {
-    "additions": 64,
-    "deletions": 10,
-    "files": 5
-   },
-   "TOML": {
-    "additions": 136,
-    "deletions": 5,
-    "files": 9
-   },
-   "HTML": {
-    "additions": 16,
-    "deletions": 1,
-    "files": 2
-   },
-   "JSON": {
-    "additions": 4546,
-    "deletions": 4,
-    "files": 10
-   },
-   "Image": {
-    "additions": 0,
-    "deletions": 0,
-    "files": 2
-   },
-   "Lock": {
-    "additions": 2701,
-    "deletions": 7,
-    "files": 5
-   },
-   "Config": {
-    "additions": 239,
-    "deletions": 1,
-    "files": 5
-   },
-   "Other": {
-    "additions": 29,
-    "deletions": 0,
-    "files": 5
-   },
-   "Docker": {
-    "additions": 43,
-    "deletions": 6,
-    "files": 6
-   },
-   "JavaScript": {
-    "additions": 21,
-    "deletions": 0,
-    "files": 1
-   },
-   "Conf": {
-    "additions": 20,
-    "deletions": 2,
-    "files": 3
-   },
-   "CSS": {
-    "additions": 77,
-    "deletions": 0,
-    "files": 2
-   },
-   "Text": {
-    "additions": 715,
-    "deletions": 44,
-    "files": 57
-   },
-   "Xlsx": {
-    "additions": 0,
-    "deletions": 0,
-    "files": 3
-   },
-   "CSV": {
-    "additions": 12,
-    "deletions": 0,
-    "files": 2
-   },
-   "Docx": {
-    "additions": 0,
-    "deletions": 0,
-    "files": 2
-   },
-   "PDF": {
-    "additions": 0,
-    "deletions": 0,
-    "files": 3
-   }
   }
  },
  "by_area": {
-  "backend": {
-   "additions": 67223,
-   "deletions": 18588,
-   "files": 1612
-  },
   "frontend": {
    "additions": 42683,
    "deletions": 15035,
    "files": 962
   },
+  "backend": {
+   "additions": 47445,
+   "deletions": 16396,
+   "files": 1353
+  },
   "other": {
-   "additions": 32758,
-   "deletions": 15625,
-   "files": 917
+   "additions": 44558,
+   "deletions": 16753,
+   "files": 987
   },
   "devops": {
-   "additions": 10365,
-   "deletions": 2094,
-   "files": 318
+   "additions": 9912,
+   "deletions": 2087,
+   "files": 311
   },
   "ai": {
-   "additions": 77503,
-   "deletions": 12903,
-   "files": 948
+   "additions": 89182,
+   "deletions": 14631,
+   "files": 1232
   }
  },
  "by_repo_area": {
   "GetKnowbie/Operators": {
-   "backend": {
-    "additions": 2343,
-    "deletions": 1078,
-    "files": 107
-   },
    "frontend": {
     "additions": 5820,
     "deletions": 5161,
     "files": 179
+   },
+   "backend": {
+    "additions": 2343,
+    "deletions": 1078,
+    "files": 107
    },
    "other": {
     "additions": 1999,
@@ -2275,15 +2332,15 @@
    }
   },
   "GetKnowbie/AdminV2": {
-   "backend": {
-    "additions": 344,
-    "deletions": 200,
-    "files": 22
-   },
    "frontend": {
     "additions": 1031,
     "deletions": 421,
     "files": 40
+   },
+   "backend": {
+    "additions": 344,
+    "deletions": 200,
+    "files": 22
    },
    "other": {
     "additions": 972,
@@ -2563,6 +2620,23 @@
     "files": 1
    }
   },
+  "Arpnik/RExploit": {
+   "other": {
+    "additions": 408,
+    "deletions": 87,
+    "files": 9
+   },
+   "devops": {
+    "additions": 122,
+    "deletions": 32,
+    "files": 8
+   },
+   "ai": {
+    "additions": 2718,
+    "deletions": 538,
+    "files": 71
+   }
+  },
   "Arpnik/neetcode-submissions": {
    "backend": {
     "additions": 3628,
@@ -2625,15 +2699,15 @@
     "deletions": 1241,
     "files": 46
    },
-   "frontend": {
-    "additions": 1548,
-    "deletions": 376,
-    "files": 20
-   },
    "devops": {
     "additions": 3295,
     "deletions": 868,
     "files": 47
+   },
+   "frontend": {
+    "additions": 1548,
+    "deletions": 376,
+    "files": 20
    }
   },
   "Arpnik/web-crawler": {
@@ -2665,6 +2739,33 @@
     "files": 6
    }
   },
+  "Arpnik/rfp-response-automation": {
+   "backend": {
+    "additions": 4235,
+    "deletions": 269,
+    "files": 148
+   },
+   "frontend": {
+    "additions": 7871,
+    "deletions": 466,
+    "files": 130
+   },
+   "other": {
+    "additions": 6530,
+    "deletions": 1152,
+    "files": 108
+   },
+   "ai": {
+    "additions": 13757,
+    "deletions": 1637,
+    "files": 278
+   },
+   "devops": {
+    "additions": 251,
+    "deletions": 31,
+    "files": 20
+   }
+  },
   "altconvey/acy-ui": {
    "frontend": {
     "additions": 19867,
@@ -2683,14 +2784,14 @@
     "deletions": 4220,
     "files": 264
    },
-   "devops": {
-    "additions": 269,
-    "deletions": 197,
-    "files": 6
-   },
    "other": {
     "additions": 137,
     "deletions": 42,
+    "files": 6
+   },
+   "devops": {
+    "additions": 269,
+    "deletions": 197,
     "files": 6
    },
    "ai": {
@@ -2712,25 +2813,20 @@
    }
   },
   "altconvey/acy-materials": {
-   "backend": {
-    "additions": 9638,
-    "deletions": 1045,
-    "files": 69
-   },
-   "ai": {
-    "additions": 2416,
-    "deletions": 3,
-    "files": 5
+   "other": {
+    "additions": 11788,
+    "deletions": 1046,
+    "files": 73
    },
    "devops": {
     "additions": 283,
     "deletions": 56,
     "files": 12
    },
-   "other": {
-    "additions": 2,
-    "deletions": 0,
-    "files": 1
+   "backend": {
+    "additions": 268,
+    "deletions": 2,
+    "files": 2
    }
   },
   "altconvey/acy-ai-contract": {
@@ -2754,37 +2850,12 @@
     "deletions": 0,
     "files": 2
    }
-  },
-  "Arpnik/rfp-response-automation": {
-   "devops": {
-    "additions": 826,
-    "deletions": 70,
-    "files": 35
-   },
-   "frontend": {
-    "additions": 7871,
-    "deletions": 466,
-    "files": 130
-   },
-   "other": {
-    "additions": 6924,
-    "deletions": 1157,
-    "files": 119
-   },
-   "backend": {
-    "additions": 14643,
-    "deletions": 1418,
-    "files": 340
-   },
-   "ai": {
-    "additions": 2380,
-    "deletions": 444,
-    "files": 60
-   }
   }
  },
  "by_repo_week": {
   "GetKnowbie/Operators": {
+   "2026-12-21": 2,
+   "2026-12-07": 1,
    "2026-11-23": 1,
    "2026-09-28": 3,
    "2026-09-07": 6,
@@ -2815,19 +2886,21 @@
    "2025-06-23": 1,
    "2025-06-09": 4,
    "2025-06-02": 7,
-   "2025-05-26": 2,
-   "2026-12-21": 2,
-   "2026-12-07": 1
+   "2025-05-26": 2
   },
   "GetKnowbie/AdminV2": {
+   "2026-11-23": 1,
    "2026-04-27": 3,
    "2025-12-15": 6,
    "2025-10-13": 3,
    "2025-10-06": 2,
-   "2025-05-19": 10,
-   "2026-11-23": 1
+   "2025-05-19": 10
   },
   "GetKnowbie/knowbie-back": {
+   "2026-12-21": 2,
+   "2026-11-30": 1,
+   "2026-11-23": 1,
+   "2026-11-09": 1,
    "2026-10-19": 5,
    "2026-02-09": 4,
    "2026-02-02": 1,
@@ -2846,13 +2919,14 @@
    "2025-07-07": 4,
    "2025-06-09": 2,
    "2025-05-26": 2,
-   "2025-05-19": 7,
-   "2026-11-23": 1,
-   "2026-11-09": 1,
-   "2026-11-30": 1,
-   "2026-12-21": 2
+   "2025-05-19": 7
   },
   "GetKnowbie/end-user": {
+   "2026-12-21": 2,
+   "2026-11-23": 10,
+   "2026-11-16": 6,
+   "2026-11-09": 1,
+   "2026-11-02": 2,
    "2026-10-19": 5,
    "2026-09-07": 2,
    "2026-07-20": 2,
@@ -2876,12 +2950,7 @@
    "2025-07-14": 1,
    "2025-07-07": 2,
    "2025-06-30": 2,
-   "2025-06-23": 1,
-   "2026-11-23": 10,
-   "2026-11-16": 6,
-   "2026-11-09": 1,
-   "2026-11-02": 2,
-   "2026-12-21": 2
+   "2025-06-23": 1
   },
   "Arpnik/tech-salary-analysis": {
    "2024-05-06": 2
@@ -2967,6 +3036,11 @@
   "Aisha8665/rexploit-dataset": {
    "2026-04-20": 4
   },
+  "Arpnik/RExploit": {
+   "2026-04-20": 9,
+   "2026-04-06": 3,
+   "2026-03-30": 23
+  },
   "Arpnik/neetcode-submissions": {
    "2026-05-18": 1,
    "2026-05-11": 17,
@@ -2986,11 +3060,11 @@
    "2026-05-11": 7
   },
   "Arpnik/git-tracker": {
+   "2026-12-07": 1,
    "2026-11-23": 11,
    "2026-11-16": 1,
    "2026-07-20": 9,
-   "2026-07-06": 3,
-   "2026-12-07": 1
+   "2026-07-06": 3
   },
   "Arpnik/web-crawler": {
    "2026-08-31": 1,
@@ -3001,7 +3075,13 @@
    "2026-10-12": 2,
    "2026-10-05": 11
   },
+  "Arpnik/rfp-response-automation": {
+   "2026-12-07": 6,
+   "2026-11-30": 18
+  },
   "altconvey/acy-ui": {
+   "2026-12-07": 2,
+   "2026-11-30": 2,
    "2026-11-23": 1,
    "2026-11-16": 2,
    "2026-10-26": 3,
@@ -3023,11 +3103,11 @@
    "2026-02-23": 1,
    "2026-02-16": 4,
    "2026-02-02": 1,
-   "2026-01-26": 1,
-   "2026-11-30": 2,
-   "2026-12-07": 2
+   "2026-01-26": 1
   },
   "altconvey/acy-rest": {
+   "2026-12-07": 1,
+   "2026-11-30": 2,
    "2026-11-23": 1,
    "2026-11-16": 2,
    "2026-10-26": 4,
@@ -3050,9 +3130,7 @@
    "2026-04-06": 1,
    "2026-02-16": 1,
    "2026-02-02": 1,
-   "2026-01-26": 1,
-   "2026-11-30": 2,
-   "2026-12-07": 1
+   "2026-01-26": 1
   },
   "altconvey/acy-ai": {
    "2026-07-27": 8,
@@ -3062,6 +3140,8 @@
    "2026-01-05": 8
   },
   "altconvey/acy-materials": {
+   "2026-12-14": 1,
+   "2026-11-30": 1,
    "2026-11-23": 2,
    "2026-11-16": 2,
    "2026-10-26": 2,
@@ -3076,9 +3156,7 @@
    "2026-05-04": 2,
    "2026-03-02": 1,
    "2026-01-26": 1,
-   "2026-01-19": 1,
-   "2026-11-30": 1,
-   "2026-12-14": 1
+   "2026-01-19": 1
   },
   "altconvey/acy-ai-contract": {
    "2026-11-16": 9,
@@ -3092,10 +3170,6 @@
    "2026-09-07": 20,
    "2026-08-31": 33,
    "2026-08-24": 24
-  },
-  "Arpnik/rfp-response-automation": {
-   "2026-11-30": 18,
-   "2026-12-07": 6
   }
  },
  "by_repo_habits": {
@@ -3105,13 +3179,16 @@
     "code": 14368
    },
    "types": {
-    "chore": 11,
     "feature": 77,
+    "refactor": 1,
+    "chore": 11,
     "fix": 28,
-    "test": 3,
-    "refactor": 1
+    "test": 3
    },
    "sizes": [
+    19,
+    112,
+    41,
     283,
     2,
     4,
@@ -3228,12 +3305,11 @@
     4,
     4,
     60,
-    594,
-    19,
-    112,
-    41
+    594
    ],
    "days": {
+    "2026-12-21": 2,
+    "2026-12-11": 1,
     "2026-11-24": 1,
     "2026-10-03": 3,
     "2026-09-13": 2,
@@ -3289,11 +3365,12 @@
     "2025-06-04": 2,
     "2025-06-03": 3,
     "2025-06-02": 1,
-    "2025-05-28": 2,
-    "2026-12-21": 2,
-    "2026-12-11": 1
+    "2025-05-28": 2
    },
    "slots": {
+    "0-15": 3,
+    "0-14": 2,
+    "4-15": 1,
     "1-12": 3,
     "5-12": 2,
     "5-11": 1,
@@ -3320,8 +3397,6 @@
     "2-11": 3,
     "1-17": 3,
     "1-11": 5,
-    "0-15": 3,
-    "0-14": 2,
     "0-13": 2,
     "0-11": 3,
     "0-8": 1,
@@ -3346,11 +3421,11 @@
     "3-12": 2,
     "4-10": 1,
     "2-15": 1,
-    "1-10": 1,
-    "4-15": 1
+    "1-10": 1
    },
    "lang_months": {
     "JavaScript": {
+     "2026-12": 172,
      "2026-11": 283,
      "2026-10": 139,
      "2026-09": 2251,
@@ -3364,8 +3439,7 @@
      "2025-08": 1528,
      "2025-07": 1781,
      "2025-06": 456,
-     "2025-05": 650,
-     "2026-12": 172
+     "2025-05": 650
     },
     "Production": {
      "2026-09": 2
@@ -3410,6 +3484,7 @@
     "fix": 3
    },
    "sizes": [
+    2,
     8,
     9,
     24,
@@ -3433,10 +3508,10 @@
     11,
     52,
     103,
-    398,
-    2
+    398
    ],
    "days": {
+    "2026-11-27": 1,
     "2026-05-01": 3,
     "2025-12-17": 6,
     "2025-10-15": 1,
@@ -3445,10 +3520,10 @@
     "2025-10-08": 1,
     "2025-10-07": 1,
     "2025-05-23": 4,
-    "2025-05-22": 6,
-    "2026-11-27": 1
+    "2025-05-22": 6
    },
    "slots": {
+    "4-21": 1,
     "4-17": 3,
     "2-17": 4,
     "2-16": 2,
@@ -3462,10 +3537,13 @@
     "3-16": 3,
     "3-15": 1,
     "3-14": 1,
-    "3-12": 1,
-    "4-21": 1
+    "3-12": 1
    },
    "lang_months": {
+    "Dotenv": {
+     "2026-11": 2,
+     "2025-12": 1
+    },
     "Config": {
      "2026-05": 17,
      "2025-12": 5,
@@ -3485,10 +3563,6 @@
      "2025-12": 19,
      "2025-10": 285,
      "2025-05": 84
-    },
-    "Dotenv": {
-     "2025-12": 1,
-     "2026-11": 2
     }
    }
   },
@@ -3498,13 +3572,18 @@
     "code": 3282
    },
    "types": {
-    "feature": 32,
     "chore": 10,
+    "feature": 32,
     "fix": 9,
     "refactor": 1,
     "test": 1
    },
    "sizes": [
+    6,
+    6,
+    6,
+    2,
+    49,
     2,
     6,
     436,
@@ -3552,14 +3631,13 @@
     2,
     2,
     1,
-    21,
-    2,
-    49,
-    6,
-    6,
-    6
+    21
    ],
    "days": {
+    "2026-12-22": 2,
+    "2026-11-30": 1,
+    "2026-11-27": 1,
+    "2026-11-13": 1,
     "2026-10-23": 3,
     "2026-10-20": 1,
     "2026-10-19": 1,
@@ -3585,18 +3663,17 @@
     "2025-06-09": 2,
     "2025-05-27": 1,
     "2025-05-26": 1,
-    "2025-05-20": 7,
-    "2026-11-27": 1,
-    "2026-11-13": 1,
-    "2026-11-30": 1,
-    "2026-12-22": 2
+    "2025-05-20": 7
    },
    "slots": {
+    "1-18": 1,
+    "1-14": 2,
+    "0-14": 3,
+    "4-21": 1,
+    "4-12": 1,
     "4-15": 1,
     "4-14": 3,
-    "1-14": 2,
     "0-18": 1,
-    "0-14": 3,
     "0-13": 2,
     "5-15": 1,
     "3-8": 2,
@@ -3621,13 +3698,12 @@
     "0-12": 2,
     "0-16": 1,
     "1-11": 1,
-    "1-10": 3,
-    "4-21": 1,
-    "4-12": 1,
-    "1-18": 1
+    "1-10": 3
    },
    "lang_months": {
     "JavaScript": {
+     "2026-12": 12,
+     "2026-11": 55,
      "2026-10": 1681,
      "2026-02": 23,
      "2026-01": 346,
@@ -3637,17 +3713,15 @@
      "2025-08": 995,
      "2025-07": 61,
      "2025-06": 7,
-     "2025-05": 89,
-     "2026-11": 55,
-     "2026-12": 12
+     "2025-05": 89
     },
     "Dotenv": {
+     "2026-11": 2,
      "2026-02": 3,
      "2026-01": 2,
      "2025-12": 9,
      "2025-09": 5,
-     "2025-08": 8,
-     "2026-11": 2
+     "2025-08": 8
     },
     "JSON": {
      "2025-09": 1,
@@ -3675,11 +3749,32 @@
    "types": {
     "chore": 24,
     "feature": 59,
-    "refactor": 3,
+    "test": 3,
     "fix": 5,
-    "test": 3
+    "refactor": 3
    },
    "sizes": [
+    26,
+    10,
+    12,
+    6,
+    2,
+    283,
+    17,
+    201,
+    2,
+    66,
+    91,
+    276,
+    47,
+    36,
+    83,
+    8,
+    25,
+    14,
+    132,
+    431,
+    86,
     2,
     2,
     8,
@@ -3752,30 +3847,17 @@
     20,
     39,
     6,
-    4,
-    12,
-    6,
-    2,
-    283,
-    17,
-    201,
-    2,
-    66,
-    91,
-    276,
-    47,
-    36,
-    83,
-    8,
-    25,
-    14,
-    132,
-    431,
-    86,
-    26,
-    10
+    4
    ],
    "days": {
+    "2026-12-21": 2,
+    "2026-11-27": 4,
+    "2026-11-26": 1,
+    "2026-11-25": 3,
+    "2026-11-23": 2,
+    "2026-11-20": 6,
+    "2026-11-13": 1,
+    "2026-11-07": 2,
     "2026-10-22": 4,
     "2026-10-20": 1,
     "2026-09-11": 1,
@@ -3816,31 +3898,31 @@
     "2025-07-10": 1,
     "2025-07-08": 1,
     "2025-06-30": 2,
-    "2025-06-23": 1,
-    "2026-11-27": 4,
-    "2026-11-26": 1,
-    "2026-11-25": 3,
-    "2026-11-23": 2,
-    "2026-11-20": 6,
-    "2026-11-13": 1,
-    "2026-11-07": 2,
-    "2026-12-21": 2
+    "2025-06-23": 1
    },
    "slots": {
+    "0-15": 4,
+    "4-22": 2,
+    "4-21": 2,
+    "4-14": 5,
+    "3-12": 2,
+    "2-13": 2,
+    "2-12": 2,
+    "0-14": 2,
+    "4-20": 1,
+    "4-19": 2,
+    "4-13": 4,
+    "5-18": 5,
     "3-20": 1,
     "3-19": 3,
     "1-15": 1,
-    "4-21": 2,
     "2-19": 1,
     "1-11": 3,
     "0-13": 2,
     "3-9": 1,
-    "0-14": 2,
-    "5-18": 5,
     "3-10": 2,
     "1-13": 3,
     "1-19": 1,
-    "0-15": 4,
     "2-11": 1,
     "1-16": 3,
     "3-18": 1,
@@ -3852,42 +3934,32 @@
     "3-15": 2,
     "0-17": 1,
     "0-16": 3,
-    "4-14": 5,
-    "4-13": 4,
     "4-12": 2,
     "4-11": 4,
     "4-10": 1,
     "1-9": 2,
     "1-12": 1,
     "3-16": 1,
-    "3-12": 2,
     "3-11": 1,
     "2-10": 2,
     "0-9": 1,
-    "2-13": 2,
     "3-8": 1,
     "1-8": 1,
     "0-11": 1,
     "0-10": 1,
-    "0-18": 1,
-    "4-22": 2,
-    "2-12": 2,
-    "4-20": 1,
-    "4-19": 2
+    "0-18": 1
    },
    "lang_months": {
-    "YAML": {
-     "2026-10": 34,
-     "2026-09": 4,
-     "2025-11": 2,
-     "2025-09": 48,
-     "2025-08": 4,
-     "2025-07": 8,
-     "2025-06": 2,
-     "2026-11": 12,
-     "2026-12": 2
+    "Pbxproj": {
+     "2026-12": 32,
+     "2026-11": 83,
+     "2026-10": 20,
+     "2025-09": 30,
+     "2025-07": 21
     },
     "Dart": {
+     "2026-12": 2,
+     "2026-11": 1454,
      "2026-10": 307,
      "2026-07": 26,
      "2026-02": 7,
@@ -3896,16 +3968,29 @@
      "2025-09": 418,
      "2025-08": 3316,
      "2025-07": 2797,
-     "2025-06": 45,
-     "2026-11": 1454,
-     "2026-12": 2
+     "2025-06": 45
     },
-    "Pbxproj": {
-     "2026-10": 20,
-     "2025-09": 30,
-     "2025-07": 21,
-     "2026-11": 83,
-     "2026-12": 32
+    "YAML": {
+     "2026-12": 2,
+     "2026-11": 12,
+     "2026-10": 34,
+     "2026-09": 4,
+     "2025-11": 2,
+     "2025-09": 48,
+     "2025-08": 4,
+     "2025-07": 8,
+     "2025-06": 2
+    },
+    "Gradle": {
+     "2026-11": 7,
+     "2025-09": 35
+    },
+    "Kotlin": {
+     "2026-11": 173
+    },
+    "Swift": {
+     "2026-11": 89,
+     "2025-07": 4
     },
     "Dotenv": {
      "2026-02": 12,
@@ -3914,26 +3999,15 @@
      "2025-08": 15,
      "2025-07": 4
     },
-    "Gradle": {
-     "2025-09": 35,
-     "2026-11": 7
-    },
     "Plist": {
      "2025-09": 246
     },
     "Properties": {
      "2025-09": 4
     },
-    "Swift": {
-     "2025-07": 4,
-     "2026-11": 89
-    },
     "Config": {
      "2025-07": 2,
      "2025-06": 2
-    },
-    "Kotlin": {
-     "2026-11": 173
     }
    }
   },
@@ -5014,6 +5088,107 @@
     }
    }
   },
+  "Arpnik/RExploit": {
+   "tests": {
+    "test": 0,
+    "code": 3410
+   },
+   "types": {
+    "docs": 6,
+    "feature": 22,
+    "fix": 6,
+    "chore": 1
+   },
+   "sizes": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    167,
+    2,
+    370,
+    12,
+    153,
+    5,
+    5,
+    10,
+    10,
+    2,
+    14,
+    6,
+    2,
+    30,
+    40,
+    2,
+    2,
+    5,
+    63,
+    21,
+    16,
+    45,
+    442,
+    447,
+    1326,
+    207
+   ],
+   "days": {
+    "2026-04-25": 2,
+    "2026-04-24": 1,
+    "2026-04-23": 6,
+    "2026-04-07": 1,
+    "2026-04-06": 2,
+    "2026-04-05": 1,
+    "2026-04-04": 4,
+    "2026-04-03": 18
+   },
+   "slots": {
+    "5-9": 2,
+    "4-10": 1,
+    "3-18": 2,
+    "3-17": 4,
+    "1-16": 1,
+    "0-17": 2,
+    "6-10": 1,
+    "5-21": 1,
+    "5-15": 2,
+    "5-8": 1,
+    "4-18": 7,
+    "4-17": 3,
+    "4-16": 1,
+    "4-15": 3,
+    "4-13": 1,
+    "4-12": 2,
+    "4-11": 1
+   },
+   "lang_months": {
+    "Docker": {
+     "2026-04": 124
+    },
+    "Config": {
+     "2026-04": 209
+    },
+    "Python": {
+     "2026-04": 2958
+    },
+    "JSON": {
+     "2026-04": 4
+    },
+    "YAML": {
+     "2026-04": 25
+    },
+    "TOML": {
+     "2026-04": 85
+    },
+    "Other": {
+     "2026-04": 5
+    }
+   }
+  },
   "Arpnik/neetcode-submissions": {
    "tests": {
     "test": 0,
@@ -5294,6 +5469,7 @@
     "chore": 1
    },
    "sizes": [
+    44,
     2,
     14,
     147,
@@ -5317,18 +5493,18 @@
     339,
     2,
     531,
-    218,
-    44
+    218
    ],
    "days": {
+    "2026-12-07": 1,
     "2026-11-27": 6,
     "2026-11-26": 5,
     "2026-11-19": 1,
     "2026-07-22": 9,
-    "2026-07-11": 3,
-    "2026-12-07": 1
+    "2026-07-11": 3
    },
    "slots": {
+    "0-11": 1,
     "4-14": 3,
     "4-13": 3,
     "3-19": 1,
@@ -5336,24 +5512,23 @@
     "2-14": 1,
     "2-13": 3,
     "2-12": 5,
-    "5-17": 3,
-    "0-11": 1
+    "5-17": 3
    },
    "lang_months": {
-    "HTML": {
-     "2026-11": 1569,
-     "2026-07": 321,
-     "2026-12": 34
-    },
     "YAML": {
+     "2026-12": 3,
      "2026-11": 238,
-     "2026-07": 123,
-     "2026-12": 3
+     "2026-07": 123
+    },
+    "HTML": {
+     "2026-12": 34,
+     "2026-11": 1569,
+     "2026-07": 321
     },
     "Python": {
+     "2026-12": 7,
      "2026-11": 2566,
-     "2026-07": 1002,
-     "2026-12": 7
+     "2026-07": 1002
     },
     "Config": {
      "2026-11": 3,
@@ -5474,18 +5649,125 @@
     }
    }
   },
+  "Arpnik/rfp-response-automation": {
+   "tests": {
+    "test": 3628,
+    "code": 24889
+   },
+   "types": {
+    "fix": 9,
+    "feature": 9,
+    "docs": 3,
+    "chore": 2,
+    "test": 1
+   },
+   "sizes": [
+    22,
+    106,
+    1054,
+    242,
+    1481,
+    0,
+    18,
+    10,
+    64,
+    1,
+    443,
+    1726,
+    1827,
+    25,
+    112,
+    53,
+    1595,
+    1808,
+    440,
+    5220,
+    4588,
+    7450,
+    9,
+    223
+   ],
+   "days": {
+    "2026-12-07": 6,
+    "2026-12-06": 10,
+    "2026-12-05": 8
+   },
+   "slots": {
+    "0-19": 3,
+    "0-17": 1,
+    "0-12": 1,
+    "0-8": 1,
+    "6-22": 5,
+    "6-21": 1,
+    "6-13": 1,
+    "6-10": 1,
+    "6-9": 1,
+    "6-0": 1,
+    "5-23": 1,
+    "5-22": 1,
+    "5-17": 1,
+    "5-16": 2,
+    "5-15": 2,
+    "5-10": 1
+   },
+   "lang_months": {
+    "Python": {
+     "2026-12": 19462
+    },
+    "TypeScript": {
+     "2026-12": 8120
+    },
+    "TOML": {
+     "2026-12": 141
+    },
+    "Conf": {
+     "2026-12": 22
+    },
+    "JSON": {
+     "2026-12": 98
+    },
+    "CSS": {
+     "2026-12": 77
+    },
+    "Config": {
+     "2026-12": 240
+    },
+    "Other": {
+     "2026-12": 28
+    },
+    "Docker": {
+     "2026-12": 49
+    },
+    "YAML": {
+     "2026-12": 196
+    },
+    "Shell": {
+     "2026-12": 46
+    },
+    "HTML": {
+     "2026-12": 17
+    },
+    "JavaScript": {
+     "2026-12": 21
+    }
+   }
+  },
   "altconvey/acy-ui": {
    "tests": {
     "test": 591,
     "code": 23910
    },
    "types": {
-    "chore": 2,
     "feature": 33,
     "fix": 12,
+    "chore": 2,
     "refactor": 1
    },
    "sizes": [
+    133,
+    5,
+    85,
+    1,
     1210,
     5788,
     576,
@@ -5529,13 +5811,13 @@
     8,
     139,
     155,
-    146,
-    1,
-    85,
-    5,
-    133
+    146
    ],
    "days": {
+    "2026-12-11": 1,
+    "2026-12-07": 1,
+    "2026-12-04": 1,
+    "2026-12-03": 1,
     "2026-11-26": 1,
     "2026-11-20": 1,
     "2026-11-16": 1,
@@ -5572,19 +5854,17 @@
     "2026-02-19": 2,
     "2026-02-17": 1,
     "2026-02-06": 1,
-    "2026-01-30": 1,
-    "2026-12-03": 1,
-    "2026-12-04": 1,
-    "2026-12-07": 1,
-    "2026-12-11": 1
+    "2026-01-30": 1
    },
    "slots": {
+    "4-6": 1,
+    "0-11": 4,
+    "4-14": 2,
+    "3-14": 3,
     "3-16": 1,
     "4-15": 3,
-    "0-11": 4,
     "1-11": 3,
     "0-15": 2,
-    "3-14": 3,
     "2-10": 2,
     "1-17": 1,
     "2-11": 2,
@@ -5609,12 +5889,11 @@
     "5-22": 1,
     "3-23": 1,
     "1-23": 1,
-    "4-14": 2,
-    "4-9": 1,
-    "4-6": 1
+    "4-9": 1
    },
    "lang_months": {
     "JavaScript": {
+     "2026-12": 205,
      "2026-11": 7404,
      "2026-10": 4894,
      "2026-09": 5433,
@@ -5624,14 +5903,13 @@
      "2026-04": 841,
      "2026-03": 374,
      "2026-02": 354,
-     "2026-01": 146,
-     "2026-12": 205
+     "2026-01": 146
     },
     "JSON": {
+     "2026-12": 19,
      "2026-11": 8,
      "2026-10": 21,
-     "2026-09": 4,
-     "2026-12": 19
+     "2026-09": 4
     },
     "SCSS": {
      "2026-11": 162,
@@ -5647,13 +5925,16 @@
     "code": 12410
    },
    "types": {
-    "chore": 2,
-    "feature": 24,
-    "test": 8,
     "fix": 4,
+    "test": 8,
+    "feature": 24,
+    "chore": 2,
     "refactor": 2
    },
    "sizes": [
+    4,
+    2,
+    2108,
     758,
     5780,
     284,
@@ -5690,12 +5971,11 @@
     74,
     156,
     86,
-    152,
-    2,
-    2108,
-    4
+    152
    ],
    "days": {
+    "2026-12-07": 1,
+    "2026-12-04": 2,
     "2026-11-26": 1,
     "2026-11-20": 1,
     "2026-11-16": 1,
@@ -5727,11 +6007,12 @@
     "2026-04-06": 1,
     "2026-02-17": 1,
     "2026-02-06": 1,
-    "2026-01-30": 1,
-    "2026-12-04": 2,
-    "2026-12-07": 1
+    "2026-01-30": 1
    },
    "slots": {
+    "0-10": 1,
+    "4-13": 2,
+    "4-11": 3,
     "3-16": 2,
     "4-16": 2,
     "0-11": 3,
@@ -5742,20 +6023,27 @@
     "4-10": 5,
     "1-17": 1,
     "4-15": 2,
-    "4-13": 2,
     "2-10": 1,
     "2-16": 1,
     "2-15": 1,
     "2-9": 1,
     "3-17": 1,
     "4-9": 1,
-    "4-11": 3,
     "3-15": 2,
-    "1-14": 2,
-    "0-10": 1
+    "1-14": 2
    },
    "lang_months": {
+    "XML": {
+     "2026-12": 2,
+     "2026-10": 2,
+     "2026-05": 86
+    },
+    "JSON": {
+     "2026-12": 2,
+     "2026-10": 8
+    },
     "Java": {
+     "2026-12": 2107,
      "2026-11": 6820,
      "2026-10": 3404,
      "2026-09": 2998,
@@ -5765,35 +6053,25 @@
      "2026-05": 1820,
      "2026-04": 71,
      "2026-02": 242,
-     "2026-01": 152,
-     "2026-12": 2107
+     "2026-01": 152
+    },
+    "Shell": {
+     "2026-12": 1,
+     "2026-07": 158,
+     "2026-05": 179
+    },
+    "YAML": {
+     "2026-12": 2,
+     "2026-10": 4,
+     "2026-09": 1,
+     "2026-07": 11,
+     "2026-05": 113,
+     "2026-04": 3
     },
     "Config": {
      "2026-11": 2,
      "2026-09": 8,
      "2026-05": 1
-    },
-    "YAML": {
-     "2026-10": 4,
-     "2026-09": 1,
-     "2026-07": 11,
-     "2026-05": 113,
-     "2026-04": 3,
-     "2026-12": 2
-    },
-    "XML": {
-     "2026-10": 2,
-     "2026-05": 86,
-     "2026-12": 2
-    },
-    "JSON": {
-     "2026-10": 8,
-     "2026-12": 2
-    },
-    "Shell": {
-     "2026-07": 158,
-     "2026-05": 179,
-     "2026-12": 1
     },
     "Properties": {
      "2026-07": 4
@@ -5908,40 +6186,42 @@
   "altconvey/acy-materials": {
    "tests": {
     "test": 0,
-    "code": 13441
+    "code": 609
    },
    "types": {
+    "feature": 14,
     "test": 1,
     "chore": 3,
-    "feature": 14,
     "refactor": 2,
     "fix": 2
    },
    "sizes": [
-    4,
-    3872,
+    0,
+    0,
+    0,
+    0,
     60,
     8,
-    10,
-    159,
+    2,
+    0,
     111,
-    834,
-    2428,
+    324,
+    0,
     17,
-    4342,
-    14,
-    100,
-    72,
-    176,
+    0,
+    0,
+    0,
+    18,
+    0,
     57,
     12,
-    6,
-    182,
-    74,
-    117,
-    786
+    0,
+    0,
+    0
    ],
    "days": {
+    "2026-12-18": 1,
+    "2026-12-04": 1,
     "2026-11-27": 1,
     "2026-11-26": 1,
     "2026-11-17": 1,
@@ -5961,11 +6241,11 @@
     "2026-05-04": 1,
     "2026-03-03": 1,
     "2026-01-29": 1,
-    "2026-01-19": 1,
-    "2026-12-04": 1,
-    "2026-12-18": 1
+    "2026-01-19": 1
    },
    "slots": {
+    "4-11": 2,
+    "4-10": 2,
     "4-14": 2,
     "3-16": 1,
     "1-10": 1,
@@ -5974,25 +6254,12 @@
     "1-11": 3,
     "3-13": 1,
     "0-10": 2,
-    "4-11": 2,
-    "4-10": 2,
     "3-15": 1,
     "3-10": 1,
     "3-14": 1,
     "0-16": 1
    },
    "lang_months": {
-    "JSON": {
-     "2026-11": 3876,
-     "2026-10": 167,
-     "2026-09": 510,
-     "2026-08": 2428,
-     "2026-07": 4356,
-     "2026-06": 330,
-     "2026-03": 6,
-     "2026-01": 256,
-     "2026-12": 903
-    },
     "YAML": {
      "2026-11": 68,
      "2026-10": 107,
@@ -6278,106 +6545,6 @@
      "2026-08": 16
     }
    }
-  },
-  "Arpnik/rfp-response-automation": {
-   "tests": {
-    "test": 3628,
-    "code": 24490
-   },
-   "types": {
-    "fix": 9,
-    "feature": 9,
-    "chore": 2,
-    "test": 1,
-    "docs": 3
-   },
-   "sizes": [
-    53,
-    1595,
-    1806,
-    437,
-    5165,
-    4542,
-    7407,
-    0,
-    0,
-    18,
-    10,
-    64,
-    0,
-    443,
-    1709,
-    1827,
-    25,
-    112,
-    22,
-    106,
-    1054,
-    242,
-    1481,
-    0
-   ],
-   "days": {
-    "2026-12-06": 10,
-    "2026-12-05": 8,
-    "2026-12-07": 6
-   },
-   "slots": {
-    "6-0": 1,
-    "5-23": 1,
-    "5-22": 1,
-    "5-17": 1,
-    "5-16": 2,
-    "5-15": 2,
-    "5-10": 1,
-    "6-22": 5,
-    "6-21": 1,
-    "6-13": 1,
-    "6-10": 1,
-    "6-9": 1,
-    "0-19": 3,
-    "0-17": 1,
-    "0-12": 1,
-    "0-8": 1
-   },
-   "lang_months": {
-    "YAML": {
-     "2026-12": 141
-    },
-    "TypeScript": {
-     "2026-12": 8120
-    },
-    "Shell": {
-     "2026-12": 46
-    },
-    "Python": {
-     "2026-12": 19462
-    },
-    "HTML": {
-     "2026-12": 17
-    },
-    "JSON": {
-     "2026-12": 98
-    },
-    "Other": {
-     "2026-12": 28
-    },
-    "Docker": {
-     "2026-12": 49
-    },
-    "JavaScript": {
-     "2026-12": 21
-    },
-    "Conf": {
-     "2026-12": 22
-    },
-    "CSS": {
-     "2026-12": 77
-    },
-    "TOML": {
-     "2026-12": 37
-    }
-   }
   }
  },
  "recent": [
@@ -6448,7 +6615,7 @@
    "type": "feature",
    "message": "",
    "areas": {
-    "backend": 786
+    "other": 786
    }
   },
   {
@@ -6593,7 +6760,7 @@
    "type": "fix",
    "message": "fixed sonar cube issue",
    "areas": {
-    "backend": 10
+    "ai": 10
    }
   },
   {
@@ -6604,7 +6771,7 @@
    "message": "updated routing logic.",
    "areas": {
     "other": 2,
-    "backend": 64
+    "ai": 64
    }
   },
   {
@@ -6614,7 +6781,8 @@
    "type": "feature",
    "message": "added samples",
    "areas": {
-    "other": 105
+    "ai": 1,
+    "other": 104
    }
   },
   {
@@ -6625,9 +6793,9 @@
    "message": "updated possible values for max leg as 1 to 15,",
    "areas": {
     "other": 44,
-    "backend": 330,
-    "frontend": 93,
-    "ai": 20
+    "ai": 336,
+    "backend": 14,
+    "frontend": 93
    }
   },
   {
@@ -6637,11 +6805,10 @@
    "type": "docs",
    "message": "added support for unstructured file like txt, pdf and docx, added warning in case the price is changed manually in the e",
    "areas": {
-    "other": 937,
-    "backend": 1333,
-    "ai": 30,
-    "frontend": 338,
-    "devops": 8
+    "other": 920,
+    "ai": 1194,
+    "backend": 194,
+    "frontend": 338
    }
   },
   {
@@ -6651,10 +6818,10 @@
    "type": "feature",
    "message": "added price validation check an auto mode, showed emails related to each lane, option to re-process emails, more edge ca",
    "areas": {
-    "devops": 89,
+    "devops": 34,
     "other": 284,
-    "backend": 823,
-    "ai": 17,
+    "ai": 541,
+    "backend": 354,
     "frontend": 898
    }
   },
@@ -6676,7 +6843,7 @@
    "type": "fix",
    "message": "improved collapsable arrow and fixed issues as pointed in sonar qube",
    "areas": {
-    "backend": 4,
+    "ai": 4,
     "devops": 14,
     "frontend": 94
    }
@@ -6721,7 +6888,7 @@
    "type": "feature",
    "message": "",
    "areas": {
-    "backend": 117
+    "other": 117
    }
   },
   {
@@ -6801,7 +6968,7 @@
    "type": "test",
    "message": "",
    "areas": {
-    "backend": 4
+    "other": 4
    }
   },
   {
@@ -6965,8 +7132,7 @@
    "type": "chore",
    "message": "",
    "areas": {
-    "backend": 2272,
-    "ai": 1600
+    "other": 3872
    }
   },
   {
@@ -7325,7 +7491,7 @@
    "message": "",
    "areas": {
     "devops": 2,
-    "backend": 8
+    "other": 8
    }
   },
   {
@@ -7365,7 +7531,7 @@
    "type": "chore",
    "message": "",
    "areas": {
-    "backend": 159
+    "other": 159
    }
   },
   {
@@ -7834,8 +8000,8 @@
    "message": "",
    "areas": {
     "devops": 60,
-    "backend": 774,
-    "other": 2
+    "other": 512,
+    "backend": 264
    }
   },
   {
@@ -7969,7 +8135,7 @@
    "type": "feature",
    "message": "",
    "areas": {
-    "backend": 2428
+    "other": 2428
    }
   },
   {
@@ -8091,8 +8257,7 @@
    "type": "feature",
    "message": "",
    "areas": {
-    "ai": 805,
-    "backend": 3537
+    "other": 4342
    }
   },
   {
@@ -8102,7 +8267,7 @@
    "type": "feature",
    "message": "",
    "areas": {
-    "ai": 14
+    "other": 14
    }
   },
   {
@@ -8112,7 +8277,7 @@
    "type": "feature",
    "message": "",
    "areas": {
-    "backend": 100
+    "other": 100
    }
   },
   {
@@ -8232,7 +8397,7 @@
    "sha": "4bad5a6",
    "date": "2026-05-12T19:27:06Z",
    "type": "feature",
-   "message": "",
+   "message": "updated architecture diagram",
    "areas": {
     "other": 14
    }
@@ -8398,6 +8563,37 @@
    }
   },
   {
+   "repo": "Arpnik/RExploit",
+   "sha": "6944187",
+   "date": "2026-04-25T13:19:52Z",
+   "type": "docs",
+   "message": "updated readme",
+   "areas": {
+    "other": 2
+   }
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "b9a2f7f",
+   "date": "2026-04-25T13:18:04Z",
+   "type": "docs",
+   "message": "updated readme and added paper.pdf",
+   "areas": {
+    "other": 4
+   }
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "50923e2",
+   "date": "2026-04-24T14:49:01Z",
+   "type": "docs",
+   "message": "updated readme file and docker cmd",
+   "areas": {
+    "devops": 2,
+    "other": 45
+   }
+  },
+  {
    "repo": "Aisha8665/rexploit-dataset",
    "sha": "33782ec",
    "date": "2026-04-24T00:23:43Z",
@@ -8407,6 +8603,57 @@
     "backend": 2916,
     "other": 90,
     "ai": 0
+   }
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "f5f85b4",
+   "date": "2026-04-23T22:17:10Z",
+   "type": "feature",
+   "message": "added result for baseline",
+   "areas": {}
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "b5dfa2d",
+   "date": "2026-04-23T22:03:04Z",
+   "type": "feature",
+   "message": "added result for no scot with ast and cfg",
+   "areas": {}
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "a43e875",
+   "date": "2026-04-23T21:38:21Z",
+   "type": "feature",
+   "message": "added results for new contracts with scot only",
+   "areas": {}
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "9e59e65",
+   "date": "2026-04-23T21:07:14Z",
+   "type": "feature",
+   "message": "results of new contracts with all ast, scot, and cfg enabled",
+   "areas": {}
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "22cfdf6",
+   "date": "2026-04-23T21:06:01Z",
+   "type": "feature",
+   "message": "results of new contracts with all ast, scot, and cfg enabled",
+   "areas": {}
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "96b7787",
+   "date": "2026-04-23T21:01:48Z",
+   "type": "feature",
+   "message": "ran experiment for new contracts with all ast, scot, and cfg enabled",
+   "areas": {
+    "ai": 1,
+    "devops": 3
    }
   },
   {
@@ -8445,7 +8692,7 @@
    "sha": "209932b",
    "date": "2026-04-20T13:10:21Z",
    "type": "chore",
-   "message": "",
+   "message": "updated ci to trigger on commit or pull request to main",
    "areas": {
     "devops": 5
    }
@@ -8455,7 +8702,7 @@
    "sha": "b452f7f",
    "date": "2026-04-20T13:07:40Z",
    "type": "feature",
-   "message": "",
+   "message": "added arch image",
    "areas": {
     "other": 1
    }
@@ -8465,7 +8712,7 @@
    "sha": "a6c3d37",
    "date": "2026-04-20T11:39:25Z",
    "type": "docs",
-   "message": "",
+   "message": "updated README.md",
    "areas": {
     "other": 2
    }
@@ -8475,7 +8722,7 @@
    "sha": "8692290",
    "date": "2026-04-20T02:07:33Z",
    "type": "docs",
-   "message": "",
+   "message": "added comment to ignore initial print statement length by ruff",
    "areas": {
     "backend": 3
    }
@@ -8485,7 +8732,7 @@
    "sha": "76cd925",
    "date": "2026-04-20T02:03:06Z",
    "type": "feature",
-   "message": "",
+   "message": "added better message on startup",
    "areas": {
     "backend": 30
    }
@@ -8495,7 +8742,7 @@
    "sha": "8c1890c",
    "date": "2026-04-20T01:17:52Z",
    "type": "docs",
-   "message": "",
+   "message": "updated readme file",
    "areas": {
     "other": 16
    }
@@ -8505,7 +8752,7 @@
    "sha": "5775055",
    "date": "2026-04-20T00:46:39Z",
    "type": "docs",
-   "message": "",
+   "message": "updated readme file",
    "areas": {
     "other": 288
    }
@@ -8515,7 +8762,7 @@
    "sha": "a7b82ba",
    "date": "2026-04-20T00:08:33Z",
    "type": "test",
-   "message": "",
+   "message": "added tests for view guard",
    "areas": {
     "backend": 163
    }
@@ -8525,7 +8772,7 @@
    "sha": "0d2dff7",
    "date": "2026-04-20T00:01:35Z",
    "type": "test",
-   "message": "",
+   "message": "added tests for pipeline",
    "areas": {
     "backend": 164
    }
@@ -8535,7 +8782,7 @@
    "sha": "ac349ba",
    "date": "2026-04-19T23:54:17Z",
    "type": "fix",
-   "message": "",
+   "message": "fixed linter errors",
    "areas": {
     "backend": 12
    }
@@ -8545,7 +8792,7 @@
    "sha": "23e7d0a",
    "date": "2026-04-19T23:50:35Z",
    "type": "fix",
-   "message": "",
+   "message": "fixed tests and updated ast guard to only allow views and no direct table access",
    "areas": {
     "backend": 483,
     "other": 0
@@ -8556,7 +8803,7 @@
    "sha": "af20a1c",
    "date": "2026-04-19T23:29:05Z",
    "type": "fix",
-   "message": "",
+   "message": "updated error messages and removed employee table name from guard",
    "areas": {
     "backend": 9,
     "other": 0
@@ -8567,7 +8814,7 @@
    "sha": "edd5d79",
    "date": "2026-04-19T21:40:29Z",
    "type": "feature",
-   "message": "",
+   "message": "updated messages",
    "areas": {
     "backend": 16,
     "other": 0,
@@ -8579,11 +8826,71 @@
    "sha": "52ba3fe",
    "date": "2026-04-19T21:19:33Z",
    "type": "chore",
-   "message": "",
+   "message": "added data and docker files",
    "areas": {
     "devops": 39,
     "backend": 25,
     "other": 0
+   }
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "27db9c5",
+   "date": "2026-04-07T20:33:39Z",
+   "type": "feature",
+   "message": "updated th AST truncation logic",
+   "areas": {
+    "ai": 167
+   }
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "c72111b",
+   "date": "2026-04-06T21:38:16Z",
+   "type": "feature",
+   "message": "commented a logger",
+   "areas": {
+    "ai": 2
+   }
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "093243d",
+   "date": "2026-04-06T21:29:30Z",
+   "type": "feature",
+   "message": "updated prompt",
+   "areas": {
+    "ai": 370
+   }
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "8f51184",
+   "date": "2026-04-05T14:56:37Z",
+   "type": "feature",
+   "message": "updated enum and removed unused function",
+   "areas": {
+    "ai": 12
+   }
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "39b8688",
+   "date": "2026-04-05T01:33:46Z",
+   "type": "feature",
+   "message": "generated SCoT from orchestrator",
+   "areas": {
+    "ai": 153
+   }
+  },
+  {
+   "repo": "Arpnik/RExploit",
+   "sha": "705940f",
+   "date": "2026-04-04T19:44:41Z",
+   "type": "docs",
+   "message": "updated prompt and removed comments",
+   "areas": {
+    "ai": 5
    }
   },
   {
@@ -10851,6 +11158,11 @@
    "private": false,
    "stars": 0
   },
+  "Arpnik/RExploit": {
+   "description": "",
+   "private": false,
+   "stars": 0
+  },
   "Arpnik/neetcode-submissions": {
    "description": "My NeetCode.io problem submissions",
    "private": false,
@@ -10858,7 +11170,7 @@
   },
   "Arpnik/SafeNL2SQL": {
    "description": "A simple approach to use AI-powered agents that translate natural language into data queries",
-   "private": true,
+   "private": false,
    "stars": 0
   },
   "Arpnik/ProgramSynth": {
@@ -10883,6 +11195,11 @@
   },
   "Arpnik/Arpnik": {
    "description": "self profile",
+   "private": false,
+   "stars": 0
+  },
+  "Arpnik/rfp-response-automation": {
+   "description": "An AI-assisted app that helps an air-freight client's RFP Response Team turn a shipper's Request for Proposal into a priced, routed quote, with humans approving key decisions and a live view of what the AI agents are doing.",
    "private": false,
    "stars": 0
   },
@@ -10925,18 +11242,13 @@
    "description": "",
    "private": true,
    "stars": 0
-  },
-  "Arpnik/rfp-response-automation": {
-   "description": "An AI-assisted app that helps an air-freight client's RFP Response Team turn a shipper's Request for Proposal into a priced, routed quote, with humans approving key decisions and a live view of what the AI agents are doing.",
-   "private": false,
-   "stars": 0
   }
  },
  "pull_requests": {
-  "since": "2023-12-25",
+  "since": "2023-12-26",
   "all": {
-   "opened": 260,
-   "merged": 235,
+   "opened": 264,
+   "merged": 239,
    "reviewed": 23
   },
   "orgs": {
@@ -10952,5 +11264,5 @@
    }
   }
  },
- "generated_at": "2026-12-24T09:48:09.704877+00:00"
+ "generated_at": "2026-12-25T00:26:12.090730+00:00"
 }

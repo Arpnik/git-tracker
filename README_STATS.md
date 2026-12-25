@@ -1,50 +1,50 @@
 # Full dev stats
 
-_Last updated: 2026-12-24T09:48:09.704877+00:00_
+_Last updated: 2026-12-25T00:26:12.090730+00:00_
 
 ← [Back to profile](https://github.com/Arpnik/git-tracker)
 
-**Totals:** 1,055 commits · +606,512 / -103,422 lines
+**Totals:** 1,090 commits · +609,760 / -104,079 lines
 
 ## By work area
 
 | Area | Industry | Personal | All |
 |---|--:|--:|--:|
-| AI / ML | 32,029 | 58,377 | 90,406 |
-| Backend | 40,198 | 45,613 | 85,811 |
-| DevOps | 7,068 | 5,391 | 12,459 |
+| AI / ML | 29,610 | 74,203 | 103,813 |
+| Backend | 29,785 | 34,056 | 63,841 |
+| DevOps | 7,068 | 4,931 | 11,999 |
 | Frontend | 46,402 | 11,316 | 57,718 |
-| Docs & data | 26,006 | 22,377 | 48,383 |
+| Docs & data | 38,838 | 22,473 | 61,311 |
 
 ## By language
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
 | Jupyter Notebook | 249,883 | 5,345 | 20 |
-| JSON | 115,140 | 22,979 | 235 |
-| Python | 73,738 | 14,466 | 1,334 |
+| JSON | 115,144 | 22,979 | 236 |
+| Python | 76,165 | 14,997 | 1,396 |
 | JavaScript | 39,583 | 15,395 | 835 |
 | Text | 31,244 | 105 | 61 |
 | Java | 28,432 | 7,242 | 586 |
 | Lock | 18,062 | 14,871 | 31 |
-| Markdown | 13,830 | 7,073 | 236 |
+| Markdown | 14,238 | 7,160 | 242 |
 | TypeScript | 7,900 | 626 | 137 |
 | Dart | 5,254 | 3,301 | 161 |
 | Solidity | 5,197 | 4,852 | 30 |
 | Terraform | 3,971 | 726 | 106 |
-| Config | 2,976 | 239 | 52 |
+| Config | 3,185 | 239 | 55 |
 | HTML | 2,140 | 749 | 43 |
 | XML | 1,589 | 320 | 58 |
-| YAML | 1,432 | 315 | 107 |
+| YAML | 1,455 | 317 | 110 |
 | Scala | 1,375 | 1,602 | 33 |
 | Shell | 1,296 | 155 | 18 |
 | SCSS | 801 | 47 | 11 |
-| Other | 783 | 183 | 209 |
-| TOML | 298 | 14 | 18 |
+| Other | 788 | 183 | 210 |
+| TOML | 376 | 21 | 23 |
+| Docker | 279 | 116 | 19 |
 | CSS | 202 | 62 | 10 |
-| Docker | 185 | 86 | 15 |
 | Kotlin | 172 | 1 | 4 |
-| Image | 169 | 26 | 64 |
+| Image | 169 | 26 | 66 |
 
 ## By repository
 
@@ -61,13 +61,14 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 | Arpnik/EDU-Chunking-RAG | Personal | AI / ML | AI / ML 100% · DevOps 0% | 41 | 278,427 | 2,717 |
 | AltConvey: Java REST API | 💼 Industry | Backend | Backend 98% · DevOps 2% · AI / ML 0% | 40 | 19,126 | 4,535 |
 | Arpnik/SafeNL2SQL | Personal | Backend | Backend 78% · AI / ML 19% · DevOps 3% | 39 | 4,247 | 526 |
+| Arpnik/RExploit | Personal | AI / ML | AI / ML 95% · DevOps 5% | 35 | 3,248 | 657 |
 | Arpnik/taskd-technical-challenge | Personal | AI / ML | AI / ML 100% | 33 | 1,324 | 586 |
 | Knowbie: Admin platform | 💼 Industry | Frontend (web app) · Backend | Frontend 73% · Backend 27% | 25 | 15,234 | 14,518 |
 | Arpnik/SOEN-341 | Personal | Backend | Backend 100% | 25 | 242 | 24 |
 | Arpnik/git-tracker | Personal | DevOps | DevOps 68% · Frontend 32% | 25 | 5,720 | 2,885 |
 | FrancescoBonzi/twin-transformer | Personal | AI / ML | AI / ML 100% | 24 | 344 | 226 |
-| Arpnik/rfp-response-automation | Personal | AI / ML · Backend · Frontend (web app) | Backend 57% · Frontend 30% · AI / ML 10% · DevOps 3% | 24 | 37,004 | 3,861 |
-| AltConvey: Automation data and DB config | 💼 Industry | Backend | Backend 79% · AI / ML 18% · DevOps 3% | 22 | 30,495 | 1,104 |
+| Arpnik/rfp-response-automation | Personal | AI / ML · Backend · Frontend (web app) | AI / ML 54% · Frontend 29% · Backend 16% · DevOps 1% | 24 | 37,004 | 3,861 |
+| AltConvey: Automation data and DB config | 💼 Industry | DevOps | DevOps 56% · Backend 44% | 22 | 30,495 | 1,104 |
 | Arpnik/DISRPT-Segmenter | Personal | AI / ML | AI / ML 100% | 20 | 22,034 | 930 |
 | Arpnik/FedBN | Personal | AI / ML | AI / ML 100% | 20 | 2,259 | 843 |
 | Arpnik/COMP-6481-Assignment-2 | Personal | Backend | Backend 100% | 16 | 1,531 | 244 |
@@ -155,10 +156,10 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 | Conf | 20 | 2 | 3 |
 | HTML | 16 | 1 | 2 |
 | CSV | 12 | 0 | 2 |
-| Image | 0 | 0 | 2 |
+| PDF | 0 | 0 | 3 |
 | Xlsx | 0 | 0 | 3 |
 | Docx | 0 | 0 | 2 |
-| PDF | 0 | 0 | 3 |
+| Image | 0 | 0 | 2 |
 
 </details>
 
@@ -452,6 +453,23 @@ _Last updated: 2026-12-24T09:48:09.704877+00:00_
 |---|--:|--:|--:|
 | Java | 3,711 | 0 | 97 |
 | Markdown | 72 | 0 | 1 |
+
+</details>
+
+<details><summary><strong>Arpnik/RExploit</strong></summary>
+
+| Language | + | - | Files touched |
+|---|--:|--:|--:|
+| Python | 2,427 | 531 | 62 |
+| Markdown | 408 | 87 | 6 |
+| Config | 209 | 0 | 3 |
+| Docker | 94 | 30 | 4 |
+| TOML | 78 | 7 | 5 |
+| YAML | 23 | 2 | 3 |
+| Other | 5 | 0 | 1 |
+| JSON | 4 | 0 | 1 |
+| Image | 0 | 0 | 2 |
+| PDF | 0 | 0 | 1 |
 
 </details>
 
