@@ -33,7 +33,8 @@ jobs:
 
       - name: Install deps
         # Exact, hash-checked versions; see the header of requirements.lock to update.
-        run: pip install --require-hashes --only-binary :all: -r requirements.lock
+        run: |
+          pip install --require-hashes --only-binary :all: -r requirements.lock
 
       - name: Reset fetch state (full refresh)
         if: ${{ inputs.full_refresh }}
