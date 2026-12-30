@@ -1,18 +1,18 @@
 # Full dev stats
 
-_Last updated: 2026-12-29T10:36:53.206808+00:00_
+_Last updated: 2026-12-30T10:26:11.017930+00:00_
 
 ← [Back to profile](https://github.com/Arpnik/git-tracker)
 
-**Totals:** 1,090 commits · +609,760 / -104,079 lines
+**Totals:** 1,093 commits · +609,793 / -104,079 lines
 
 ## By work area
 
 | Area | Industry | Personal | All |
 |---|--:|--:|--:|
-| AI / ML | 29,610 | 74,203 | 103,813 |
+| AI / ML | 29,622 | 74,203 | 103,825 |
 | Backend | 29,785 | 34,056 | 63,841 |
-| DevOps | 7,068 | 4,931 | 11,999 |
+| DevOps | 7,089 | 4,931 | 12,020 |
 | Frontend | 46,402 | 11,316 | 57,718 |
 | Docs & data | 38,838 | 22,473 | 61,311 |
 
@@ -22,7 +22,7 @@ _Last updated: 2026-12-29T10:36:53.206808+00:00_
 |---|--:|--:|--:|
 | Jupyter Notebook | 249,883 | 5,345 | 20 |
 | JSON | 115,144 | 22,979 | 236 |
-| Python | 76,165 | 14,997 | 1,396 |
+| Python | 76,177 | 14,997 | 1,398 |
 | JavaScript | 39,583 | 15,395 | 835 |
 | Text | 31,244 | 105 | 61 |
 | Java | 28,432 | 7,242 | 586 |
@@ -31,7 +31,7 @@ _Last updated: 2026-12-29T10:36:53.206808+00:00_
 | TypeScript | 7,900 | 626 | 137 |
 | Dart | 5,254 | 3,301 | 161 |
 | Solidity | 5,197 | 4,852 | 30 |
-| Terraform | 3,971 | 726 | 106 |
+| Terraform | 3,992 | 726 | 107 |
 | Config | 3,185 | 239 | 55 |
 | HTML | 2,140 | 749 | 43 |
 | XML | 1,589 | 320 | 58 |
@@ -39,7 +39,7 @@ _Last updated: 2026-12-29T10:36:53.206808+00:00_
 | Scala | 1,375 | 1,602 | 33 |
 | Shell | 1,296 | 155 | 18 |
 | SCSS | 801 | 47 | 11 |
-| Other | 788 | 183 | 210 |
+| Other | 788 | 183 | 212 |
 | TOML | 376 | 21 | 23 |
 | Docker | 279 | 116 | 19 |
 | CSS | 202 | 62 | 10 |
@@ -50,7 +50,7 @@ _Last updated: 2026-12-29T10:36:53.206808+00:00_
 
 | Repo | Type | Discipline | Area split | Commits | + | - |
 |---|---|---|---|--:|--:|--:|
-| AltConvey: Contract AI platform | 💼 Industry | AI / ML | AI / ML 78% · DevOps 22% | 129 | 37,985 | 16,192 |
+| AltConvey: Contract AI platform | 💼 Industry | AI / ML | AI / ML 78% · DevOps 22% | 132 | 38,018 | 16,192 |
 | Knowbie: Operator web app | 💼 Industry | Frontend (web app) · Backend | Frontend 76% · Backend 24% | 120 | 14,707 | 12,252 |
 | Knowbie: Flutter mobile app | 💼 Industry | Frontend (mobile app) | Frontend 100% | 94 | 6,647 | 4,715 |
 | anubhavm101/SOEN-6441--TubeLytics | Personal | Backend | Backend 91% · Frontend 9% | 64 | 6,173 | 6,973 |
@@ -113,10 +113,10 @@ _Last updated: 2026-12-29T10:36:53.206808+00:00_
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
-| Python | 19,133 | 5,550 | 265 |
+| Python | 19,145 | 5,550 | 267 |
 | Markdown | 6,493 | 4,839 | 83 |
 | JSON | 5,368 | 4,723 | 46 |
-| Terraform | 3,971 | 726 | 106 |
+| Terraform | 3,992 | 726 | 107 |
 | XML | 1,537 | 206 | 50 |
 | Shell | 1,060 | 3 | 10 |
 | Config | 84 | 13 | 8 |
@@ -125,7 +125,7 @@ _Last updated: 2026-12-29T10:36:53.206808+00:00_
 | Example | 56 | 9 | 9 |
 | Base | 44 | 0 | 3 |
 | PowerShell | 44 | 44 | 3 |
-| Other | 23 | 6 | 56 |
+| Other | 23 | 6 | 58 |
 | Makefile | 16 | 0 | 1 |
 | TypeScript | 9 | 9 | 2 |
 | JavaScript | 8 | 8 | 2 |
