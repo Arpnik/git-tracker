@@ -1,20 +1,20 @@
 # Full dev stats
 
-_Last updated: 2026-12-30T10:26:11.017930+00:00_
+_Last updated: 2026-12-31T10:24:03.620881+00:00_
 
 ← [Back to profile](https://github.com/Arpnik/git-tracker)
 
-**Totals:** 1,093 commits · +609,793 / -104,079 lines
+**Totals:** 1,100 commits · +610,142 / -104,237 lines
 
 ## By work area
 
 | Area | Industry | Personal | All |
 |---|--:|--:|--:|
-| AI / ML | 29,622 | 74,203 | 103,825 |
-| Backend | 29,785 | 34,056 | 63,841 |
-| DevOps | 7,089 | 4,931 | 12,020 |
-| Frontend | 46,402 | 11,316 | 57,718 |
-| Docs & data | 38,838 | 22,473 | 61,311 |
+| AI / ML | 29,779 | 74,203 | 103,982 |
+| Backend | 29,917 | 34,056 | 63,973 |
+| DevOps | 7,131 | 4,931 | 12,062 |
+| Frontend | 46,570 | 11,316 | 57,886 |
+| Docs & data | 38,846 | 22,473 | 61,319 |
 
 ## By language
 
@@ -22,24 +22,24 @@ _Last updated: 2026-12-30T10:26:11.017930+00:00_
 |---|--:|--:|--:|
 | Jupyter Notebook | 249,883 | 5,345 | 20 |
 | JSON | 115,144 | 22,979 | 236 |
-| Python | 76,177 | 14,997 | 1,398 |
-| JavaScript | 39,583 | 15,395 | 835 |
+| Python | 76,225 | 15,106 | 1,406 |
+| JavaScript | 39,729 | 15,417 | 837 |
 | Text | 31,244 | 105 | 61 |
-| Java | 28,432 | 7,242 | 586 |
+| Java | 28,561 | 7,242 | 590 |
 | Lock | 18,062 | 14,871 | 31 |
-| Markdown | 14,238 | 7,160 | 242 |
+| Markdown | 14,240 | 7,166 | 244 |
 | TypeScript | 7,900 | 626 | 137 |
 | Dart | 5,254 | 3,301 | 161 |
 | Solidity | 5,197 | 4,852 | 30 |
-| Terraform | 3,992 | 726 | 107 |
+| Terraform | 4,013 | 747 | 109 |
 | Config | 3,185 | 239 | 55 |
 | HTML | 2,140 | 749 | 43 |
 | XML | 1,589 | 320 | 58 |
-| YAML | 1,455 | 317 | 110 |
+| YAML | 1,458 | 317 | 111 |
 | Scala | 1,375 | 1,602 | 33 |
 | Shell | 1,296 | 155 | 18 |
 | SCSS | 801 | 47 | 11 |
-| Other | 788 | 183 | 212 |
+| Other | 788 | 183 | 216 |
 | TOML | 376 | 21 | 23 |
 | Docker | 279 | 116 | 19 |
 | CSS | 202 | 62 | 10 |
@@ -50,16 +50,16 @@ _Last updated: 2026-12-30T10:26:11.017930+00:00_
 
 | Repo | Type | Discipline | Area split | Commits | + | - |
 |---|---|---|---|--:|--:|--:|
-| AltConvey: Contract AI platform | 💼 Industry | AI / ML | AI / ML 78% · DevOps 22% | 132 | 38,018 | 16,192 |
+| AltConvey: Contract AI platform | 💼 Industry | AI / ML | AI / ML 78% · DevOps 22% | 137 | 38,089 | 16,328 |
 | Knowbie: Operator web app | 💼 Industry | Frontend (web app) · Backend | Frontend 76% · Backend 24% | 120 | 14,707 | 12,252 |
 | Knowbie: Flutter mobile app | 💼 Industry | Frontend (mobile app) | Frontend 100% | 94 | 6,647 | 4,715 |
 | anubhavm101/SOEN-6441--TubeLytics | Personal | Backend | Backend 91% · Frontend 9% | 64 | 6,173 | 6,973 |
 | Knowbie: Node.js API | 💼 Industry | Backend | Backend 100% | 53 | 10,209 | 5,253 |
 | AltConvey: AI services | 💼 Industry | AI / ML | AI / ML 100% | 50 | 4,555 | 1,278 |
+| AltConvey: React web app | 💼 Industry | Frontend (web app) | Frontend 100% | 49 | 25,273 | 12,563 |
 | Arpnik/neetcode-submissions | Personal | Backend | Backend 98% · Frontend 2% | 48 | 3,783 | 0 |
-| AltConvey: React web app | 💼 Industry | Frontend (web app) | Frontend 100% | 48 | 25,127 | 12,541 |
 | Arpnik/EDU-Chunking-RAG | Personal | AI / ML | AI / ML 100% · DevOps 0% | 41 | 278,427 | 2,717 |
-| AltConvey: Java REST API | 💼 Industry | Backend | Backend 98% · DevOps 2% · AI / ML 0% | 40 | 19,126 | 4,535 |
+| AltConvey: Java REST API | 💼 Industry | Backend | Backend 98% · DevOps 2% · AI / ML 0% | 41 | 19,258 | 4,535 |
 | Arpnik/SafeNL2SQL | Personal | Backend | Backend 78% · AI / ML 19% · DevOps 3% | 39 | 4,247 | 526 |
 | Arpnik/RExploit | Personal | AI / ML | AI / ML 95% · DevOps 5% | 35 | 3,248 | 657 |
 | Arpnik/taskd-technical-challenge | Personal | AI / ML | AI / ML 100% | 33 | 1,324 | 586 |
@@ -113,10 +113,10 @@ _Last updated: 2026-12-30T10:26:11.017930+00:00_
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
-| Python | 19,145 | 5,550 | 267 |
-| Markdown | 6,493 | 4,839 | 83 |
+| Python | 19,193 | 5,659 | 275 |
+| Markdown | 6,495 | 4,845 | 85 |
 | JSON | 5,368 | 4,723 | 46 |
-| Terraform | 3,992 | 726 | 107 |
+| Terraform | 4,013 | 747 | 109 |
 | XML | 1,537 | 206 | 50 |
 | Shell | 1,060 | 3 | 10 |
 | Config | 84 | 13 | 8 |
@@ -125,7 +125,7 @@ _Last updated: 2026-12-30T10:26:11.017930+00:00_
 | Example | 56 | 9 | 9 |
 | Base | 44 | 0 | 3 |
 | PowerShell | 44 | 44 | 3 |
-| Other | 23 | 6 | 58 |
+| Other | 23 | 6 | 62 |
 | Makefile | 16 | 0 | 1 |
 | TypeScript | 9 | 9 | 2 |
 | JavaScript | 8 | 8 | 2 |
@@ -178,7 +178,7 @@ _Last updated: 2026-12-30T10:26:11.017930+00:00_
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
-| JavaScript | 19,131 | 4,627 | 304 |
+| JavaScript | 19,277 | 4,649 | 306 |
 | JSON | 4,948 | 7,867 | 10 |
 | SCSS | 801 | 47 | 11 |
 | Markdown | 247 | 0 | 1 |
@@ -203,10 +203,10 @@ _Last updated: 2026-12-30T10:26:11.017930+00:00_
 
 | Language | + | - | Files touched |
 |---|--:|--:|--:|
-| Java | 18,645 | 4,250 | 253 |
+| Java | 18,774 | 4,250 | 257 |
 | Shell | 192 | 146 | 3 |
 | Markdown | 104 | 12 | 4 |
-| YAML | 83 | 51 | 8 |
+| YAML | 86 | 51 | 9 |
 | XML | 46 | 44 | 3 |
 | JSON | 42 | 31 | 4 |
 | Config | 10 | 1 | 3 |
