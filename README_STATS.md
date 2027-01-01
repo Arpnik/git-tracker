@@ -1,10 +1,10 @@
 # Full dev stats
 
-_Last updated: 2026-12-31T10:24:03.620881+00:00_
+_Last updated: 2027-01-01T10:49:26.693856+00:00_
 
 ← [Back to profile](https://github.com/Arpnik/git-tracker)
 
-**Totals:** 1,100 commits · +610,142 / -104,237 lines
+**Totals:** 1,101 commits · +610,567 / -104,237 lines
 
 ## By work area
 
@@ -14,7 +14,7 @@ _Last updated: 2026-12-31T10:24:03.620881+00:00_
 | Backend | 29,917 | 34,056 | 63,973 |
 | DevOps | 7,131 | 4,931 | 12,062 |
 | Frontend | 46,570 | 11,316 | 57,886 |
-| Docs & data | 38,846 | 22,473 | 61,319 |
+| Docs & data | 38,846 | 22,898 | 61,744 |
 
 ## By language
 
@@ -27,19 +27,19 @@ _Last updated: 2026-12-31T10:24:03.620881+00:00_
 | Text | 31,244 | 105 | 61 |
 | Java | 28,561 | 7,242 | 590 |
 | Lock | 18,062 | 14,871 | 31 |
-| Markdown | 14,240 | 7,166 | 244 |
+| Markdown | 14,241 | 7,166 | 245 |
 | TypeScript | 7,900 | 626 | 137 |
 | Dart | 5,254 | 3,301 | 161 |
 | Solidity | 5,197 | 4,852 | 30 |
 | Terraform | 4,013 | 747 | 109 |
-| Config | 3,185 | 239 | 55 |
+| Config | 3,408 | 239 | 56 |
 | HTML | 2,140 | 749 | 43 |
 | XML | 1,589 | 320 | 58 |
 | YAML | 1,458 | 317 | 111 |
 | Scala | 1,375 | 1,602 | 33 |
 | Shell | 1,296 | 155 | 18 |
+| Other | 989 | 183 | 217 |
 | SCSS | 801 | 47 | 11 |
-| Other | 788 | 183 | 216 |
 | TOML | 376 | 21 | 23 |
 | Docker | 279 | 116 | 19 |
 | CSS | 202 | 62 | 10 |
@@ -86,6 +86,7 @@ _Last updated: 2026-12-31T10:24:03.620881+00:00_
 | Arpnik/tech-salary-analysis | Personal | Docs & data | – | 2 | 366 | 0 |
 | Arpnik/Recommender-Systems | Personal | AI / ML | AI / ML 100% | 2 | 2,955 | 0 |
 | Arpnik/llm-zoomcamp | Personal | AI / ML | AI / ML 100% | 1 | 365 | 0 |
+| Arpnik/resto-bot | Personal | Docs & data | – | 1 | 425 | 0 |
 
 ## Language detail by repository
 
@@ -532,6 +533,16 @@ _Last updated: 2026-12-31T10:24:03.620881+00:00_
 | Config | 171 | 0 | 1 |
 | Markdown | 53 | 4 | 4 |
 | Image | 0 | 0 | 11 |
+
+</details>
+
+<details><summary><strong>Arpnik/resto-bot</strong></summary>
+
+| Language | + | - | Files touched |
+|---|--:|--:|--:|
+| Config | 223 | 0 | 1 |
+| Other | 201 | 0 | 1 |
+| Markdown | 1 | 0 | 1 |
 
 </details>
 
