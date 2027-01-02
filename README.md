@@ -29,7 +29,7 @@
 | 🧪 Personal | 27 | 507 | +441,031 | −31,265 |
 | **Both** | 37 | 1,101 | +610,567 | −104,237 |
 
-<sub>🔄 All stats, charts and activity on this page update automatically every day from my commit history · last updated Jan 01, 2027</sub>
+<sub>🔄 All stats, charts and activity on this page update automatically every day from my commit history · last updated Jan 02, 2027</sub>
 
 ## 🧭 What I work on
 
@@ -153,4 +153,4 @@ Operator & admin platforms (web app frontends + backend), Flutter mobile app, No
 <sub>+ 17 more in the [full stats](https://github.com/Arpnik/git-tracker/blob/main/README_STATS.md) and the [dashboard](https://arpnik.github.io/git-tracker/).</sub>
 
 ---
-<sub>🤖 This page regenerates daily from my commit history by [git-tracker](https://github.com/Arpnik/git-tracker) ([how it works](https://github.com/Arpnik/git-tracker/blob/main/docs/HOW_IT_WORKS.md)) · last updated Jan 01, 2027</sub>
+<sub>🤖 This page regenerates daily from my commit history by [git-tracker](https://github.com/Arpnik/git-tracker) ([how it works](https://github.com/Arpnik/git-tracker/blob/main/docs/HOW_IT_WORKS.md)) · last updated Jan 02, 2027</sub>
